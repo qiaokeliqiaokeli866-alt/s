@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>上楓坑分校</title>
-<meta name="claude:search" content="一部安靜的桌面推理遊戲，五個工作天，可以玩到結局。雨天的辦公桌上拆開一箱泡過水的舊學校檔案：把散頁放回七個小學生的日記，用透寫台比對同一天的日記，用鉛筆拓出被擦掉的字，把家訪和日記釘上日曆板，最後填好函覆單用印送出。五個結局，沒有計時也沒有扣分。">
+<meta name="claude:search" content="一部安靜的桌面推理遊戲，五個工作天，可以玩到結局。雨天的辦公桌上拆開一箱泡過水的舊學校檔案：把散頁放回七個小學生的日記，用透寫台比對同一天的日記，用加亮筆刷讓被擦掉的字浮出來，把家訪和日記釘上日曆板，最後填好函覆單用印送出。五個結局，沒有計時也沒有扣分。">
 <meta name="description" content="1978年，山上的分校只有一間教室、一個老師、七個學生。那年十一月，老師不見了，七本日記都寫著同一句話。一箱泡過水的舊檔案，五個工作天，你要在期限前函覆警方。">
 <meta property="og:title" content="上楓坑分校">
 <meta property="og:type" content="website">
@@ -1153,6 +1153,7 @@ body.sm #dvp[data-doc="tl"] .dadpool{grid-template-columns:1fr 1fr}
 #black #bt{text-align:center}
 #black .endl.endx{font-size:14.5px!important;color:#a89e88!important}
 body.sm #black .endl.endx{font-size:19px!important}
+#prohint{position:absolute;left:0;right:0;bottom:30px;text-align:center;color:#8c8370;font:16px K_tc,serif;letter-spacing:.3em;opacity:0;transition:opacity 1.6s;pointer-events:none}#prohint.in{opacity:.75}body.sm #prohint{font-size:22px}
 #proskip{position:absolute;right:34px;bottom:28px;color:#8c8370;font-size:15px;letter-spacing:.2em;cursor:pointer;padding:8px 14px;border:1px solid #4a4236;border-radius:3px}
 #proskip:hover{color:#eee}
 body.sm #proskip{font-size:24px}
@@ -2282,8 +2283,9 @@ function prologue(done){const p=$("pro");p.style.display="flex";let i=0,skip=fal
   if(k!==cur){fr.classList.remove("in");setTimeout(()=>{$("pphoto").innerHTML=proFrame(k);fr.className=k==="photo"?"in":"in flat";if(k!=="photo")rustle()},cur?700:0);cur=k}
   setTimeout(()=>{c.innerHTML=t;c.style.opacity=1},900);clearTimeout(tm);tm=setTimeout(next,k==="photo"?5200:8200)};
  const next=()=>{if(skip)return;i++;if(i<PRO.length)show();else end()};
- const end=()=>{if(skip)return;skip=true;clearTimeout(tm);if($("proskip"))$("proskip").remove();p.style.opacity=0;setTimeout(()=>{p.style.display="none";done()},1800)};
- p.onclick=()=>{if(Date.now()-(p._t||0)<700)return;p._t=Date.now();next()};
+ const end=()=>{if(skip)return;skip=true;clearTimeout(tm);if($("proskip"))$("proskip").remove();if($("prohint"))$("prohint").remove();p.style.opacity=0;setTimeout(()=>{p.style.display="none";done()},1800)};
+ p.onclick=()=>{if(Date.now()-(p._t||0)<700)return;p._t=Date.now();const ph=$("prohint");if(ph)ph.remove();next()};
+ {const o=$("prohint");if(o)o.remove();if(!metaE().length){const ph=document.createElement("div");ph.id="prohint";ph.textContent="點一下畫面，往下看";p.appendChild(ph);setTimeout(()=>{if(ph.isConnected)ph.classList.add("in")},3500)}}
  let sk=$("proskip");if(sk)sk.remove();if(metaE().length){sk=document.createElement("div");sk.id="proskip";sk.textContent="略過序幕　▸";sk.onclick=ev=>{ev.stopPropagation();sk.remove();end()};p.appendChild(sk)}
  show()}
 /* ---------- 承辦人自己的便條（春田的字） ---------- */
@@ -2619,7 +2621,7 @@ function endSeq(how){if(S.done)return;S.done=true;save();hideOv();$("lv").style.
   say('<div class="hk">七本都寫過字，<br>又都被擦掉了。</div>',7200);
   say('<div class="hk">明天一早，連同其他頁一起送過去。</div><div class="hk sg">──修復室　林</div>',12200);
   setTimeout(()=>{bt.style.opacity=0;setTimeout(()=>{$("tab").style.display="none";S.sh=ORDER.slice();S.onL=[];startDay(2)},2600)},18500)},15500)}
-const VER="v1.40";
+const VER="v1.41";
 function VB(t,blank){return metaE().includes("true")?'<span class="blnk fill">　'+t+'　</span>':'<span class="blnk">'+blank+'</span>'}
 function openAtt(d,name){S.seen[d]=true;S.an=S.an||{};if(name)S.an[d]=name;S.rec=["@"+d].concat((S.rec||[]).filter(x=>x!=="@"+d)).slice(0,5);save();openDoc(d==="dk"?DAIKE:d==="zxs"?ZX_STATEMENT:d==="fx"?FORENSIC:FOREMAN+'<div class="fmnote">'+FOREMAN_NOTE+'</div>',1);$("dvt").textContent=(S.an||{})[d]||"文件檢視";buildFolders()}
 let PTN=0;setInterval(()=>{if(S.ended||document.hidden||$("cover"))return;S.pt=S.pt||{};S.pt[S.day]=(S.pt[S.day]||0)+5;if(++PTN%6===0)save()},5000);
