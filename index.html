@@ -1191,17 +1191,20 @@ body.sm #svta{height:160px;font-size:13px}
  try{lang=localStorage.getItem("sfk_lang")}catch(e){}
  if(lang!=="sc"&&lang!=="tc"){var L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).join(",").toLowerCase();lang=/zh-(cn|sg|my|hans)/.test(L)?"sc":"tc"}
  window.__LANG=lang;
- window.__toggleLang=function(){try{localStorage.setItem("sfk_lang",lang==="sc"?"tc":"sc")}catch(e){}location.reload()};
+ window.__toggleLang=function(){try{localStorage.setItem("sfk_lang",lang==="sc"?"tc":"sc")}catch(e){alert(lang==="sc"?"浏览器无法保存语言设置，请允许本地存储。":"瀏覽器無法儲存語言設定，請允許本機儲存。");return}location.reload()};
  window.__s2t=function(t){var o="";for(var i=0;i<t.length;i++){var c=t[i];o+=RV[c]||c}return o};
+ document.documentElement.lang=lang==="sc"?"zh-Hans":"zh-Hant";
+ Object.assign(M,Object.assign({"錄": "录", "跡": "迹", "燈": "灯", "楓": "枫", "刪": "删", "條": "条", "報": "报", "張": "张", "結": "结", "發": "发", "認": "认", "題": "题", "啟": "启", "後": "后", "給": "给", "動": "动", "關": "关", "迴": "回", "鉛": "铅", "門": "门", "歡": "欢", "開": "开", "識": "识", "這": "这", "總": "总", "來": "来", "體": "体", "疊": "叠", "暫": "暂", "進": "进", "遊": "游", "閉": "闭", "圖": "图", "與": "与", "課": "课", "雙": "双", "禮": "礼", "帶": "带", "說": "说", "註": "注", "選": "选", "兩": "两", "嗎": "吗", "師": "师", "內": "内", "蓮": "莲", "財": "财", "記": "记", "稱": "称", "雲": "云", "戲": "戏", "須": "须", "紙": "纸", "問": "问", "當": "当", "筆": "笔", "黃": "黄", "裡": "里", "郵": "邮", "點": "点", "聲": "声", "講": "讲", "尋": "寻", "電": "电", "無": "无", "請": "请", "個": "个", "紀": "纪", "園": "园", "葉": "叶", "邊": "边", "檔": "档", "義": "义", "許": "许", "頭": "头", "親": "亲", "對": "对", "樣": "样", "腦": "脑", "終": "终", "薦": "荐", "會": "会", "長": "长", "時": "时", "間": "间", "損": "损", "掃": "扫", "聽": "听", "讀": "读", "試": "试", "數": "数", "備": "备", "應": "应", "閱": "阅", "國": "国", "吳": "吴", "類": "类", "處": "处", "載": "载", "徑": "径", "並": "并", "換": "换", "貼": "贴", "攜": "携", "別": "别", "機": "机", "話": "话", "頁": "页", "設": "设", "還": "还", "寫": "写"},M)); Object.assign(M,Object.assign({"並": "并", "乾": "干", "亂": "乱", "併": "并", "來": "来", "係": "系", "個": "个", "們": "们", "側": "侧", "偵": "侦", "備": "备", "傳": "传", "傷": "伤", "僅": "仅", "價": "价", "優": "优", "儲": "储", "兒": "儿", "內": "内", "兩": "两", "冊": "册", "別": "别", "刪": "删", "剛": "刚", "創": "创", "劇": "剧", "劉": "刘", "動": "动", "務": "务", "勢": "势", "匯": "汇", "區": "区", "協": "协", "厲": "厉", "參": "参", "吳": "吴", "員": "员", "問": "问", "啟": "启", "單": "单", "嗎": "吗", "嘯": "啸", "囉": "啰", "國": "国", "圍": "围", "園": "园", "圖": "图", "團": "团", "報": "报", "場": "场", "塊": "块", "塗": "涂", "墊": "垫", "壓": "压", "夾": "夹", "奧": "奥", "奪": "夺", "媽": "妈", "嬌": "娇", "嬤": "嬷", "學": "学", "實": "实", "寫": "写", "將": "将", "專": "专", "尋": "寻", "對": "对", "導": "导", "屆": "届", "屍": "尸", "屜": "屉", "屢": "屡", "層": "层", "屬": "属", "崙": "仑", "嶺": "岭", "師": "师", "帳": "帐", "帶": "带", "幣": "币", "幫": "帮", "幾": "几", "庫": "库", "廚": "厨", "廠": "厂", "廣": "广", "張": "张", "彈": "弹", "彎": "弯", "彙": "汇", "後": "后", "從": "从", "復": "复", "愛": "爱", "態": "态", "慣": "惯", "憐": "怜", "憲": "宪", "懇": "恳", "應": "应", "戲": "戏", "戶": "户", "捨": "舍", "掃": "扫", "掛": "挂", "採": "采", "揀": "拣", "換": "换", "摺": "折", "撥": "拨", "擇": "择", "擊": "击", "擔": "担", "據": "据", "擬": "拟", "擺": "摆", "攜": "携", "數": "数", "斷": "断", "於": "于", "時": "时", "暈": "晕", "曆": "历", "書": "书", "會": "会", "東": "东", "條": "条", "楓": "枫", "業": "业", "構": "构", "樂": "乐", "樑": "梁", "樓": "楼", "標": "标", "樣": "样", "橋": "桥", "機": "机", "橫": "横", "檔": "档", "檜": "桧", "檢": "检", "檯": "台", "欄": "栏", "權": "权", "歡": "欢", "歲": "岁", "歷": "历", "歸": "归", "歿": "殁", "殘": "残", "殺": "杀", "氣": "气", "沒": "没", "淨": "净", "湯": "汤", "溫": "温", "滲": "渗", "滿": "满", "漬": "渍", "漲": "涨", "濕": "湿", "瀏": "浏", "灘": "滩", "為": "为", "烏": "乌", "無": "无", "煙": "烟", "煩": "烦", "熱": "热", "燈": "灯", "營": "营", "燭": "烛", "爐": "炉", "爛": "烂", "牆": "墙", "牽": "牵", "狀": "状", "獎": "奖", "獲": "获", "現": "现", "環": "环", "產": "产", "畢": "毕", "畫": "画", "異": "异", "當": "当", "疊": "叠", "發": "发", "盡": "尽", "確": "确", "碼": "码", "祕": "秘", "禮": "礼", "稅": "税", "種": "种", "稱": "称", "積": "积", "筆": "笔", "簽": "签", "籃": "篮", "糰": "团", "紀": "纪", "約": "约", "紅": "红", "純": "纯", "紙": "纸", "級": "级", "細": "细", "終": "终", "組": "组", "結": "结", "絡": "络", "給": "给", "統": "统", "經": "经", "綠": "绿", "維": "维", "網": "网", "緊": "紧", "緒": "绪", "緘": "缄", "線": "线", "緣": "缘", "縣": "县", "縫": "缝", "總": "总", "績": "绩", "織": "织", "繕": "缮", "繪": "绘", "繫": "系", "繳": "缴", "繼": "继", "續": "续", "罰": "罚", "罵": "骂", "羅": "罗", "羨": "羡", "義": "义", "習": "习", "聞": "闻", "聯": "联", "聲": "声", "職": "职", "聽": "听", "脫": "脱", "腦": "脑", "腳": "脚", "臉": "脸", "臺": "台", "與": "与", "舊": "旧", "茲": "兹", "華": "华", "萬": "万", "葉": "叶", "蓋": "盖", "蓮": "莲", "薦": "荐", "藍": "蓝", "藝": "艺", "處": "处", "虛": "虚", "號": "号", "螢": "萤", "蠟": "蜡", "術": "术", "衝": "冲", "補": "补", "裝": "装", "裡": "里", "製": "制", "複": "复", "見": "见", "規": "规", "視": "视", "親": "亲", "覺": "觉", "覽": "览", "觀": "观", "訂": "订", "計": "计", "訊": "讯", "討": "讨", "託": "托", "記": "记", "訪": "访", "設": "设", "許": "许", "訴": "诉", "註": "注", "評": "评", "詞": "词", "詢": "询", "試": "试", "話": "话", "該": "该", "詳": "详", "誌": "志", "認": "认", "語": "语", "說": "说", "誰": "谁", "課": "课", "調": "调", "談": "谈", "請": "请", "論": "论", "謂": "谓", "謄": "誊", "謎": "谜", "講": "讲", "謝": "谢", "謹": "谨", "證": "证", "議": "议", "讀": "读", "變": "变", "讓": "让", "豬": "猪", "貞": "贞", "負": "负", "財": "财", "責": "责", "貳": "贰", "貴": "贵", "買": "买", "費": "费", "貼": "贴", "資": "资", "賣": "卖", "贈": "赠", "趕": "赶", "跡": "迹", "蹤": "踪", "車": "车", "較": "较", "載": "载", "輕": "轻", "輟": "辍", "輪": "轮", "輸": "输", "轉": "转", "辦": "办", "農": "农", "迴": "回", "逕": "迳", "這": "这", "連": "连", "週": "周", "進": "进", "遊": "游", "運": "运", "過": "过", "達": "达", "遙": "遥", "遞": "递", "遠": "远", "遷": "迁", "選": "选", "遺": "遗", "還": "还", "邊": "边", "郵": "邮", "鄉": "乡", "鄭": "郑", "鄰": "邻", "醫": "医", "釘": "钉", "鈔": "钞", "鈞": "钧", "鉛": "铅", "銅": "铜", "鋪": "铺", "鋸": "锯", "鋼": "钢", "錄": "录", "錢": "钱", "錯": "错", "鍋": "锅", "鎖": "锁", "鎮": "镇", "鏽": "锈", "鐘": "钟", "鐵": "铁", "鑑": "鉴", "鑒": "鉴", "長": "长", "門": "门", "閉": "闭", "開": "开", "閒": "闲", "間": "间", "閱": "阅", "闆": "板", "關": "关", "陰": "阴", "陳": "陈", "際": "际", "隨": "随", "隻": "只", "雖": "虽", "雜": "杂", "雞": "鸡", "離": "离", "雲": "云", "電": "电", "霧": "雾", "靜": "静", "響": "响", "頁": "页", "頂": "顶", "項": "项", "順": "顺", "須": "须", "預": "预", "領": "领", "頭": "头", "頸": "颈", "題": "题", "額": "额", "願": "愿", "類": "类", "顯": "显", "風": "风", "飯": "饭", "飽": "饱", "餓": "饿", "餘": "余", "餵": "喂", "騙": "骗", "驗": "验", "驚": "惊", "體": "体", "魚": "鱼", "鹽": "盐", "麗": "丽", "麼": "么", "黃": "黄", "點": "点", "齊": "齐", "龍": "龙", "姊": "姐", "帀": "帀"},M));Object.assign(M,{"暫":"暂","鍵":"键","進":"进","度":"度","鐵":"铁","讀":"读","結":"结","換":"换","聽":"听","籤":"签","蓋":"盖","鏽":"锈","個":"个","顆":"颗","豬":"猪","頭":"头","裡":"里","還":"还","錄":"录","錯":"错","紙":"纸","喚":"唤","頁":"页"});var syl={"ㄨㄛˇ": "wǒ", "ㄒㄧㄝˇ": "xiě", "ㄅ": "b", "ㄅㄤ": "bāng", "ㄅㄚˇ": "bǎ", "ㄅㄨˊ": "bú", "ㄅㄨˋ": "bù", "ㄈㄢˋ": "fàn", "ㄈㄢˋㄊㄨㄢˊ": "fàntuán", "ㄈㄣ": "fēn", "ㄈㄣˇ": "fěn", "ㄈㄨˋ": "fù", "ㄉㄞˋ": "dài", "ㄉㄢˋ": "dàn", "ㄊㄤˊ": "táng", "ㄍㄟˇ": "gěi", "ㄎㄜˋ": "kè", "ㄎㄞ": "kāi", "ㄎㄨ": "kū", "ㄏㄜ": "hē", "ㄐㄧ": "jī", "ㄐㄧㄚˋ": "jià", "ㄐㄧㄝˇ": "jiě", "ㄑㄧㄥˇ": "qǐng", "ㄒㄧˊ": "xí", "ㄒㄧㄠˋ": "xiào", "ㄔ": "chī", "ㄔㄨ": "chū", "ㄔㄨㄣ": "chūn", "ㄕㄚㄐㄧ": "shājī", "ㄕㄡ": "shōu", "ㄖㄣˊ": "rén", "ㄗㄞˋ": "zài", "ㄘㄞˇ": "cǎi", "ㄙㄚˇ": "sǎ", "ㄜˋ": "è", "ㄨㄢˇ": "wǎn", "ㄩㄝˋ": "yuè"};
+ M["妳"]="你";M["則"]="则";M["簡"]="简";RV["简"]="簡";
+ function canon49(t){return String(t||"").normalize("NFKC").toLowerCase().replace(/\s/g,"").replace(/注音符號表|注音符号表|汉语拼音表|漢語拼音表/g,"拼音表").replace(/注音/g,"拼音").replace(/./g,c=>M[c]||c)}
+ window.__find49=(t,q)=>canon49(t).includes(canon49(q));
  if(lang!=="sc")return;
- document.documentElement.lang="zh-Hans";
- Object.assign(M,Object.assign({"錄": "录", "跡": "迹", "燈": "灯", "楓": "枫", "刪": "删", "條": "条", "報": "报", "張": "张", "結": "结", "發": "发", "認": "认", "題": "题", "啟": "启", "後": "后", "給": "给", "動": "动", "關": "关", "迴": "回", "鉛": "铅", "門": "门", "歡": "欢", "開": "开", "識": "识", "這": "这", "總": "总", "來": "来", "體": "体", "疊": "叠", "暫": "暂", "進": "进", "遊": "游", "閉": "闭", "圖": "图", "與": "与", "課": "课", "雙": "双", "禮": "礼", "帶": "带", "說": "说", "註": "注", "選": "选", "兩": "两", "嗎": "吗", "師": "师", "內": "内", "蓮": "莲", "財": "财", "記": "记", "稱": "称", "雲": "云", "戲": "戏", "須": "须", "紙": "纸", "問": "问", "當": "当", "筆": "笔", "黃": "黄", "裡": "里", "郵": "邮", "點": "点", "聲": "声", "講": "讲", "尋": "寻", "電": "电", "無": "无", "請": "请", "個": "个", "紀": "纪", "園": "园", "葉": "叶", "邊": "边", "檔": "档", "義": "义", "許": "许", "頭": "头", "親": "亲", "對": "对", "樣": "样", "腦": "脑", "終": "终", "薦": "荐", "會": "会", "長": "长", "時": "时", "間": "间", "損": "损", "掃": "扫", "聽": "听", "讀": "读", "試": "试", "數": "数", "備": "备", "應": "应", "閱": "阅", "國": "国", "吳": "吴", "類": "类", "處": "处", "載": "载", "徑": "径", "並": "并", "換": "换", "貼": "贴", "攜": "携", "別": "别", "機": "机", "話": "话", "頁": "页", "設": "设", "還": "还", "寫": "写"},M)); Object.assign(M,Object.assign({"並": "并", "乾": "干", "亂": "乱", "併": "并", "來": "来", "係": "系", "個": "个", "們": "们", "側": "侧", "偵": "侦", "備": "备", "傳": "传", "傷": "伤", "僅": "仅", "價": "价", "優": "优", "儲": "储", "兒": "儿", "內": "内", "兩": "两", "冊": "册", "別": "别", "刪": "删", "剛": "刚", "創": "创", "劇": "剧", "劉": "刘", "動": "动", "務": "务", "勢": "势", "匯": "汇", "區": "区", "協": "协", "厲": "厉", "參": "参", "吳": "吴", "員": "员", "問": "问", "啟": "启", "單": "单", "嗎": "吗", "嘯": "啸", "囉": "啰", "國": "国", "圍": "围", "園": "园", "圖": "图", "團": "团", "報": "报", "場": "场", "塊": "块", "塗": "涂", "墊": "垫", "壓": "压", "夾": "夹", "奧": "奥", "奪": "夺", "媽": "妈", "嬌": "娇", "嬤": "嬷", "學": "学", "實": "实", "寫": "写", "將": "将", "專": "专", "尋": "寻", "對": "对", "導": "导", "屆": "届", "屍": "尸", "屜": "屉", "屢": "屡", "層": "层", "屬": "属", "崙": "仑", "嶺": "岭", "師": "师", "帳": "帐", "帶": "带", "幣": "币", "幫": "帮", "幾": "几", "庫": "库", "廚": "厨", "廠": "厂", "廣": "广", "張": "张", "彈": "弹", "彎": "弯", "彙": "汇", "後": "后", "從": "从", "復": "复", "愛": "爱", "態": "态", "慣": "惯", "憐": "怜", "憲": "宪", "懇": "恳", "應": "应", "戲": "戏", "戶": "户", "捨": "舍", "掃": "扫", "掛": "挂", "採": "采", "揀": "拣", "換": "换", "摺": "折", "撥": "拨", "擇": "择", "擊": "击", "擔": "担", "據": "据", "擬": "拟", "擺": "摆", "攜": "携", "數": "数", "斷": "断", "於": "于", "時": "时", "暈": "晕", "曆": "历", "書": "书", "會": "会", "東": "东", "條": "条", "楓": "枫", "業": "业", "構": "构", "樂": "乐", "樑": "梁", "樓": "楼", "標": "标", "樣": "样", "橋": "桥", "機": "机", "橫": "横", "檔": "档", "檜": "桧", "檢": "检", "檯": "台", "欄": "栏", "權": "权", "歡": "欢", "歲": "岁", "歷": "历", "歸": "归", "歿": "殁", "殘": "残", "殺": "杀", "氣": "气", "沒": "没", "淨": "净", "湯": "汤", "溫": "温", "滲": "渗", "滿": "满", "漬": "渍", "漲": "涨", "濕": "湿", "瀏": "浏", "灘": "滩", "為": "为", "烏": "乌", "無": "无", "煙": "烟", "煩": "烦", "熱": "热", "燈": "灯", "營": "营", "燭": "烛", "爐": "炉", "爛": "烂", "牆": "墙", "牽": "牵", "狀": "状", "獎": "奖", "獲": "获", "現": "现", "環": "环", "產": "产", "畢": "毕", "畫": "画", "異": "异", "當": "当", "疊": "叠", "發": "发", "盡": "尽", "確": "确", "碼": "码", "祕": "秘", "禮": "礼", "稅": "税", "種": "种", "稱": "称", "積": "积", "筆": "笔", "簽": "签", "籃": "篮", "糰": "团", "紀": "纪", "約": "约", "紅": "红", "純": "纯", "紙": "纸", "級": "级", "細": "细", "終": "终", "組": "组", "結": "结", "絡": "络", "給": "给", "統": "统", "經": "经", "綠": "绿", "維": "维", "網": "网", "緊": "紧", "緒": "绪", "緘": "缄", "線": "线", "緣": "缘", "縣": "县", "縫": "缝", "總": "总", "績": "绩", "織": "织", "繕": "缮", "繪": "绘", "繫": "系", "繳": "缴", "繼": "继", "續": "续", "罰": "罚", "罵": "骂", "羅": "罗", "羨": "羡", "義": "义", "習": "习", "聞": "闻", "聯": "联", "聲": "声", "職": "职", "聽": "听", "脫": "脱", "腦": "脑", "腳": "脚", "臉": "脸", "臺": "台", "與": "与", "舊": "旧", "茲": "兹", "華": "华", "萬": "万", "葉": "叶", "蓋": "盖", "蓮": "莲", "薦": "荐", "藍": "蓝", "藝": "艺", "處": "处", "虛": "虚", "號": "号", "螢": "萤", "蠟": "蜡", "術": "术", "衝": "冲", "補": "补", "裝": "装", "裡": "里", "製": "制", "複": "复", "見": "见", "規": "规", "視": "视", "親": "亲", "覺": "觉", "覽": "览", "觀": "观", "訂": "订", "計": "计", "訊": "讯", "討": "讨", "託": "托", "記": "记", "訪": "访", "設": "设", "許": "许", "訴": "诉", "註": "注", "評": "评", "詞": "词", "詢": "询", "試": "试", "話": "话", "該": "该", "詳": "详", "誌": "志", "認": "认", "語": "语", "說": "说", "誰": "谁", "課": "课", "調": "调", "談": "谈", "請": "请", "論": "论", "謂": "谓", "謄": "誊", "謎": "谜", "講": "讲", "謝": "谢", "謹": "谨", "證": "证", "議": "议", "讀": "读", "變": "变", "讓": "让", "豬": "猪", "貞": "贞", "負": "负", "財": "财", "責": "责", "貳": "贰", "貴": "贵", "買": "买", "費": "费", "貼": "贴", "資": "资", "賣": "卖", "贈": "赠", "趕": "赶", "跡": "迹", "蹤": "踪", "車": "车", "較": "较", "載": "载", "輕": "轻", "輟": "辍", "輪": "轮", "輸": "输", "轉": "转", "辦": "办", "農": "农", "迴": "回", "逕": "迳", "這": "这", "連": "连", "週": "周", "進": "进", "遊": "游", "運": "运", "過": "过", "達": "达", "遙": "遥", "遞": "递", "遠": "远", "遷": "迁", "選": "选", "遺": "遗", "還": "还", "邊": "边", "郵": "邮", "鄉": "乡", "鄭": "郑", "鄰": "邻", "醫": "医", "釘": "钉", "鈔": "钞", "鈞": "钧", "鉛": "铅", "銅": "铜", "鋪": "铺", "鋸": "锯", "鋼": "钢", "錄": "录", "錢": "钱", "錯": "错", "鍋": "锅", "鎖": "锁", "鎮": "镇", "鏽": "锈", "鐘": "钟", "鐵": "铁", "鑑": "鉴", "鑒": "鉴", "長": "长", "門": "门", "閉": "闭", "開": "开", "閒": "闲", "間": "间", "閱": "阅", "闆": "板", "關": "关", "陰": "阴", "陳": "陈", "際": "际", "隨": "随", "隻": "只", "雖": "虽", "雜": "杂", "雞": "鸡", "離": "离", "雲": "云", "電": "电", "霧": "雾", "靜": "静", "響": "响", "頁": "页", "頂": "顶", "項": "项", "順": "顺", "須": "须", "預": "预", "領": "领", "頭": "头", "頸": "颈", "題": "题", "額": "额", "願": "愿", "類": "类", "顯": "显", "風": "风", "飯": "饭", "飽": "饱", "餓": "饿", "餘": "余", "餵": "喂", "騙": "骗", "驗": "验", "驚": "惊", "體": "体", "魚": "鱼", "鹽": "盐", "麗": "丽", "麼": "么", "黃": "黄", "點": "点", "齊": "齐", "龍": "龙", "姊": "姐", "帀": "帀"},M));Object.assign(M,{"暫":"暂","鍵":"键","進":"进","度":"度","鐵":"铁","讀":"读","結":"结","換":"换","聽":"听","籤":"签","蓋":"盖","鏽":"锈","個":"个","顆":"颗","豬":"猪","頭":"头","裡":"里","還":"还","錄":"录","錯":"错","紙":"纸","喚":"唤","頁":"页"});var syl={"ㄨㄛˇ": "wǒ", "ㄒㄧㄝˇ": "xiě", "ㄅ": "b", "ㄅㄤ": "bāng", "ㄅㄚˇ": "bǎ", "ㄅㄨˊ": "bú", "ㄅㄨˋ": "bù", "ㄈㄢˋ": "fàn", "ㄈㄢˋㄊㄨㄢˊ": "fàntuán", "ㄈㄣ": "fēn", "ㄈㄣˇ": "fěn", "ㄈㄨˋ": "fù", "ㄉㄞˋ": "dài", "ㄉㄢˋ": "dàn", "ㄊㄤˊ": "táng", "ㄍㄟˇ": "gěi", "ㄎㄜˋ": "kè", "ㄎㄞ": "kāi", "ㄎㄨ": "kū", "ㄏㄜ": "hē", "ㄐㄧ": "jī", "ㄐㄧㄚˋ": "jià", "ㄐㄧㄝˇ": "jiě", "ㄑㄧㄥˇ": "qǐng", "ㄒㄧˊ": "xí", "ㄒㄧㄠˋ": "xiào", "ㄔ": "chī", "ㄔㄨ": "chū", "ㄔㄨㄣ": "chūn", "ㄕㄚㄐㄧ": "shājī", "ㄕㄡ": "shōu", "ㄖㄣˊ": "rén", "ㄗㄞˋ": "zài", "ㄘㄞˇ": "cǎi", "ㄙㄚ": "sǎ", "ㄜˋ": "è", "ㄨㄢˇ": "wǎn", "ㄩㄝˋ": "yuè"};
  window.py26=function(t){return t.replace(/注音符號表/g,"汉语拼音表").replace(/注音/g,"拼音").replace(/[ㄅ-ㄩ˙ˊˇˋ]+/g,a=>syl[a]||a)};
  var PK=Object.keys(P).sort(function(a,b){return b.length-a.length});
  function cv(t){if(!t)return t;t=window.py26(t);for(var i=0;i<PK.length;i++)if(t.indexOf(PK[i])>=0)t=t.split(PK[i]).join(P[PK[i]]);var o="",ch=false;for(var j=0;j<t.length;j++){var c=t[j],r=M[c];if(r){o+=r;ch=true}else o+=c}return ch||o!==t?o:t}
- function node(n){if(n.nodeType===3){var pn=n.parentNode;if(pn&&(pn.nodeName==="SCRIPT"||pn.nodeName==="STYLE"))return;var v=cv(n.data);if(v!==n.data)n.data=v}else if(n.nodeType===1){if(n.tagName==="SCRIPT"||n.tagName==="STYLE")return;["title","placeholder","aria-label"].forEach(function(a){var x=n.getAttribute&&n.getAttribute(a);if(x){var y=cv(x);if(y!==x)n.setAttribute(a,y)}});for(var c=n.firstChild;c;c=c.nextSibling)node(c)}}
+ function node(n){if(n.nodeType===3){var pn=n.parentNode;if(pn&&(pn.nodeName==="SCRIPT"||pn.nodeName==="STYLE"))return;var v=cv(n.data);if(v!==n.data)n.data=v}else if(n.nodeType===1){if(n.tagName==="SCRIPT"||n.tagName==="STYLE")return;["title","placeholder","aria-label","alt"].forEach(function(a){var x=n.getAttribute&&n.getAttribute(a);if(x){var y=cv(x);if(y!==x)n.setAttribute(a,y)}});for(var c=n.firstChild;c;c=c.nextSibling)node(c)}}
  window.__cv=cv;
- new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="characterData")node(m.target);else if(m.type==="attributes")node(m.target);else for(var j=0;j<m.addedNodes.length;j++)node(m.addedNodes[j])}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["title","placeholder","aria-label"]});
+ new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="characterData")node(m.target);else if(m.type==="attributes")node(m.target);else for(var j=0;j<m.addedNodes.length;j++)node(m.addedNodes[j])}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["title","placeholder","aria-label","alt"]});
  document.title=cv(document.title);
 })();
 </script>
@@ -1524,7 +1527,7 @@ E.push(
  {k:"ct",d:[11,5],p:"R",t:"那個ㄖㄣˊ又來了。ㄍㄟˇ爸爸紅包。\n很厚。爸爸ㄒㄧㄠˋ了。",r:"春田，那個人是誰？",pin:[11,5,"春田：那個人又來了，給爸爸紅包，很厚"]},
  {k:"ct",d:[11,15],p:"R",t:"姊姊ㄎㄨ了。\n她說ㄅㄨˊ要去山那邊。\n晚上爸爸ㄔㄨ去了。",r:"春田要陪姊姊。",pin:[11,15,"春田：姊姊說不要去山那邊"]},
  {k:"ct",d:[11,20],p:"P",t:"黃老師ㄅㄨˊ會畫ㄐㄧ。"},
- {k:"ct",d:[11,24],p:"P",t:"黃老師在教室ㄙㄚ白白的ㄈㄣˇ。"}
+ {k:"ct",d:[11,24],p:"P",t:"黃老師在教室ㄙㄚˇ白白的ㄈㄣˇ。"}
 );
 E.push({k:"sf",d:[10,11],p:"L",t:"上午七點十分。晴。十九度。\n昨天放假，春田家殺了一隻雞。\n春田哭了一整天，今天還在哭。",r:"春田捨不得牠。"});
 E.push({k:"my",d:[11,14],p:"R",t:"我最喜歡一邊畫畫一邊唱歌。\n今天放學，老師叫我留下來。\n他說我唱得很好聽。\n春田也留下來了。是祕密。\n連春梅姊姊也不能說。",r:"老師也會保密。妳沒有唱錯，是老師彈錯了。"});
@@ -1539,7 +1542,7 @@ const ERASED={
  my:"等。",
  sf:"下午四點五十分。雨。十四度。\n老帀留正雄。我們在溪邊等。\n從溪邊看不到教室的門。\n天黑了，正雄才來。他沒有帶書包。",
  zy:"天黑了才回家。\n哥哥的手流血。\n哥哥說不可以說。",
- ct:"今天ㄅㄨˊ能去學校。\nㄗㄞˋ家ㄘㄞˇ茶。"
+ ct:"今天ㄅㄨˋ能去學校。\nㄗㄞˋ家ㄘㄞˇ茶。"
 };
 
 // 日曆板：老師家訪紀錄（紅色），可以從家訪紀錄簿點下來
@@ -1797,7 +1800,7 @@ function rub42(k,r){
  return (S.rv[k]?"本頁已顯影":r?"顯影進度 "+Math.min(99,Math.floor(r*100/rubGoal44))+"%":"按住筆刷，沿紙張上半部來回塗。")+String.fromCharCode(10)+"已完成 "+count+" / 7 本";
 }
 function renderBook(){const p=book[bi];index42(p);if(p.e){const e=p.e;if(e.t.includes("收音機"))burst(.54,2600,.8,.011);if(e.k==="sf"&&e.d.join("/")==="9/27")[0,.32,.48].forEach(t=>burst(.14,130,6,.09,t))}if(book.length){const k0=(book.find(x=>x.e)||{}).e;const kk=k0?k0.k:(p.blank||p.sheet);$("ovt").textContent="看圖程式　─　"+(KIDS[kk]?KIDS[kk].grade+"年級　"+KIDS[kk].name+"　日記簿":"日記簿")+(p.blank&&S.day>=2?"　（側光掃描．工具：加亮筆刷）":"")}$("pv").innerHTML=p.e?pageHTML(p.e):p.blank?(S.day>=2?rubHTML(p.blank):blankHTML(p.blank)):p.sheet?sheetHTML(p.sheet):clumpHTML(p.clump);
- if(p.blank&&S.day>=2)nextRub44(p.blank);if(p.blank&&S.day>=2)setTimeout(()=>{if(mode==="book"&&book[bi]===p)bindRub(p.blank)},30);
+ if(p.blank&&S.day>=2)nextRub44(p.blank);if(p.blank&&S.day>=2){if($("pv").getBoundingClientRect().width)bindRub(p.blank);else requestAnimationFrame(()=>{if(mode==="book"&&book[bi]===p)bindRub(p.blank)})}
  if(p.e&&p.e.pin&&S.day>=3){const key="e"+p.e.id;const pg=$("pv").querySelector(".pg");pg.insertAdjacentHTML("beforeend",pinIcon(key,"#2b5fb0",S.pins.includes(key)));const pi=pg.querySelector(".pin");pi.onclick=ev=>{ev.stopPropagation();if(S.pins.includes(key))return;addPin(key);pi.classList.add("on")}}
  if(p.e&&p.e.sm&&!S.dated[p.e.id]&&S.day<2)daterUI(p.e);
  $("pageno").textContent=(bi+1)+" / "+book.length;$("prev").style.opacity=bi?1:.2;$("next").style.opacity=bi<book.length-1?1:.2}
@@ -1931,7 +1934,7 @@ function records47(){
 }
 const HR_SELF="許春田";
 function hrLookup(raw){
- const HR=records47();if(window.__s2t)raw=window.__s2t(raw||"");let q=(raw||"").replace(/[\s　,，。.、!！?？~～…:：「」『』]/g,"").replace(/["']/g,"");
+ const HR=records47();if(window.__s2t)raw=window.__s2t(raw||"").replace(/查询/g,"查詢");let q=(raw||"").replace(/[\s　,，。.、!！?？~～…:：「」『』]/g,"").replace(/["']/g,"");
  q=q.replace(/^(請|麻煩)?(幫我|幫忙)?(我要|我想)?(查詢|查一下|查查|查|找一下|找|搜尋)/,"");
  for(let k=0;k<4;k++)q=q.replace(/(喔|哦|啦|呢|吧|耶|嗎|呀|啊|唷|欸|囉)$/,"").replace(/(的資料|資料|的戶籍|戶籍)$/,"").replace(/(先生|小姐|老師|女士|阿姨|叔叔|伯伯|姊姊|姐姐|哥哥|弟弟|妹妹|阿伯|阿嬤|阿公|姊|姐|伯|叔|哥|弟|妹)$/,"");
  if(!q)return null;
@@ -2003,7 +2006,8 @@ function chk(f,label){const on=!!S.form[f];return '<span class="opt ck'+(on?' on
 function killOpts(){return[["none","不詳"],["cai","工人蔡金水"],["xut","家長許添財"],["zeng","崙後曾進財"],["zx","學童邱正雄"],["qiu","木工邱阿土"]]}
 function causeOpts(){const o=[];if(S.seen.xs)o.push(["head","後腦撞擊鐵爐基座"]);if(S.seen.fx)o.push(["neck","扼頸窒息"]);if(!o.length)o.push(["unk","不詳"]);return o}
 function whyOpts(){return[["none","不詳"],["acc","功課和日記"],["money","家裡欠學校的錢"],["cm","許春梅下山讀書的事"],["xl","他姊姊邱秀蓮被帶走的事"],["tr","老師自己要調職的事"]]}
-function docFORM(){if(S.form.cause==="unk"&&!causeOpts().some(x=>x[0]==="unk")){delete S.form.cause;save()}let h='<h3>北嶺縣政府教育處　函（稿）</h3><div class="sub">受文者：北嶺縣警察局　　　函覆期限：十二月十二日</div><b>主旨</b>：函覆原上楓坑分校1978 學年度資料，請查照。<br><b>說明</b>：<br>'+
+let sealing48=false;
+function docFORM(){if(sealing48)return '<h3>已用印，公文送出中…</h3>';if(S.form.cause==="unk"&&!causeOpts().some(x=>x[0]==="unk")){delete S.form.cause;save()}let h='<h3>北嶺縣政府教育處　函（稿）</h3><div class="sub">受文者：北嶺縣警察局　　　函覆期限：十二月十二日</div><b>主旨</b>：函覆原上楓坑分校1978 學年度資料，請查照。<br><b>說明</b>：<br>'+
  '一、教師溫立衡最後到校日：<br>　　'+opt("date",17,"十一月十七日")+'　'+opt("date",18,"十一月十八日")+'<br>'+
  '二、死因：<br>　　'+causeOpts().map(o=>opt("cause",o[0],o[1])).join(' ')+'<br>'+
  (S.day<5?'<div class="rm">三、四、待分局補件後續填。</div>':
@@ -2071,8 +2075,14 @@ function bindDoc(id){const p=$("dvp");
  if(id==="dy"){p.querySelectorAll(".ar").forEach(e=>e.onclick=()=>{const a=e.dataset.a;if(S.req.includes(a))return;PICK=PICK.includes(a)?PICK.filter(x=>x!==a):[...PICK,a];pencil(2,.1);p.innerHTML=docDY();bindDoc("dy")});
   const s=$("dysend");if(s)s.onclick=()=>{S.req.push(...PICK);const got=[...PICK];PICK=[];save();thud();p.innerHTML=docDY();bindDoc("dy");setTimeout(()=>arrive(got),14000)}}
  if(id==="env"){$("ecL").onclick=()=>{S.seen.letter=true;save();openDoc(LETTER,"letter")};$("ecS").onclick=()=>{S.seen.slip=true;save();openDoc('<div class="slip">'+SLIP+'</div>',"slipdoc")}}
- if(id==="form"){p.querySelectorAll(".opt").forEach(e=>e.onclick=()=>{const f=e.dataset.f;if(f==="date")S.form.date=+e.dataset.v;else if(f==="killer"||f==="cause"||f==="why")S.form[f]=e.dataset.v;else S.form[f]=!S.form[f];save();pencil(3,.08);p.innerHTML=docFORM();bindDoc("form")});
-  const s=$("seal");if(s)s.onclick=()=>{s.onclick=null;thud();s.outerHTML=metaE().includes("true")?'<div class="sealed">許春田<br><small>承辦人章</small></div>':'<div class="sealed blot"><i></i><small>承辦人章</small></div>';p.scrollTop=p.scrollHeight;setTimeout(()=>{$("dv").style.display="none";setTimeout(finale,600)},4200)}}}
+ if(id==="form"){p.querySelectorAll(".opt").forEach(e=>e.onclick=()=>{if(sealing48)return;const f=e.dataset.f;if(f==="date")S.form.date=+e.dataset.v;else if(f==="killer"||f==="cause"||f==="why")S.form[f]=e.dataset.v;else S.form[f]=!S.form[f];save();pencil(3,.08);p.innerHTML=docFORM();bindDoc("form")});
+  const s=$("seal");if(s)s.onclick=()=>{if(sealing48)return;sealing48=true;
+ const submitted={...S.form};
+ if(!S.seen.letter&&!S.seen.zxs)delete submitted.why;
+ if(!S.seen.letter){delete submitted.att2;delete submitted.mail}
+ if(!S.seen.fm)delete submitted.att3;
+ p.querySelectorAll(".opt").forEach(el=>{el.onclick=null;el.style.cursor="default"});
+ s.onclick=null;thud();s.outerHTML=metaE().includes("true")?'<div class="sealed">許春田<br><small>承辦人章</small></div>':'<div class="sealed blot"><i></i><small>承辦人章</small></div>';p.scrollTop=p.scrollHeight;setTimeout(()=>{$("dv").style.display="none";setTimeout(()=>{S.form=submitted;sealing48=false;finale()},600)},4200)}}}
 function arrive(list){list.forEach(a=>{if(!S.got.includes(a))S.got.push(a)});save();if(S.day>=3&&!S.ended){burst(.12,300,2,.09);burst(.12,300,2,.09,.25);buildFolders();pcRefresh()}}
 /* ---------- 拓印 ---------- */
 function rubHTML(k){const K=KIDS[k];return '<div class="pg blank rubpg" style="--dye:'+K.cover+';--stains:'+stains(k)+'"><div class="holes"></div><canvas class="rubc" width="600" height="480"></canvas>'+
@@ -2139,7 +2149,11 @@ function renderCalMini(){const m=$("calmini");if(!m)return;m.innerHTML='<div cla
 const DAYS={2:["第二天","十二月九日　星期二　陰"],3:["第三天","十二月十日　星期三　雨"],4:["第四天","十二月十一日　星期四　陰"],5:["第五天","十二月十二日　星期五　晴"]};
 const NOTES={2:"承辦您好：<br><br>其餘黏住的頁都分開了，掃描以後放回原本子的資料夾。<br><br>十七日那一頁，紙上看起來是空白的，可是有鉛筆壓痕。我們用側光重新掃了一次。看圖程式打開那一頁，用加亮筆刷在紙上塗過去，壓痕裡的字會浮出來。<br><br>點名簿也一起泡過水，修好掃描了，放在「案件資料」。<div class='sig'>修復室　林</div>",
  3:"承辦您好：<br><br>家訪紀錄簿在另一個牛皮紙袋裡找到，掃描補上了。箱底還壓著一張升學調查表。<br><br>資訊室幫你開了行事曆，家訪紀錄和日記可以排上去對照。要調舊名冊，「案件資料」裡有調閱單。<div class='sig'>本校教務處　陳</div>",4:"教育處承辦：<br>另案。訪談邱家時得知，邱正雄之姊邱秀蓮1973年離家後未再返家，家屬當年未報案。戶籍資料與許添財當年筆錄全文附上。<br>請協助確認當年帶走邱秀蓮之人，協查單放在「案件資料」，填好送出即可。<div class='sig'>北嶺分局　刑事組</div>",5:"承辦：<br><br>今天最後一天了。函覆警局的稿在你桌面上，用印前拿給我看。<br><br>法醫所的補充報告聽說到了，刑事組會轉寄給你。<div class='sig'>吳</div>"};
-function deskDay(){const d=S.day;document.body.classList.remove("pm","d2","d3","d4");document.body.classList.add("d"+d);
+function deskDay(){const d=S.day;
+ HRres="";MSEL=null;MAILV="in";lastUnread=-1;
+ const oldNotice=$("balloon");clearTimeout(oldNotice._t);oldNotice.style.display="none";
+ if(S.pc.hrDay48!==d){S.pc.hrq=[];S.pc.hrDay48=d;save()}
+document.body.classList.remove("pm","d2","d3","d4");document.body.classList.add("d"+d);
  ["box","pile","basket","lightbox","note2","note","mug"].forEach(i=>$(i).style.display="none");$("title").style.opacity=0;
  $("folders").style.display="block";$("formobj").style.display="block";$("lamp").style.display=d<5?"block":"none";$("calmini").style.display=d>=3?"block":"none";
  setClock(8,30);buildShelf();$("shelf").style.display="flex";buildFolders();renderCalMini();
@@ -2152,7 +2166,7 @@ function dayCard(d,then){clrX();const b=$("black");b.classList.remove("hide");b.
  let done=false;const T=[];const fin=()=>{if(done)return;done=true;T.forEach(clearTimeout);b.onclick=null;$("bt").style.opacity=0;then();b.style.opacity="";b.classList.add("hide")};
  T.push(setTimeout(()=>{$("bt").innerHTML=DAYS[d][0]+'<div class="dsub">'+DAYS[d][1]+'</div>'+(HOOK[d]?'<div class="hook">「'+HOOK[d][0]+'」<small>──'+HOOK[d][1]+'</small></div>':'');$("bt").style.opacity=1;b.onclick=ev=>{if(ev.target.closest("#bs,#bs2,#bx,#bday"))return;fin()}},1200));
  T.push(setTimeout(()=>{$("bt").style.opacity=0},7400));T.push(setTimeout(fin,9200))}
-function startDay(d){S.day=d;save();try{localStorage.setItem("shangfengkeng_d"+d,JSON.stringify(S))}catch(e){}setTimeout(birds,1500);dayCard(d,()=>{deskDay();bootSeq()})}
+function startDay(d){changing48=false;S.day=d;save();try{localStorage.setItem("shangfengkeng_d"+d,JSON.stringify(S))}catch(e){}setTimeout(birds,1500);dayCard(d,()=>{deskDay();bootSeq()})}
 $("pcmon").onclick=openPC;
 /* 提示：卡關五分鐘才出現 */
 setInterval(()=>{if(S.ended||!PCON)return;const ps=[];
@@ -2161,9 +2175,12 @@ setInterval(()=>{if(S.ended||!PCON)return;const ps=[];
  if(S.day===2&&S.mapT&&!S.mapDone&&Date.now()-S.mapT>5*60000)ps.push("又：略圖上的『我們在溪邊等』，那天請假的人不在『我們』裡面。爸爸們那天在哪裡，出工簿和筆錄上都有。");
  if(S.day===5&&S.tlT&&!S.tlDone&&Date.now()-S.tlT>5*60000)ps.push(tlOk()?"又：正雄說他一個人坐在學校後面，坐到天黑。那段時間，工寮的人看到的是誰？":"又：工頭日誌記的是鐘點，正雄說的是天色。淑芬寫『天黑了』的時候，正雄還沒有去溪邊。曾進財來找邱阿土，是前一天的事。");
  ps.forEach(t=>addXM(S.day===2?"修復室　林":"國教科　吳科長",t))},20000);
-$("lamp").onclick=()=>{if(S.day>=5||S.ended)return;const LP=$("lamp"),LB=LP.querySelector(".lb");if(!LP.classList.contains("ask")){LP.classList.add("ask");LB.textContent="再按一次，關燈下班";burst(.03,2200,3,.04);clearTimeout(LP._t);LP._t=setTimeout(()=>{LP.classList.remove("ask");LB.textContent="檯燈"},3500);return}clearTimeout(LP._t);LP.classList.remove("ask");LB.textContent="檯燈";hideOv();$("dv").style.display="none";$("cv").style.display="none";burst(.05,1800,3,.08);
- const f=$("fade");f.style.opacity=1;let h=8,m=30;const iv=setInterval(()=>{m+=15;if(m>=60){m-=60;h++}setClock(h,m);if(h>=17&&m>=30)clearInterval(iv)},40);
- organ(MOTIF.slice(0,6),.6);setTimeout(()=>{f.style.opacity=0;startDay(S.day+1)},4200)};
+$("lamp").onclick=()=>{if(S.day<2||S.day>=5||S.ended||changing48)return;
+ const left=dayLeft();if(left.length){openDoc("<h3>今天還沒做完</h3>"+left.join("<br>"));return}
+ const lamp=$("lamp"),label=lamp.querySelector(".lb");
+ const reset=()=>{lamp.classList.remove("ask");label.textContent="檯燈"};
+ if(!lamp.classList.contains("ask")){lamp.classList.add("ask");label.textContent="再按一次，關燈下班";lamp._t=setTimeout(reset,3500);return}
+ clearTimeout(lamp._t);reset();endDay()};
 ["note","note2","memo"].forEach(id=>{$(id).style.cursor="pointer";$(id).addEventListener("click",()=>{const n=$(id);if(n.style.display!=="block")return;openDoc('<div class="notezoom">'+n.innerHTML+'</div>')})});
 $("formobj").onclick=()=>{openDoc(docFORM());$("dvp").dataset.doc="form";bindDoc("form")};
 $("calmini").onclick=openCal;
@@ -2265,7 +2282,7 @@ function sync31(){photo32();
   el.querySelector(".track31 span:last-child").textContent=fmt(Math.ceil(d));
   el.querySelector(".go31").textContent=go?"暫停":tape?.ended?"▷ 重播":t>.05?"▷ 續播":"▷ 播放錄音";
   el.querySelector(".cc31").textContent=cc31?"字幕開":"字幕關";
-  el.querySelector(".line31").textContent=tapeErr31||(S.muted?"聲音已關，請按左下角開啟":cc31&&t>0?(transcript31.find(c=>t>=c[0]&&t<c[1])?.[2]||""):"")
+  el.querySelector(".line31").textContent=tapeErr31||(S.muted?"聲音已關，請按喇叭圖示開啟":cc31&&t>0?(transcript31.find(c=>t>=c[0]&&t<c[1])?.[2]||""):"")
  })
 }
 function openTape31(){if(tape)return;tape=new Audio(TAPESRC);tape.volume=vol35;
@@ -2395,9 +2412,16 @@ function docXC(){const st=xcState();const sv=S.pc.xcSent;if(st==="open"&&sv&&sv.
  XEVS.forEach(o=>{const on=(st==="open"?XEV:sv&&sv.ev)===o[0];h+='<div class="ar xev'+(st!=="open"?' done':'')+'" data-e="'+o[0]+'">'+(on?'☑':'☐')+'　'+o[1]+'</div>'});
  h+='</div>';if(st==="open"&&sv)h+='<div class="rm" style="color:#883715">'+(sv.v==="zeng"?"退件　已保留第一欄。請重選能證明去向的附件。":"退件　請重新核對第一欄與戶籍謄本。")+'</div>';if(st==="open"&&XPICK&&XEV)h+='<div class="sendbtn" id="xcsend">送刑事組</div>';if(st==="wait")h+='<div class="rm">'+TH('已送出。'+(sv.d<5?'明天':'稍後')+'回覆。','#8a2a20')+'</div>';
  if(st==="ok")h+='<div class="rm">'+TH('1973年帶走秀蓮的人，和1978年秋天到許家的戴帽子的人，是同一個。','#333')+'</div>';return h}
-function bindXC(){const p=$("dvp");if(xcState()!=="open")return;p.querySelectorAll(".xco").forEach(e=>e.onclick=()=>{XPICK=e.dataset.x;pencil(2,.1);p.innerHTML=docXC();bindXC()});
+let xcTimer48;
+function bindXC(){const p=$("dvp");clearTimeout(xcTimer48);
+ const sent=S.pc.xcSent;
+ if(xcState()==="wait"&&sent.d===5){
+ const page=p.firstElementChild;
+ xcTimer48=setTimeout(()=>{if(p.firstElementChild!==page||S.pc.xcSent!==sent)return;
+ p.innerHTML=docXC();bindXC();pcBadge()},Math.max(100,sent.ts-Date.now()+50))}
+ if(xcState()!=="open")return;p.querySelectorAll(".xco").forEach(e=>e.onclick=()=>{XPICK=e.dataset.x;pencil(2,.1);p.innerHTML=docXC();bindXC()});
  p.querySelectorAll(".xev").forEach(e=>e.onclick=()=>{XEV=e.dataset.e;pencil(2,.1);p.innerHTML=docXC();bindXC()});
- const b=$("xcsend");if(b)b.onclick=()=>{if(S.pc.xcSent)(S.pc.oldXC??=[]).push(S.pc.xcSent);S.pc.xcSent={n:Date.now(),v:XPICK,ev:XEV,d:S.day,ts:Date.now()+40000,at2:"16:3"+(S.day)};XPICK=null;XEV=null;save();thud();busyMail();p.innerHTML=docXC()}}
+ const b=$("xcsend");if(b)b.onclick=()=>{if(S.pc.xcSent)(S.pc.oldXC??=[]).push(S.pc.xcSent);S.pc.xcSent={n:Date.now(),v:XPICK,ev:XEV,d:S.day,ts:Date.now()+40000,at2:replyClock48(40000)};XPICK=null;XEV=null;save();thud();busyMail();p.innerHTML=docXC();bindXC()}}
 Object.assign(FOLD,{zyb:["注音符號表","春田本子裡夾的",docZYB],dk:["代課日誌","教務處　陳",()=>DAIKE],gw0:["北嶺縣警察局函","收發室",()=>GW],cf0:["失蹤案卷影本","警局附送",()=>CF],map:["略圖","修繕案卷附件",docMAP],pl:["派令","紙箱底下",docPL],hj:["戶籍謄本","警方協查",docHJ],bl:["許添財筆錄","警方補送",docBL],xc:["協查單","刑事組",docXC],tl:["十七日時間表","自製",docTL]});
 
 /* ---------- 2008 公務電腦 ---------- */
@@ -2407,6 +2431,11 @@ const BS=String.fromCharCode(92);const UPIC='<i aria-hidden="true" class="vicon"
 function appOn(a){if(a==="comp"||a==="mine")return true;if(a==="hr"||a==="web"||a==="bin")return S.day>=2;if(a==="cal")return S.day>=3;if(a==="form")return S.day>=2;return true}
 function icoSVG(k){return '<i aria-hidden="true" class="vicon" style="--vimg:var(--v-'+k+');width:44px;height:44px"></i>'}
 let PCW=null,WEBP="home",MSEL=null,HRres="",GWtab="in";
+function replyClock48(ms){
+ const elapsed=S.dt0&&S.dt0d===S.day+"_"+(S.stage>=2?2:1)?Math.max(0,Date.now()-S.dt0):0;
+ const t=Math.min(17*60+29,16*60+52+Math.floor((elapsed+ms)/60000));
+ return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")
+}
 function sentDue(s){return s.d<5?S.day>s.d:Date.now()>=s.ts}
 function inbox(){const L=MAILS.filter(m=>m.d<=S.day&&(!m.if||m.if())).map(m=>Object.assign({at:m.at,d:m.d},m,{body:m.body}));(S.xm||[]).forEach(x=>L.push({...prior47(x)}));
  S.pc.sent.forEach(s=>{if(sentDue(s)){const r=replyFor(s.ag,s.ask);L.push(Object.assign({},r,{id:r.id+"_"+s.n,d:s.d<5?s.d+1:5,at:s.d<5?"08:30":s.at2}))}});
@@ -2428,7 +2457,15 @@ function clk(){const base=S.day<=1?(S.stage>=2?14*60+35:10*60+40):({2:10*60+37,3
  return (hh<12?"上午 ":"下午 ")+String(hh>12?hh-12:hh).padStart(2,"0")+":"+String(mm).padStart(2,"0")}
 function clkMark(){const k=S.day+"_"+(S.stage>=2?2:1);if(S.dt0d!==k){S.dt0=Date.now();S.dt0d=k;save()}}
 setInterval(()=>{const c=document.querySelector("#pcb .tclk");if(c&&PCON)c.innerHTML=clk()+'<br><small>2008/12/'+(7+S.day)+'</small>'},20000);
-function addMail(from,sub,body){S.xm=S.xm||[];const n=S.xm.length;const cm=clk().match(/(上午|下午) (\d\d):(\d\d)/);let hh=+cm[2];if(cm[1]==="下午"&&hh<12)hh+=12;S.xm.push({id:"x"+n,d:S.day,at:String(hh).padStart(2,"0")+":"+cm[3],from,to:"教育處 分校案承辦",sub,body});save();mailDing();pcBadge();if(PCW!=="mail"){MAILV="tips";MSEL=S.xm.at(-1).id;balloon()}else if(MAILV!=="compose"){MAILV="tips";MSEL=S.xm.at(-1).id;pcRender()};pcRefreshMail()}
+function mailFocus48(m){
+ if(!m)return;
+ const folder=m.sub.includes("（提示）")?"tips":"in";
+ if(PCW==="mail"&&MAILV==="compose"){pcBadge();return}
+ MAILV=folder;MSEL=m.id;
+ if(PCW==="mail")pcRender();else balloon(folder,m.id);
+ lastUnread=unread()
+}
+function addMail(from,sub,body){S.xm=S.xm||[];const n=S.xm.length;const cm=clk().match(/(上午|下午) (\d\d):(\d\d)/);let hh=+cm[2];if(cm[1]==="下午"&&hh<12)hh+=12;S.xm.push({id:"x"+n,d:S.day,at:String(hh).padStart(2,"0")+":"+cm[3],from,to:"教育處 分校案承辦",sub,body});save();mailDing();pcBadge();mailFocus48(S.xm.at(-1))}
 function later(from,sub,body,ms){S.pmail=S.pmail||[];S.pmail.push({due:Date.now()+ms,from,sub,body});save()}
 function busyMail(){if(S.day===5&&!S.busy5){S.busy5=1;save();later("人事室","年終聚餐報名","各位同仁好：<br><br>本處年終聚餐訂於12月26日（五）晚上六點，地點在溪埔活動中心。<br>請於12月19日前回覆是否參加，攜眷請註明人數。<div class='sig'>人事室　～小芬等放假～</div>",12000)}}
 function pcRefreshMail(){if(PCW==="mail"&&MAILV!=="compose")pcRender();else pcBadge()}
@@ -2439,11 +2476,11 @@ function hintKey(){const d=S.day>=2?S.day:1;if(d===1)return S.stage<2?"1a":ORDER
  if(xcState()==="open"&&S.pc.xcSent)return "4a";if(!S.tlDone)return !tlReady()?"5a":tlOk()?"5c":"5b";return S.dadSent?"5e":"5d"}
 function hintAsk(){if(S.ended)return;
  if(metaE().includes("true")&&!S.hxs){S.hxs=1;save();const E5=metaE();clickSnd();
-  addXM("國教科\u3000吳科長","承辦：<br><br>這個案子，你已經走到底了。還沒看到的：<br>・結局："+(5-E5.length?"還有 "+(5-E5.length)+" 種沒看過。回到用印前，函覆換個寫法。":"五種都看過了。")+"<br>・"+(epDone()?"後日談看過了。":"結局選單上「2009 年 11 月 17 日」還沒去。")+"<br>・"+(S.seenDr?"老師的抽屜打開過了，背面也看看。":"老師的抽屜還沒打開。")+"<br>・網址列、戶役政、踩地雷，各藏了一樣東西。<br><br>再按一次「？」，就回到平常的提示。<div class='sig'>吳</div>","又：（提示）");return}S.hq=S.dadMiss||0;if($("trhelp"))$("trhelp").classList.remove("blink");const k=hintKey(),L=HINTS[k];S.hn=S.hn||{};const n=S.hn[k]||0;clickSnd();
- if(n>=L.length){PCW="mail";S.mflash=0;MAILV="tips";SMENU=0;pcRender();return}
+  addXM("國教科\u3000吳科長","承辦：<br><br>這個案子，你已經走到底了。還沒看到的：<br>・結局："+(5-E5.length?"還有 "+(5-E5.length)+" 種沒看過。回到用印前，函覆換個寫法。":"五種都看過了。")+"<br>・"+(epDone()?"後日談看過了。":"結局選單上「2009 年 11 月 17 日」還沒去。")+"<br>・"+(S.seenDr?"老師的抽屜打開過了，背面也看看。":"老師的抽屜還沒打開。")+"<br>・網址列、戶役政、踩地雷，各藏了一樣東西。<br><br>再按一次「？」，就回到平常的提示。<div class='sig'>吳</div>","又：（提示）");mailFocus48(S.xm.at(-1));return}S.hq=S.dadMiss||0;if($("trhelp"))$("trhelp").classList.remove("blink");const k=hintKey(),L=HINTS[k];S.hn=S.hn||{};const n=S.hn[k]||0;clickSnd();
+ if(n>=L.length){if(PCW==="mail"&&MAILV==="compose")return;PCW="mail";S.mflash=0;MAILV="tips";SMENU=0;pcRender();return}
  S.hn[k]=n+1;save();const who=S.day>=3?"國教科\u3000吳科長":"修復室\u3000林";
- addXM(who,(S.day>=3?"承辦：":"教育處承辦：")+"<br><br>"+L[n]+(!S.how35?(S.how35=1,"<br><br>同一題按一次給方向，兩次講明白，三次直接說。"):"")+(n+1<L.length?"<br><br>還是卡住的話，再按一次「？」。":"")+"<div class='sig'>"+(S.day>=3?"吳":"修復室\u3000林")+"</div>","又：（提示）");if(PCW!=="mail"){MAILV="tips";MSEL=S.xm.at(-1).id;balloon()}else if(MAILV!=="compose"){MAILV="tips";MSEL=S.xm.at(-1).id;pcRender()}}
-function addXM(from,body,sub){S.xm=S.xm||[];if(S.xm.some(x=>x.body===body))return;const n=S.xm.length;const cm=clk().match(/(上午|下午) (\d\d):(\d\d)/);let hh=+cm[2];if(cm[1]==="下午"&&hh<12)hh+=12;S.xm.push({id:"x"+n,d:S.day,at:String(hh).padStart(2,"0")+":"+cm[3],from,to:"教育處 分校案承辦",sub:sub||"又：",body});save();mailDing();pcBadge();if(PCW==="mail")pcRender()}
+ addXM(who,(S.day>=3?"承辦：":"教育處承辦：")+"<br><br>"+L[n]+(!S.how35?(S.how35=1,"<br><br>同一題按一次給方向，兩次講明白，三次直接說。"):"")+(n+1<L.length?"<br><br>還是卡住的話，再按一次「？」。":"")+"<div class='sig'>"+(S.day>=3?"吳":"修復室\u3000林")+"</div>","又：（提示）");mailFocus48(S.xm.at(-1))}
+function addXM(from,body,sub){S.xm=S.xm||[];if(S.xm.some(x=>x.body===body))return;const n=S.xm.length;const cm=clk().match(/(上午|下午) (\d\d):(\d\d)/);let hh=+cm[2];if(cm[1]==="下午"&&hh<12)hh+=12;S.xm.push({id:"x"+n,d:S.day,at:String(hh).padStart(2,"0")+":"+cm[3],from,to:"教育處 分校案承辦",sub:sub||"又：",body});save();mailDing();pcBadge();if(PCW==="mail"&&MAILV!=="compose")pcRender()}
 function chime(){const a=ac();if(!a||S.muted)return;const t=a.currentTime+.05;[[311.13,0],[466.16,.22],[622.25,.44],[698.46,.7],[932.33,.95]].forEach(([f,d],i)=>piano(f,t+d,.09-i*.008))}
 function bootSeq(done){const B=$("boot");B.className="";B.style.display="flex";B.style.opacity=1;const T=S.day>=3?1300:3000;let fin=false;
  const end=()=>{if(fin)return;fin=true;chime();B.style.opacity=0;B.onclick=null;setTimeout(()=>{B.style.display="none";B.className="";if(done)done()},800)};
@@ -2451,10 +2488,14 @@ function bootSeq(done){const B=$("boot");B.className="";B.style.display="flex";B
  B.onclick=()=>{clearTimeout(t1);clearTimeout(t2);end()}}
 function birds(){const a=ac();if(!a||S.muted)return;for(let i=0;i<7;i++){const o=a.createOscillator(),g=a.createGain();const t=a.currentTime+1.2+i*.35+Math.random()*.4;const f=2600+Math.random()*1400;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*1.35,t+.08);o.frequency.exponentialRampToValueAtTime(f*.9,t+.16);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.025,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.2);o.connect(g);g.connect(audio35(a));o.start(t);o.stop(t+.25)}}
 function standby(){const B=$("boot");B.className="sb";B.style.display="flex";B.style.opacity=1;pcOff();setTimeout(()=>{B.style.opacity=0;pcOn();setTimeout(()=>{B.style.display="none";B.className=""},800)},1800)}
-function balloon(){const b=$("balloon");if(!b)return;b.style.display="block";clearTimeout(b._t);b._t=setTimeout(()=>b.style.display="none",7000);b.onclick=ev=>{b.style.display="none";if(ev.target.tagName==="I")return;PCW="mail";S.mflash=0;MAILV="in";SMENU=0;pcRender()}}
+function balloon(folder="in",id=null){const b=$("balloon");if(!b)return;
+ if(!id&&b.style.display==="block"&&b.dataset.target48)return;
+ b.dataset.target48=id||"";
+ b.innerHTML=folder==="tips"?"<i>✕</i><b>收到新的提示</b>按一下這裡查看提示":"<i>✕</i><b>您有新的電子郵件</b>按一下這裡開啟收件匣";b.style.display="block";clearTimeout(b._t);b._t=setTimeout(()=>b.style.display="none",7000);b.onclick=ev=>{b.style.display="none";if(ev.target.tagName==="I"||(PCW==="mail"&&MAILV==="compose"))return;
+ PCW="mail";S.mflash=0;MAILV=folder;MSEL=id;SMENU=0;pcRender()}}
 function dayLeft(){const d=S.day,L=[];if(d===2){const n=ORDER.filter(k=>!S.rv[k]).length;if(n)L.push("十七日那一頁，還有 "+n+" 本沒加亮（"+ORDER.filter(k=>!S.rv[k]).map(k=>KIDS[k].name.slice(-2)).join("、")+"）");if(!S.mapDone)L.push("略圖還沒排好")}
  if(d===3&&!S.calDone)L.push("行事曆還沒對好");if(d===4){if(!S.pc.xcSent)L.push("協查單還沒送出");if(!S.pc.sent.length)L.push("還沒有發過函詢")}if(d>=5)L.push("函覆期限是今天。用印送出以後才能下班");return L}
-function endDay(){if(S.day>=5||S.ended||dayLeft().length)return;{const B=$("boot");B.style.display="flex";B.style.opacity=1;B.className="bye";$("bwel").textContent="正在儲存您的設定值…"}SMENU=0;PCW=null;hideOv();$("dv").style.display="none";$("cv").style.display="none";$("lv").style.display="none";burst(.05,1800,3,.08);clickSnd();
+let changing48=false;function endDay(){if(changing48||S.day>=5||S.ended||dayLeft().length)return;changing48=true;{const B=$("boot");B.style.display="flex";B.style.opacity=1;B.className="bye";$("bwel").textContent="正在儲存您的設定值…"}SMENU=0;PCW=null;hideOv();$("dv").style.display="none";$("cv").style.display="none";$("lv").style.display="none";burst(.05,1800,3,.08);clickSnd();
  const f=$("fade");f.style.opacity=1;pcOff();organ(MOTIF.slice(0,6),.6);setTimeout(()=>{f.style.opacity=0;startDay(S.day+1)},4200)}
 function pcRender(){const P=$("pcb");if(PCW&&!OPEN.includes(PCW))OPEN.push(PCW);OPEN=OPEN.filter(a=>appOn(a));let h='<div class="pcdesk">';
  PCAPPS.forEach(a=>{if(!appOn(a[0]))return;const n=a[0]==="mail"?unread():0;h+='<div class="pci" data-a="'+a[0]+'">'+icoSVG(a[0])+(n?'<i class="bd">'+n+'</i>':'')+'<span>'+a[1]+'</span></div>'});
@@ -2465,7 +2506,7 @@ function pcRender(){const P=$("pcb");if(PCW&&!OPEN.includes(PCW))OPEN.push(PCW);
  if(SMENU===1)h+='<div class="smenu"><div class="smh">'+UPIC+'國教科　科員</div><div class="smb"><div class="smL">'+SI("web","瀏覽器")+SI("mail","收件匣")+'<div class="smsep"></div>'+SI("box")+SI("gw")+SI("hr")+SI("cal")+'<div class="smsep"></div>'+SI("mine","遊戲")+'<button id="help35" class="smi">說明與設定</button>' +'</div><div class="smR">'+SI("comp")+SI("form")+SI("bin")+'<div class="smsep"></div><div class="smrh">我最近的文件</div>'+((S.rec||[]).filter(x=>x[0]==="@"||foldList().includes(x)).map(x=>'<div class="smi2 smrc" data-rc="'+x+'"><i></i><div>'+(x[0]==="@"?(S.an||{})[x.slice(1)]||"附件":FOLD[x][0])+'</div></div>').join('')||'<div class="smrn">（空的）</div>')+'</div></div><div class="smf"><span id="smoff"><b>⏻</b>電腦關機（下班）</span></div></div>';
  if(SMENU===2)h+='<div class="sddim"></div><div class="sdlg"><div class="sdt">關閉電腦</div><div class="sdm"><div class="sdb" id="sdst"><i class="y">◐</i>待命</div><div class="sdb'+(left.length?' dis':'')+'" id="sdoff"><i class="r">⏻</i>關機（下班）</div><div class="sdb" id="sdre"><i class="g">↻</i>重新開機</div></div>'+(left.length?'<div class="sdn">'+(S.day>=5?left[0]:'今天還沒做完：<br>'+left.join('<br>'))+'</div>':'<div class="sdn">關機以後就下班，明天早上再開機。</div>')+'<div class="sdf"><span id="sdno">取消</span></div></div>';
  const un=unread();
- h+='<div class="tbar"><div class="st" id="pcexit">開始</div>'+OPEN.map(a=>'<div class="tbtn '+(a===PCW?'on':'off')+'" data-t="'+a+'">'+icoSVG(a).replace('width:44px;height:44px','width:16px;height:16px')+'<span>'+PCAPPS.find(x=>x[0]===a)[1]+'</span></div>').join('')+'<div class="tray">'+(un?'<span class="trmail'+(S.mflash&&PCW!=="mail"?' blink':'')+'" id="trmail" title="新郵件"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-mail);"></i></span>':'')+(S.ended?'':'<span id="trhelp"'+(S.tlDone&&!S.dadDone&&(S.dadMiss||0)>=2&&(S.hq||0)<S.dadMiss?' class="blink"':'')+' title="卡住了，問同事">？</span>')+'<span id="trlang">'+(window.__LANG==="sc"?"简":"繁")+'</span><span id="trmute" title="聲音：全開／只留環境聲／關">'+(S.muted?"🔇":S.nomus?"🔈":"🔊")+'</span>'+((document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen)&&!document.fullscreenElement?'<span id="trfs">全螢幕</span>':'')+'</div><div class="tclk">'+clk()+'<br><small>2008/12/'+(7+S.day)+'</small></div></div>';
+ h+='<div class="tbar"><div class="st" id="pcexit">開始</div>'+OPEN.map(a=>'<div class="tbtn '+(a===PCW?'on':'off')+'" data-t="'+a+'">'+icoSVG(a).replace('width:44px;height:44px','width:16px;height:16px')+'<span>'+PCAPPS.find(x=>x[0]===a)[1]+'</span></div>').join('')+'<div class="tray">'+(un?'<span class="trmail'+(S.mflash&&PCW!=="mail"?' blink':'')+'" id="trmail" title="新郵件"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-mail);"></i></span>':'')+(S.ended?'':'<span id="trhelp"'+(S.tlDone&&!S.dadDone&&(S.dadMiss||0)>=2&&(S.hq||0)<S.dadMiss?' class="blink"':'')+' title="卡住了，問同事">？</span>')+'<span id="trlang" title="切換繁簡中文，遊戲將重新載入">'+(window.__LANG==="sc"?"简":"繁")+'</span><span id="trmute" title="聲音：全開／只留環境聲／關">'+(S.muted?"🔇":S.nomus?"🔈":"🔊")+'</span>'+((document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen)&&!document.fullscreenElement?'<span id="trfs">全螢幕</span>':'')+'</div><div class="tclk">'+clk()+'<br><small>2008/12/'+(7+S.day)+'</small></div></div>';
  P.innerHTML=h;$("pc").classList.toggle("haswin",!!PCW||SMENU>0);
  const PM=$("pcmemo");if(PM)PM.style.visibility=(SMENU||(PCW&&document.body.classList.contains("sm")))?"hidden":"visible";
  const go=a=>{clickSnd();SMENU=0;if(a==="cal"){pcRender();openCal();return}if(a==="form"){pcRender();openDoc(docFORM());$("dvp").dataset.doc="form";bindDoc("form");$("dvt").textContent="函覆警局（稿）.doc";return}if(a==="mail"){S.mflash=0;if(MAILV==="del"||MAILV==="sent")MAILV="in"}PCW=a;pcRender()};
@@ -2489,7 +2530,11 @@ function pcRender(){const P=$("pcb");if(PCW&&!OPEN.includes(PCW))OPEN.push(PCW);
  if($("wmn"))$("wmn").onclick=()=>{PCW=null;clickSnd();pcRender()};
  if($("wmx"))$("wmx").onclick=()=>{WMAX=!WMAX;clickSnd();pcRender()};
  if($("trmail"))$("trmail").onclick=()=>go("mail");
- $("trmute").onclick=()=>{sndCycle();pcRender()};if($("trfs"))$("trfs").onclick=()=>{goFS();setTimeout(pcRender,600)};if($("trhelp"))$("trhelp").onclick=hintAsk;$("trlang").onclick=()=>{if(window.__toggleLang)window.__toggleLang()};
+ $("trmute").onclick=()=>{sndCycle();pcRender()};if($("trfs"))$("trfs").onclick=()=>{goFS();setTimeout(pcRender,600)};if($("trhelp"))$("trhelp").onclick=hintAsk;$("trlang").onclick=()=>{
+ if(sealing48||changing48)return;
+ if(MAILV==="compose"&&(COMP.body||COMP.sub||COMP.to)){
+ if(!confirm(window.__LANG==="sc"?"切换语言会重新载入，未寄出的邮件会丢失。继续吗？":"切換語言會重新載入，未寄出的郵件會遺失。繼續嗎？"))return}
+ save();window.__toggleLang()};
  if($("wx"))$("wx").onclick=()=>{OPEN=OPEN.filter(a=>a!==PCW);PCW=null;clickSnd();pcRender()};
  if(PCW&&BIND[PCW])BIND[PCW]()}
 let MCMSG="",MS=null;
@@ -2518,7 +2563,7 @@ comp(){if(COMPV==="usb")return '<div class="extb"><span id="usbBack">◀ 上一�
   h+='<div class="eh">日記簿（七本）</div>'+ORDER.map(k=>'<div class="ei" data-k="'+k+'"><span class="fic" style="background:'+KIDS[k].cover+'"></span>'+KIDS[k].grade+'年級　'+KIDS[k].name+'<i>'+count(k)+' 頁</i></div>').join('')+'</div><div class="exm">';
   const path={loose:"未分類掃描",sheets:"十八日脫線頁",case:"案件資料",light:"疊圖比對"}[EXF]||"";
   const ready=S.stage===1&&S.filed.length>=LOOSE.length&&LOOSE.every(e=>!e.sm||S.dated[e.id]);
-  h+='<div class="extb"><span id="exback">◀ 上一頁</span><span id="exup">⬆ 上一層</span><span id="exsrch" class="'+(EXQ!==null?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-search);"></i> 搜尋</span>'+(EXQ!==null?'<input id="exq" placeholder="檔名">':'')+'<span id="exnav" class="'+(EXNAV?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> 資料夾</span><span id="exview">▦ 檢視</span>'+(EXF==="loose"?'<span id="exmul" class="'+(EXMULTI?'on':(S.usedMul?'':'nudge'))+'">☑ 多選</span>':'')+'</div><div class="exp"><span class="exa">網址(D)</span><span class="exu"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> Z:'+BS+'分校檔案箱'+(path?BS+path:'')+'</span>'+(ready?'<span class="exb" id="exrep">回報修復室</span>':'')+'</div><div class="exg'+(EXBIG?' big':'')+'">';const QF=t=>EXQ?String(t).indexOf(EXQ)>=0:true;
+  h+='<div class="extb"><span id="exback">◀ 上一頁</span><span id="exup">⬆ 上一層</span><span id="exsrch" class="'+(EXQ!==null?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-search);"></i> 搜尋</span>'+(EXQ!==null?'<input id="exq" placeholder="檔名">':'')+'<span id="exnav" class="'+(EXNAV?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> 資料夾</span><span id="exview">▦ 檢視</span>'+(EXF==="loose"?'<span id="exmul" class="'+(EXMULTI?'on':(S.usedMul?'':'nudge'))+'">☑ 多選</span>':'')+'</div><div class="exp"><span class="exa">網址(D)</span><span class="exu"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> Z:'+BS+'分校檔案箱'+(path?BS+path:'')+'</span>'+(ready?'<span class="exb" id="exrep">回報修復室</span>':'')+'</div><div class="exg'+(EXBIG?' big':'')+'">';const QF=t=>window.__find49(t,EXQ);
   if(EXF==="loose"){const order=LOOSE.map(e=>e.id).sort((a,b)=>sr(a*3.1)-sr(b*3.1)).filter(id=>!S.filed.includes(id));
    const all=LOOSE.map(e=>e.id).sort((a,b)=>sr(a*3.1)-sr(b*3.1));
    h+=order.length?order.map(id=>{const nm='掃描_'+String(all.indexOf(id)+1).padStart(3,"0")+'.jpg';return QF(nm)?'<div class="th'+(EXSEL.includes(id)?' sel':'')+'" data-key="e'+id+'"><div class="tp"><div class="mini">'+pageHTML(E[id])+'</div></div>'+nm+'</div>':''}).join(''):'<div class="exe">這個資料夾是空的。'+(ready?'':'<br>本子裡還有幾頁的日期沒補好。')+'</div>'}
@@ -2528,7 +2573,7 @@ comp(){if(COMPV==="usb")return '<div class="extb"><span id="usbBack">◀ 上一�
   h+='</div>';if(EXF==="loose"&&EXMULTI)h+='<div class="exact">已選 '+EXSEL.length+' 張　移到：'+ORDER.map(k=>'<span data-mv="'+k+'">'+KIDS[k].name+'</span>').join('')+'</div>';
   return h+'</div></div>'},
 mail(){const tb='<div class="oetb"><span id="oenew"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-mail);"></i> 建立郵件</span><span id="oere">↩ 回覆</span><span id="oefw">↪ 轉寄</span><span id="oepr"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-print);"></i> 列印</span><span id="oedel">✕ '+(MAILV==="del"?'還原':'刪除')+'</span><span id="oesr">⇅ 傳送/接收</span><span id="oeab"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-contacts);"></i> 通訊錄</span></div>';
-  if(MAILV==="compose")return tb+'<div class="cmp"><label><b>收件者</b><input id="cto" list="cdl"><datalist id="cdl">'+contacts().map(c=>'<option value="'+c+'">').join('')+'</datalist></label><label><b>主旨</b><input id="csub"></label><textarea id="cbody"></textarea><span class="cbtn" id="csend">傳　送</span></div>';
+  if(MAILV==="compose")return tb+'<div class="cmp"><label><b>收件者</b><input id="cto" list="cdl"><datalist id="cdl">'+contacts().map(c=>'<option value="'+(window.__cv?window.__cv(c):c)+'">').join('')+'</datalist></label><label><b>主旨</b><input id="csub"></label><textarea id="cbody"></textarea><span class="cbtn" id="csend">傳　送</span></div>';
   if(MAILV==="ab")return tb+'<div class="ctl"><b>通訊錄</b>（點一下寫信）'+contacts().map(c=>'<div data-c="'+c+'">'+c+'</div>').join('')+'</div>';
   const D=S.pc.del||{};let L=MAILV==="sent"?(S.pc.out||[]).map((o,i)=>({id:"o"+i,from:"寄給："+o.to,to:o.to,sub:o.sub||"（無主旨）",body:o.body.replace(/</g,"&lt;").replace(/\n/g,"<br>"),d:o.d,at:o.at})).reverse():inbox().filter(m=>MAILV==="del"?D[m.id]:!D[m.id]&&((MAILV==="tips")===String(m.sub).includes("（提示）")));
   if(MSEL&&!L.find(m=>m.id===MSEL))MSEL=null;if(!MSEL&&L.length)MSEL=L[0].id;if(MSEL&&MAILV!=="sent")S.pc.read[MSEL]=true;save();
@@ -2613,7 +2658,7 @@ box(){const P=$("pcb");const nav=f=>{if(EXF!==f)EXH.push(EXF);EXF=f;EXSEL=[];EXM
   if($("exmul"))$("exmul").onclick=()=>{EXMULTI=!EXMULTI;EXSEL=[];clickSnd();pcRender()};
   if($("exrep"))$("exrep").onclick=()=>{$("exrep").onclick=null;keys(5);sendRepair()};if($("exlv"))$("exlv").onclick=openLV},
 mail(){const P=$("pcb");const cur=()=>{const L=MAILV==="sent"?[]:inbox();return L.find(m=>m.id===MSEL)};
-  const compose=(to,sub,body)=>{COMP={to:to||"",sub:sub||"",body:body||""};MAILV="compose";clickSnd();pcRender()};
+  const compose=(to,sub,body)=>{const display49=t=>window.__cv?window.__cv(t||""):t||"";COMP={to:display49(to),sub:display49(sub),body:display49(body)};MAILV="compose";clickSnd();pcRender()};
   $("oenew").onclick=()=>compose();
   $("oere").onclick=()=>{const m=cur();if(!m){thud();return}compose(m.from.replace(/　敬上$/,""),"回覆："+m.sub,"\n\n----- 原始郵件 -----\n"+m.body.replace(/<br>/g,"\n").replace(/<[^>]+>/g,""))};
   $("oefw").onclick=()=>{const m=cur();if(!m){thud();return}compose("","轉寄："+m.sub,"\n\n----- 轉寄郵件 -----\n"+m.body.replace(/<br>/g,"\n").replace(/<[^>]+>/g,""))};
@@ -2622,13 +2667,13 @@ mail(){const P=$("pcb");const cur=()=>{const L=MAILV==="sent"?[]:inbox();return 
   $("oesr").onclick=()=>{keys(2);if(MAILV==="compose"||MAILV==="ab")MAILV="in";mailDing();pcRender()};
   $("oeab").onclick=()=>{MAILV="ab";clickSnd();pcRender()};
   P.querySelectorAll(".ctl [data-c]").forEach(e=>e.onclick=()=>compose(e.dataset.c));
-  if($("search35"))$("search35").oninput=function(){const norm=t=>(window.__s2t?window.__s2t(t):t).replace(/\s/g,"");P.querySelectorAll(".mi[data-m]").forEach(x=>x.hidden=!norm(x.textContent).includes(norm(this.value)))};P.querySelectorAll(".mfold span").forEach(e=>e.onclick=()=>{MAILV=e.dataset.v;MSEL=null;clickSnd();pcRender()});
+  if($("search35"))$("search35").oninput=function(){P.querySelectorAll(".mi[data-m]").forEach(x=>x.hidden=!window.__find49(x.textContent,this.value))};P.querySelectorAll(".mfold span").forEach(e=>e.onclick=()=>{MAILV=e.dataset.v;MSEL=null;clickSnd();pcRender()});
   if(MAILV==="compose"){const to=$("cto"),su=$("csub"),bo=$("cbody");to.value=COMP.to;su.value=COMP.sub;bo.value=COMP.body;to.oninput=()=>COMP.to=to.value;su.oninput=()=>COMP.sub=su.value;bo.oninput=()=>COMP.body=bo.value;setTimeout(()=>(COMP.to?bo:to).focus(),30);
    $("csend").onclick=()=>{if(!COMP.to.trim()){thud();to.focus();return}keys(6);S.pc.out=S.pc.out||[];const c=clk().match(/(上午|下午) (\d\d):(\d\d)/);let hh=+c[2];if(c[1]==="下午"&&hh<12)hh+=12;S.pc.out.push({to:COMP.to.trim(),sub:COMP.sub,body:COMP.body,d:S.day,at:String(hh).padStart(2,"0")+":"+c[3]});const r=mailReply(COMP.to.trim(),COMP.body);later(r[0],r[1],r[2],r[0]==="系統管理員"?5000:20000);COMP={to:"",sub:"",body:""};MAILV="sent";MSEL=null;save();pcRender()};return}
   P.querySelectorAll(".mi").forEach(e=>e.onclick=()=>{MSEL=e.dataset.m;clickSnd();pcRender()});P.querySelectorAll(".att").forEach(e=>e.onclick=()=>{const d=e.dataset.d;if(d==="gw0"||d==="cf0"){S.seen[d]=true;save();openFold(d);return}openAtt(d,e.textContent.trim())})},
  gw(){$("pcb").querySelectorAll(".gt").forEach(e=>e.onclick=()=>{GWtab=e.dataset.t;clickSnd();pcRender()});const s=$("gsend");if(s)s.onclick=()=>{const ag=$("gag").value,ask=$("gask").value;if(!ag||!ask){s.classList.add("nope");setTimeout(()=>s.classList.remove("nope"),400);return}
-  const n=S.pc.sent.length;const t=new Date();S.pc.sent.push({n,ag,ask,d:S.day,ts:Date.now()+45000,at2:"16:"+String(10+n).padStart(2,"0")});save();keys(6);thud();busyMail();pcRender()}},
- hr(){const i=$("hrin");{const c=document.querySelector("[data-q35c]");if(c)c.onclick=()=>{S.pc.hrq=[];save();pcRender()}}document.querySelectorAll("[data-q35]").forEach(x=>x.onclick=()=>{i.value=S.pc.hrq.slice(-8)[x.dataset.q35];$("hrgo").click()});const go=()=>{const q=i.value;const r=hrLookup(q);if(!r)return;keys(q.length);HRres=r;const c=(q||"").replace(/[\s　]/g,"");if(c&&!S.pc.hrq.includes(c))S.pc.hrq.push(c);if(S.day>=4&&r===HR["邱秀蓮"])S.pc.xl=true;if(r.indexOf("E-117")>=0){S.pc.e117=S.pc.e117||[];if(!S.pc.e117.includes(c))S.pc.e117.push(c)}if(r.indexOf("E-117")>=0&&/春田/.test(window.__s2t?window.__s2t(c):c))S.selfq=true;save();pcRender();setTimeout(()=>$("hrin")&&$("hrin").focus(),30)};
+  const n=S.pc.sent.length;const t=new Date();S.pc.sent.push({n,ag,ask,d:S.day,ts:Date.now()+45000,at2:replyClock48(45000)});save();keys(6);thud();busyMail();pcRender()}},
+ hr(){const i=$("hrin");{const c=document.querySelector("[data-q35c]");if(c)c.onclick=()=>{S.pc.hrq=[];HRres="";save();pcRender()}}document.querySelectorAll("[data-q35]").forEach(x=>x.onclick=()=>{i.value=S.pc.hrq.slice(-8)[x.dataset.q35];$("hrgo").click()});const go=()=>{const q=i.value;const r=hrLookup(q);if(!r)return;keys(q.length);HRres=r;const c=(q||"").replace(/[\s　]/g,"");if(c)S.pc.hrq=[...S.pc.hrq.filter(x=>x!==c),c].slice(-8);if(S.day>=4&&r===HR["邱秀蓮"])S.pc.xl=true;if(r.indexOf("E-117")>=0){S.pc.e117=S.pc.e117||[];if(!S.pc.e117.includes(c))S.pc.e117.push(c)}if(r.indexOf("E-117")>=0&&/春田/.test(window.__s2t?window.__s2t(c):c))S.selfq=true;save();pcRender();setTimeout(()=>$("hrin")&&$("hrin").focus(),30)};
   $("hrgo").onclick=go;i.onkeydown=ev=>{if(ev.key==="Enter")go();else keys(1)};setTimeout(()=>i.focus(),50)},
 web(){const P=$("pcb");const nav=pp=>{WEBH.push(WEBP);WEBP=pp;IEDD=null;if(pp!=="nf"){S.seen["w_"+pp]=true;save()}clickSnd();pcRender()};
   P.querySelectorAll(".bfav span,.bview [data-p],.iedd [data-p]").forEach(e=>e.onclick=ev=>{ev.stopPropagation();nav(e.dataset.p)});
@@ -2689,7 +2734,7 @@ function endSeq(how){if(S.done)return;S.done=true;save();hideOv();$("lv").style.
   say('<div class="hk">七本都寫過字，<br>又都被擦掉了。</div>',7200);
   say('<div class="hk">明天一早，連同其他頁一起送過去。</div><div class="hk sg">──修復室　林</div>',12200);
   setTimeout(()=>{bt.style.opacity=0;setTimeout(()=>{$("tab").style.display="none";S.sh=ORDER.slice();S.onL=[];startDay(2)},2600)},18500)},15500)}
-const VER="v1.47";
+const VER="v1.49";
 function VB(t,blank){return metaE().includes("true")?'<span class="blnk fill">　'+t+'　</span>':'<span class="blnk">'+blank+'</span>'}
 function openAtt(d,name){S.seen[d]=true;S.an=S.an||{};if(name)S.an[d]=name;S.rec=["@"+d].concat((S.rec||[]).filter(x=>x!=="@"+d)).slice(0,5);save();openDoc(d==="dk"?DAIKE:d==="zxs"?ZX_STATEMENT:d==="fx"?FORENSIC:FOREMAN+'<div class="fmnote">'+FOREMAN_NOTE+'</div>',1);$("dvt").textContent=(S.an||{})[d]||"文件檢視";buildFolders()}
 let PTN=0;setInterval(()=>{if(S.ended||document.hidden||$("cover"))return;S.pt=S.pt||{};S.pt[S.day]=(S.pt[S.day]||0)+5;if(++PTN%6===0)save()},5000);
