@@ -2248,7 +2248,7 @@ function docFORM(){if(sealing48)return '<h3>已用印，公文送出中…</h3>'
  '五、附件：<br>　　'+chk("att1","學童日記簿影本（十一月十六至十八日）")+(S.seen.letter?'<br>　　'+chk("att2","溫立衡老師推薦信影本"):'')+(S.seen.fm?'<br>　　'+chk("att3","第三工班工頭日誌影本"):'')+'<br>';
  if(S.seen.letter)h+='六、副本：<br>　　'+chk("mail","推薦信影本另寄修繕案捐贈人六名")+'<br>';
  h+='<div class="rm">承辦人　　　　　科長　　　　　處長</div>';
- if(S.day>=5&&S.form.date&&S.form.killer&&causeOpts().some(x=>x[0]===S.form.cause))h+='<div style="margin-top:8px;transform:rotate(-1.5deg);display:inline-block;background:#fbf3a6;padding:6px 14px;font-size:14px;box-shadow:1px 2px 4px rgba(0,0,0,.25)">吳：用了印就收不回來。</div><div class="seal" id="seal">用印<br>送出</div>';return h}
+ if(S.day>=5&&S.form.date&&S.form.killer&&causeOpts().some(x=>x[0]===S.form.cause))h+='<div style="margin-top:8px;transform:rotate(-1.5deg);display:inline-block;background:#fbf3a6;padding:6px 14px;font-size:14px;box-shadow:1px 2px 4px rgba(0,0,0,.25)">吳：'+(!S.tlDone?'十七日的時間還沒核對。<br>':S.compare57!==3?'時間表下面還有七本日記可以核對。<br>':'')+(!S.form.why?'第四欄還空著。<br>':'')+'用了印就收不回來。</div><div class="seal" id="seal">用印<br>送出</div>';return h}
 /* ---------- 第五天：十七日時間表 ---------- */
 const DAD_CHIPS=[["p", "春田（十一月十五日）", "姊姊ㄎㄨ了。她說ㄅㄨˊ要去山那邊。晚上爸爸ㄔㄨ去了。"], ["v", "家訪紀錄簿（十一月十五日）", "許家。家長同意，下週帶她下山。費用由本人負擔。"], ["y", "正雄（十一月十六日）", "今天幫老帀搬作業。看到老帀的簿子。下禮拜。"], ["q", "許添財筆錄（附記）", "曾進財稱，許某十五日晚亦曾來，稍坐即回。"], ["u", "春梅（十一月十五日）", "爸爸說下禮拜我就要走了我問去哪裡爸爸不說"], ["x", "工頭日誌（十六日）", "陰。鋸木三車。陳火土腳扭傷，休。"]];let DADPK=[];
 function dadHTML(){let h='<div class="dadw">';
@@ -2263,6 +2263,44 @@ function bindDad(){const p=$("dvp");const re=()=>{if(p.dataset.doc!=="tl"||$("dv
    thud();S.dadMiss=(S.dadMiss||0)+1;DADPK=[];save();if(S.dadMiss>=2&&$("trhelp"))$("trhelp").classList.add("blink");re();return}re()})}
 function tlReady(){return S.seen.zxs&&S.seen.fx&&S.seen.fm&&S.rv.sf}
 function tlOk(){const o=S.tl||[];if(o.length<7||o.some(x=>!x))return false;if(new Set(o).size!==7||!TL_CHIPS.every(c=>o.includes(c[0])))return false;const ix=k=>o.indexOf(k);return TL_ORDER.every(([a,b])=>ix(a)<ix(b))}
+function compare57(n=S.compare57||0){
+ const old=n===2;
+ const Q=["十七日，哪兩個孩子根本沒到學校？","哪一頁能說明，在溪邊等的人沒法替正雄證明誰進過教室？","找一頁能核對這個稱呼的舊日記。"];
+ const ask=old?'<div class="slip57"><b>刑事組傳真　12 月 12 日</b><br>邱正雄　第二次到案說明（節錄）<br>問：你說你一直坐在學校後面。聽見過什麼？<br>答：有人叫我。<br>問：誰？<br>答：我爸。<br>問：他怎麼叫的？<br>答：邱正雄。三個字。<br>問：怎麼知道是你爸？<br>答：他自己跟我說的。</div>':'';
+ let h='<div class="top57"><b>卷內比對　／　七本日記</b><span>'+(n===3?'已核對':(n+1)+' / 3')+'</span></div>';
+ if(n===3)return h+'<div class="slip57">許春梅、許春田都在家採茶。羅淑芬在溪邊，看不見教室的門。<br><br>九月十二日　「爸爸在外面喊阿雄。」<br>十二月十二日　「邱正雄。三個字。」<br><br>問：怎麼知道是你爸？<br>答：他自己跟我說的。</div><p class="note57">他聽見有人叫他。至於是誰叫的，他聽的是爸爸的話。</p><button data-review57>重看七本日記</button>';
+ h+=ask+'<p class="note57">'+Q[n]+'</p><div class="grid57">';
+ for(const k of ORDER){
+ const a=old?E.find(e=>e.k===k&&e.d[0]===9&&(k!=="zx"||e.d[1]===12)&&e.t):null;
+ const text=old?a.t:ERASED[k];
+ h+='<button type="button" data-book57="'+k+'" aria-pressed="false" style="--ink57:'+KIDS[k].cover+'"><b>'+KIDS[k].name+'　'+(old?a.d.join('/'):'11/17')+'</b><span>'+text.replace(/\n/g,"<br>")+'</span></button>'
+ }
+ return h+'</div><div class="foot57"><button data-test57>核對選頁</button><button data-clear57>重選</button><span aria-live="polite">'+(old?'翻回九月。':n?'選一頁。':'選兩頁。')+'</span></div>'
+}
+function bind57(){
+ const root=$("compare57");if(!root)return;
+ const draw=()=>{root.innerHTML=compare57();bind57();root.scrollIntoView({block:"start"})};
+ const n=S.compare57||0;
+ if(n===3){
+ const show=page=>{
+ root.innerHTML=compare57(page);
+ const foot=root.querySelector(".foot57");
+ foot.innerHTML='<button data-flip57>'+(page===2?'重看十一月':'重看九月與筆錄')+'</button><button data-back57>回到核對結果</button>';
+ foot.querySelector("[data-flip57]").onclick=()=>show(page===2?0:2);
+ foot.querySelector("[data-back57]").onclick=draw;
+ root.querySelectorAll("[data-book57]").forEach(b=>b.disabled=true);
+ root.querySelector(".note57").textContent=page===2?"九月　日記摘錄":"十一月十七日　擦痕";
+ root.scrollIntoView({block:"start"})};
+ root.querySelector("[data-review57]").onclick=()=>show(0);return}
+ const picked=new Set(),goal=[["cm","ct"],["sf"],["zx"]][n],msg=root.querySelector("[aria-live]");
+ const buttons=[...root.querySelectorAll("[data-book57]")];
+ const paint=()=>{buttons.forEach(b=>b.setAttribute("aria-pressed",String(picked.has(b.dataset.book57))));msg.textContent="已選 "+picked.size+" / "+goal.length};
+ buttons.forEach(b=>b.onclick=()=>{const k=b.dataset.book57;if(picked.has(k))picked.delete(k);else{if(picked.size===goal.length)picked.delete(picked.values().next().value);picked.add(k)}paint()});
+ root.querySelector("[data-clear57]").onclick=()=>{picked.clear();paint()};
+ root.querySelector("[data-test57]").onclick=()=>{if(picked.size!==goal.length){msg.textContent="還少一頁。";if(!picked.size)msg.textContent="先選日記。";return}
+ if(!goal.every(k=>picked.has(k))){msg.textContent=["找兩個在同一處幫家裡做事的孩子。","誰寫了從哪裡看不到門？","哪一頁寫了爸爸喊人的原話？"][n];return}
+ S.compare57=n+1;save();pencil(3,.08);draw();renderMemo()}
+}
 function docTL(){if(!S.tl||S.tl.length!==7)S.tl=[null,null,null,null,null,null,null];const o=S.tl;const ord=S.tlDone||tlOk();
  let h='<h3 style="letter-spacing:.15em">十一月十六日～十七日</h3><div class="sub">依時間先後排列（自製）</div><div class="tlhint">點紙條再點格子。已放好的紙條可以點回來。</div><div class="tlw"><div class="tlslots">';
  const swap=!ord&&o.every(Boolean);
@@ -2270,25 +2308,25 @@ function docTL(){if(!S.tl||S.tl.length!==7)S.tl=[null,null,null,null,null,null,n
  if(ord)h=h.replace('點紙條再點格子。已放好的紙條可以點回來。',S.tlDone?'已完成比對。':'點出兩張互相矛盾的紙條。');
  o.forEach((k,i)=>{const c=k&&TL_CHIPS.find(x=>x[0]===k);h+='<div class="tls" data-i="'+i+'"><span class="tln">'+(i+1)+'</span>'+(swap&&i?'<button class="swap45" data-up="'+i+'" aria-label="第'+(i+1)+'張與上一張交換">↑</button>':'')+(c?'<div class="tlc in'+(TLPK.includes(k)?' pk':'')+'" data-k="'+k+'"><small>'+c[1]+'</small>'+c[2]+'</div>':'')+'</div>'});
  h+='</div><div class="tlpool">'+TL_CHIPS.filter(c=>!o.includes(c[0])).map(c=>'<div class="tlc'+(TLSEL===c[0]?' pk':'')+'" data-k="'+c[0]+'"><small>'+c[1]+'</small>'+c[2]+'</div>').join('')+'</div></div>';
- if(S.tlDone)h+='<div class="tldone">'+TH('正雄說，他一個人在學校後面坐到天黑。<br>可是四點二十分，他在工寮哭著找爸爸。<br>他為什麼要說謊？那段時間，誰進過教室？','#333')+'</div>'+dadHTML();
+ if(S.tlDone)h+='<div class="tldone">'+TH('正雄說，他一個人在學校後面坐到天黑。<br>可是四點二十分，他在工寮哭著找爸爸。<br>他為什麼要說謊？那段時間，誰進過教室？','#333')+'</div><section id=compare57>'+compare57()+'</section>'+dadHTML();
  else if(ord)h+='<div class="tlq">順序排好了。<br>這七張裡，有兩張不可能同時為真。點出那兩張。'+(S.pairMiss?' <br>再比一次。同一個人能在那段時間裡，同時待在兩個地方嗎？':'')+'</div>';
  else h+='<div class="maphint">'+(o.every(Boolean)?'七張都在了。'+(o[0]!=="g"?"先看工頭日誌，有一則是前一天的。":o.indexOf("a")>o.indexOf("b")||o.indexOf("b")>o.indexOf("c")?"試著從正雄離開教室那一刻往回想。":"把有時刻的記錄對一遍，再看天黑前後。")+'':'已放 '+o.filter(Boolean).length+'／7　點一下已放好的紙條可取回。')+(S.tlH&&S.tlH.length?'　<button id="undoTL">復原上一步</button>':'')+'</div>';return h}
-function bindTL(){const p=$("dvp");if(S.tlDone){bindDad();return}const re=()=>{const y=p.scrollTop;p.innerHTML=docTL();bindTL();p.scrollTop=y};
+function bindTL(){const p=$("dvp");if(S.tlDone){bindDad();bind57();return}const re=()=>{const y=p.scrollTop;p.innerHTML=docTL();bindTL();p.scrollTop=y};
  p.querySelectorAll(".swap45").forEach(btn=>btn.onclick=ev=>{
  ev.stopPropagation();const i=+btn.dataset.up,a=S.tl;(S.tlH??=[]).push(a.slice());if(S.tlH.length>30)S.tlH.shift();
  [a[i-1],a[i]]=[a[i],a[i-1]];TLSEL=null;TLPK=[];save();flip();re();
  p.querySelector(".tlq")?.scrollIntoView({block:"nearest"})
  });
- if($("undoTL"))$("undoTL").onclick=()=>{if(!S.tlH||!S.tlH.length)return;S.tl=S.tlH.pop();TLSEL=null;TLPK=[];save();re()};
+ if($("undoTL"))$("undoTL").onclick=()=>{if(!S.tlH||!S.tlH.length)return;S.tl=S.tlH.pop();TLSEL=null;TLPK=[];save();re();renderMemo()};
  if(tlOk()){p.querySelectorAll(".tls .tlc").forEach(t=>t.onclick=()=>{const k=t.dataset.k;TLPK=TLPK.includes(k)?TLPK.filter(x=>x!==k):[...TLPK,k];pencil(1,.05);
    if(TLPK.length===2){const ok=TLPK.includes("b")&&TLPK.includes("c");if(ok){S.tlDone=true;delete S.tlH;delete S.lastTL;TLPK=[];save();renderMemo();pencil(8,.2);setTimeout(()=>organ(MOTIF.slice(0,5),0),400);re();setTimeout(()=>{const d=$("dvp").querySelector(".tldone");if(d)d.scrollIntoView({behavior:"smooth",block:"nearest"})},300);return}
     thud();if(!S.tlT)S.tlT=Date.now();save();TLPK=[];S.pairMiss=(S.pairMiss||0)+1;save()}re()});return}
- const place=(k,i)=>{if(S.tl[i]||S.tl.includes(k))return false;(S.tlH??=[]).push(S.tl.slice());if(S.tlH.length>30)S.tlH.shift();S.tl[i]=k;TLSEL=null;save();thud();if(k==="g"&&i===0)organ([[110,1.6]],.12);if(S.tl.every(x=>x)&&!tlOk()&&!S.tlT){S.tlT=Date.now();save()}re();if(tlOk())setTimeout(()=>{const q=$("dvp").querySelector(".tlq");if(q)q.scrollIntoView({behavior:"smooth",block:"nearest"})},200);return true};
+ const place=(k,i)=>{if(S.tl[i]||S.tl.includes(k))return false;(S.tlH??=[]).push(S.tl.slice());if(S.tlH.length>30)S.tlH.shift();S.tl[i]=k;TLSEL=null;save();renderMemo();thud();if(k==="g"&&i===0)organ([[110,1.6]],.12);if(S.tl.every(x=>x)&&!tlOk()&&!S.tlT){S.tlT=Date.now();save()}re();if(tlOk())setTimeout(()=>{const q=$("dvp").querySelector(".tlq");if(q)q.scrollIntoView({behavior:"smooth",block:"nearest"})},200);return true};
  p.querySelectorAll(".tls").forEach(sl=>sl.addEventListener("click",ev=>{if(ev.target.closest(".tlc"))return;if(TLSEL)place(TLSEL,+sl.dataset.i)}));
- p.querySelectorAll(".tls .tlc").forEach(t=>t.onclick=()=>{TLSEL=null;(S.tlH??=[]).push(S.tl.slice());if(S.tlH.length>30)S.tlH.shift();S.tl[S.tl.indexOf(t.dataset.k)]=null;save();flip();re()});
+ p.querySelectorAll(".tls .tlc").forEach(t=>t.onclick=()=>{TLSEL=null;(S.tlH??=[]).push(S.tl.slice());if(S.tlH.length>30)S.tlH.shift();S.tl[S.tl.indexOf(t.dataset.k)]=null;if(S.tlH.length>30)S.tlH.shift();save();flip();re();renderMemo()});
  p.querySelectorAll(".tlpool .tlc").forEach(t=>{let sx,sy,on=false,mv=false;
  t.onpointerdown=ev=>{ev.preventDefault();on=true;mv=false;try{t.setPointerCapture(ev.pointerId)}catch(e){}sx=ev.clientX;sy=ev.clientY};
- t.onpointermove=ev=>{if(!on)return;if(Math.hypot(ev.clientX-sx,ev.clientY-sy)>8){mv=true;t.classList.add("drag")}if(mv)t.style.transform="translate("+(ev.clientX-sx)/SC/DZ()+"px,"+(ev.clientY-sy)/SC/DZ()+"px)"};
+ t.onpointercancel=()=>{on=false;mv=false;t.classList.remove("drag");t.style.transform="";t.style.pointerEvents=""};t.onpointermove=ev=>{if(!on)return;if(Math.hypot(ev.clientX-sx,ev.clientY-sy)>8){mv=true;t.classList.add("drag")}if(mv)t.style.transform="translate("+(ev.clientX-sx)/SC/DZ()+"px,"+(ev.clientY-sy)/SC/DZ()+"px)"};
  t.onpointerup=ev=>{if(!on)return;on=false;t.classList.remove("drag");if(!mv){TLSEL=TLSEL===t.dataset.k?null:t.dataset.k;pencil(1,.05);re();return}
   t.style.pointerEvents="none";const el=document.elementFromPoint(ev.clientX,ev.clientY);t.style.pointerEvents="";const sl=el&&el.closest&&el.closest(".tls");
   if(sl&&place(t.dataset.k,+sl.dataset.i))return;t.style.transition="transform .35s";t.style.transform="";setTimeout(()=>t.style.transition="",400)}})}
@@ -2306,7 +2344,7 @@ function bindDoc(id){const p=$("dvp");
  if(id==="dy"){p.querySelectorAll(".ar").forEach(e=>e.onclick=()=>{const a=e.dataset.a;if(S.req.includes(a))return;PICK=PICK.includes(a)?PICK.filter(x=>x!==a):[...PICK,a];pencil(2,.1);p.innerHTML=docDY();bindDoc("dy")});
   const s=$("dysend");if(s)s.onclick=()=>{S.req.push(...PICK);const got=[...PICK];PICK=[];save();thud();p.innerHTML=docDY();bindDoc("dy");setTimeout(()=>arrive(got),14000)}}
  if(id==="env"){$("ecL").onclick=()=>{S.seen.letter=true;save();openDoc(LETTER,"letter")};$("ecS").onclick=()=>{S.seen.slip=true;save();openDoc('<div class="slip">'+SLIP+'</div>',"slipdoc")}}
- if(id==="form"){p.querySelectorAll(".opt").forEach(e=>e.onclick=()=>{if(sealing48)return;const f=e.dataset.f;if(f==="date")S.form.date=+e.dataset.v;else if(f==="killer"||f==="cause"||f==="why")S.form[f]=e.dataset.v;else S.form[f]=!S.form[f];save();pencil(3,.08);p.innerHTML=docFORM();bindDoc("form")});
+ if(id==="form"){p.querySelectorAll(".opt").forEach(e=>e.onclick=()=>{if(sealing48)return;const f=e.dataset.f;if(f==="date")S.form.date=+e.dataset.v;else if(f==="killer"||f==="cause"||f==="why")S.form[f]=e.dataset.v;else S.form[f]=!S.form[f];save();pencil(3,.08);const y=p.scrollTop;p.innerHTML=docFORM();bindDoc("form");p.scrollTop=y;renderMemo()});
   const s=$("seal");if(s)s.onclick=()=>{if(sealing48)return;sealing48=true;
  const submitted={...S.form};
  if(!S.seen.letter&&!S.seen.zxs)delete submitted.why;
@@ -2434,8 +2472,8 @@ function endDocs(e){const P=(t,b,c)=>'<div class="edoc paper'+(c?" "+c:"")+'"><h
  if((e==="diary"||e==="mail")&&S.form.killer==="zeng")return[pol(why18()),zg];
  if(e==="diary")return[pol(why18()),P("訪查紀錄　續頁（影本）","1979年一月至三月<br>關係人蔡金水，三度到案說明，<br>均稱十七日晨已下山，不知情。<br>查無實據，未予移送。<br><br>1981年　蔡某遷離北嶺，設籍高雄縣。<br>2003年　死亡。<br><br>本案無人再問。","copy"),P("修繕工程　竣工報告","2009年二月<br>講台前地板全面更新。<br>門口銅牌："+plaque(DONORS.join("　")+"　敬立")),P("上楓坑天氣日記","<div class='blogend'>2009.02.21<br>上午七點十分。晴。八度。<br>教室修好了。地板是新的。<br>我們六個人去看。<br>沒有人說話。</div>")];
  if(e==="mail")return[pol(why18()),P("捐款收據（第二筆）",DONORS.map(n=>n+"　金額：與第一筆相同").join("<br>")+"<br>附言欄：六份皆空白<br>指定用途：講台前地板，改鋪水泥。"),P("上楓坑分校　校友聚會簽到簿","2009年十一月十七日<br>黃永福　葉美玉　羅淑芬　邱正義　許春田<br>（邱正雄　未到）<br><br>2010年十一月十七日<br>（無人簽到）")];
- if(e==="acc")return[pol("依教育處函覆，教師最後到校日為十一月十七日。死因"+(S.form.cause==="neck"?"雖為扼頸窒息，":"為後腦撞擊，")+"行為人為學童邱正雄，行為時未滿十四歲，不罰。"),P("捐贈撤回申請書","2009年一月<br>捐贈人代表：邱正雄<br>事由：撤回修繕案捐款全數。<br>說明：<s>不是我</s>（塗掉）"),P("修繕工程　停工通知","教室地板維持掀起狀態，覆帆布。<br>工程無限期停工。"),P("溪埔鄉親討論區","<div class='blogend'>聽說哥　2009-01-09 02:13<br>不是他。<br>（本文已被作者刪除）</div>"),P("邱正義　來信","承辦人您好：<br><br>報紙登出我哥名字那天，他去工寮那邊坐了一整天。<br>他沒有說話。他一直都不說話。<br><br>我以前也以為是他。<br>現在，我不知道了。<div style='text-align:right'>邱正義</div>")];
- const zx2=P("到案說明（摘要）　第三次","2008年十二月二十二日　說明人：邱正雄<br>問：前兩次你都說，你一個人在學校後面坐到天黑。<br>答：對。<br>問：今天還是這樣說嗎？<br>答：我要從跑出教室那裡改。<br>問：十一月十七日放學後，老師跟你說了什麼？<br>答：老師說，我姊姊不是去山下念書，是被帶去山那邊做事。是我爸點頭的。<br>　　老師說，春梅下禮拜也要被帶走。他不會讓她走。星期一他要去報警。<br>　　我說老師騙人。我推了老師。老師往後倒，頭撞到爐子，就不動了。<br>　　我叫他，他沒有回答。我以為我把老師打死了。<br>問：然後你去了哪裡？<br>答：工寮。我去找我爸。<br>問：之後呢？<br>答：我爸叫我在學校後面等。他一個人進教室，過了很久才出來。<br>問：在外面聽見什麼？<br>答：有人叫我。<br>問：你父親？<br>答：我爸叫我阿雄。從來不連姓一起叫。<br>　　裡面叫的是邱正雄。<br>問：你有沒有答應？<br>答：我差一點就答「有」。<br>　　我爸出來說，老師死了，是你推死的。<br>　　我說我明明聽到有人叫我。他說，是他在叫。<br>　　他說，山上的事，山上自己處理。前一天崙後的人來過工寮了，大人都知道，小孩子不要多嘴。<br>　　他說，以後有人問，你就說你一個人在學校後面坐到天黑，不准說來過工寮。<br>問：後來你信了誰？<br>答：我爸。我信了三十年。<br>問：十八號那篇日記，是誰寫給大家抄的？<br>答：我。<br>問：「坐在學校後面，一直坐到天黑。」這句呢？<br>答：那句是我爸教我背的。<br>　　我以為，只要說是我，事情就會停在我這裡。");
+ if(e==="acc")return[pol("依教育處函覆，教師最後到校日為十一月十七日。"+(S.form.cause==="neck"?"補充鑑定研判死因為扼頸窒息，與邱正雄所述經過不符。":"")+(S.form.cause==="unk"?"貴處未能確認死因。":S.form.cause==="head"?"貴處函覆死因為後腦撞擊鐵爐基座。":"")+"本局仍依邱正雄首次到案說明，將本案列為學童過失。邱正雄行為時未滿十四歲，不罰。"),P("捐贈撤回申請書","2009年一月<br>捐贈人代表：邱正雄<br>事由：撤回修繕案捐款全數。<br>說明：<s>不是我</s>（塗掉）"),P("修繕工程　停工通知","教室地板維持掀起狀態，覆帆布。<br>工程無限期停工。"),P("溪埔鄉親討論區","<div class='blogend'>聽說哥　2009-01-09 02:13<br>不是他。<br>（本文已被作者刪除）</div>"),P("邱正義　來信","承辦人您好：<br><br>報紙登出我哥名字那天，他去工寮那邊坐了一整天。<br>他沒有說話。他一直都不說話。<br><br>我以前也以為是他。<br>現在，我不知道了。<div style='text-align:right'>邱正義</div>")];
+ const zx2=P("到案說明（摘要）　第三次","2008年十二月二十二日　說明人：邱正雄<br>問：前兩次你都說，你一個人在學校後面坐到天黑。<br>答：對。<br>問：今天還是這樣說嗎？<br>答：我要從跑出教室那裡改。<br>問：十一月十七日放學後，老師跟你說了什麼？<br>答：老師說，我姊姊不是去山下念書，是被帶去山那邊做事。是我爸點頭的。<br>　　老師說，春梅下禮拜也要被帶走。他不會讓她走。星期一他要去報警。<br>　　我說老師騙人。我推了老師。老師往後倒，頭撞到爐子，就不動了。<br>　　我叫他，他沒有回答。我以為我把老師打死了。<br>問：然後你去了哪裡？<br>答：工寮。我去找我爸。<br>問：之後呢？<br>答：我爸叫我在學校後面等。他一個人進教室，過了很久才出來。<br>問：在外面聽見什麼？<br>答：有人叫我。<br>問：你父親？<br>答：'+(S.compare57===3?'小時候有一次，我爸在外面喊我去釘豬圈。<br>　　那天我在日記裡寫的，就是他喊我的那兩個字。<br>　　':'')+'我爸叫我阿雄。從來不連姓一起叫。<br>　　裡面叫的是邱正雄。<br>問：你有沒有答應？<br>答：我差一點就答「有」。<br>　　我爸出來說，老師死了，是你推死的。<br>　　我說我明明聽到有人叫我。他說，是他在叫。<br>　　他說，山上的事，山上自己處理。前一天崙後的人來過工寮了，大人都知道，小孩子不要多嘴。<br>　　他說，以後有人問，你就說你一個人在學校後面坐到天黑，不准說來過工寮。<br>問：後來你信了誰？<br>答：我爸。我信了三十年。<br>問：十八號那篇日記，是誰寫給大家抄的？<br>答：我。<br>問：「坐在學校後面，一直坐到天黑。」這句呢？<br>答：那句是我爸教我背的。<br>　　我以為，只要說是我，事情就會停在我這裡。");
  const wu='<div class="edoc memoend"><div class="mm">'+(S.form.why==="xl"?(S.form.att1&&S.form.att2&&S.form.att3?'吳：<br>第四欄寫對了，<br>附件也都附了。<br>老師那封信，<br>只給警察看嗎？':'吳：<br>第四欄寫對了。<br>附件沒附齊，<br>他們看得懂嗎？'):'吳：<br>放學後談了什麼？<br>第四欄寫<br>「'+({none:"不詳",acc:"功課和日記",money:"家裡欠學校的錢",cm:"許春梅下山讀書的事",tr:"老師自己要調職的事"}[S.form.why]||"不詳")+'」。<br>正雄的筆錄，<br>不是這樣說的。')+'</div></div>';
  if(e==="truth")return[pol("依教育處函覆及法醫補充鑑定，教師最後到校日為十一月十七日，死因為扼頸窒息。行為人邱阿土，已於1997年死亡。教師遭學童邱正雄推倒後昏迷，當時並未死亡。參與搬移遺體之邱正雄等五名學童，當時均未滿十四歲，不另處理。"),zx2,P("修繕工程　竣工報告","2009年三月<br>依原設計完工。<br>門口銅牌："+plaque(DONORS.join("　")+"　敬立")+"<br>附記：捐贈人邱正雄未出席。"),wu];
  const ctp=E.find(x=>x.k==="ct"&&x.d[0]===11&&x.d[1]===16);
@@ -2635,7 +2673,7 @@ function bindMap(){const p=$("dvp");const re=()=>{p.innerHTML=docMAP();bindMap()
  p.querySelectorAll(".plc").forEach(pl=>pl.addEventListener("click",()=>{if(MAPSEL)put(MAPSEL,pl.dataset.p)}));
  p.querySelectorAll("#toks .tok").forEach(t=>{let sx,sy,on=false,mv=false;
  t.onpointerdown=ev=>{ev.preventDefault();on=true;mv=false;try{t.setPointerCapture(ev.pointerId)}catch(e){}sx=ev.clientX;sy=ev.clientY};
- t.onpointermove=ev=>{if(!on)return;if(Math.hypot(ev.clientX-sx,ev.clientY-sy)>8){mv=true;t.classList.add("drag")}if(mv)t.style.transform="translate("+(ev.clientX-sx)/SC/DZ()+"px,"+(ev.clientY-sy)/SC/DZ()+"px)"};
+ t.onpointercancel=()=>{on=false;mv=false;t.classList.remove("drag");t.style.transform="";t.style.pointerEvents=""};t.onpointermove=ev=>{if(!on)return;if(Math.hypot(ev.clientX-sx,ev.clientY-sy)>8){mv=true;t.classList.add("drag")}if(mv)t.style.transform="translate("+(ev.clientX-sx)/SC/DZ()+"px,"+(ev.clientY-sy)/SC/DZ()+"px)"};
  t.onpointerup=ev=>{if(!on)return;on=false;t.classList.remove("drag");if(!mv){MAPSEL=MAPSEL===t.dataset.w?null:t.dataset.w;pencil(1,.05);re();return}
   t.style.pointerEvents="none";const el=document.elementFromPoint(ev.clientX,ev.clientY);t.style.pointerEvents="";const pl=el&&el.closest&&el.closest(".plc");
   if(pl){put(t.dataset.w,pl.dataset.p);return}t.style.transition="transform .35s";t.style.transform="";setTimeout(()=>t.style.transition="",400)}})}
@@ -3049,7 +3087,7 @@ function endSeq(how){if(S.done)return;S.done=true;save();hideOv();$("lv").style.
   say('<div class="hk">七本都寫過字，<br>又都被擦掉了。</div>',7200);
   say('<div class="hk">明天一早，連同其他頁一起送過去。</div><div class="hk sg">──修復室　林</div>',12200);
   setTimeout(()=>{bt.style.opacity=0;setTimeout(()=>{$("tab").style.display="none";S.sh=ORDER.slice();S.onL=[];startDay(2)},2600)},18500)},15500)}
-const VER="v1.55";
+const VER="v1.57";
 function VB(t,blank){return metaE().includes("true")?'<span class="blnk fill">　'+t+'　</span>':'<span class="blnk">'+blank+'</span>'}
 function openAtt(d,name){S.seen[d]=true;S.an=S.an||{};if(name)S.an[d]=name;S.rec=["@"+d].concat((S.rec||[]).filter(x=>x!=="@"+d)).slice(0,5);save();openDoc(d==="dk"?DAIKE:d==="zxs"?ZX_STATEMENT:d==="fx"?FORENSIC:FOREMAN+'<div class="fmnote">'+FOREMAN_NOTE+'</div>',1);$("dvt").textContent=(S.an||{})[d]||"文件檢視";buildFolders()}
 let PTN=0;setInterval(()=>{if(S.ended||document.hidden||$("cover"))return;S.pt=S.pt||{};S.pt[S.day]=(S.pt[S.day]||0)+5;if(++PTN%6===0)save()},5000);
@@ -3414,5 +3452,19 @@ body.sm #stage #lvhint{font-size:22px}
 #edocs .edoc.paper:not(.capsule):not(.bday){max-height:608px;overflow:auto;box-sizing:border-box;width:680px;padding:30px 44px;line-height:1.75}
 #edocs .edoc.paper.witness55{font-size:19px!important;line-height:1.55;width:780px!important;padding:23px 38px!important}
 #edocs .edoc.mailc .mh{margin:-28px -42px 16px}
+#compare57{margin:22px 0;padding:16px;background:#f5efdc;border:1px solid #aa9873;box-shadow:1px 2px 5px #59412520;color:#342b21;font:16px/1.65 serif;text-align:left;scroll-margin-top:8px}
+#compare57 .top57,#compare57 .foot57{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#compare57 .top57{padding-bottom:7px;border-bottom:2px solid #71674c}
+#compare57 .grid57{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:9px}
+#compare57 button{font:inherit;background:#fffcf3;border:1px solid #a0967e;padding:6px 12px;color:inherit;cursor:pointer}
+#compare57 button[data-book57]{text-align:left;display:flex;flex-direction:column;gap:4px;border-top:4px solid var(--ink57);overflow-wrap:anywhere}
+#compare57 button[data-book57] b{color:var(--ink57)}
+#compare57 button[aria-pressed=true]{background:#e3efdc;outline:2px solid #386049;outline-offset:-2px}
+#compare57 button[aria-pressed=true] b:after{content:"　✓"}
+#compare57 .foot57{margin-top:12px;justify-content:flex-start;color:#743725}
+#compare57 [data-test57]{background:#365745;color:white}
+#compare57 .slip57{margin-top:14px;padding:14px;background:#fffdf6;line-height:1.75;border-left:3px solid #8d8268}
+#compare57 .note57{margin:12px 0;font-weight:bold}
+#compare57 button:disabled{opacity:1;cursor:default}body.sm #compare57{font-size:20px}body.sm #compare57 .grid57{grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr))}
 </style></body>
 </html>
