@@ -1641,7 +1641,7 @@ const E=[
  {k:"yf",d:[9,14],p:"B",t:"聽說山豬又來了！！\n這次阿公說兩百五十斤！！\n我覺得明天會變三百斤！！",r:"永福，山豬每天都吃很多。"},
  {k:"yf",d:[9,22],p:"L",t:"聽說老師以前在山下是打棒球的！！\n是正雄說的！！我不相信！！\n老師你是不是？？",r:"是外野，常常漏接。"},
  {k:"yf",d:[10,5],p:"L",t:"聽說春梅以後要去看海！！\n我也要去！！我要帶山豬去！！\n聽說老師明天生日！！不能說是我說的！！",r:"山豬會暈船。"},
- {k:"yf",d:[10,20],p:"L",t:"運材車到校門口都叭叭兩聲！！\n老師星期六坐車下山！！\n聽說是去看女朋友！！\n正雄說不是！！",r:"是去買粉筆。"},
+ {k:"yf",d:[10,20],p:"L",t:"車子叭叭，春田敲兩下，還有人敲回來！！\n老師星期六坐車下山！！\n聽說是去看女朋友！！\n正雄說不是！！",r:"是去買粉筆。下次輕一點。"},
  {k:"yf",d:[11,16],p:"N",t:"聽說下禮拜會下雪！！\n阿公說六十年沒有下過了！！\n我不相信！！",r:"真的下了，老師請大家喝熱湯。"},
 
  {k:"my",d:[9,4],p:"B",dr:"cls",t:"我們班。",r:"每個人都牽到手了。畫得真好。"},
@@ -2208,9 +2208,26 @@ function docCG(){const days=[13,14,15,16,17,18,19,20];const W=[["邱阿土","木
 const freight58='<div class="cargo58"><small>林道線　／　十一月十七日　上行</small><h4>隨車交件存根　〇四七</h4><table><tr><th>起站發車</th><td>16:30</td></tr><tr><th>交件處</th><td>分校口　16:52</td></tr><tr><th>託交</th><td>本校教務處　圖書一包</td></tr><tr><th>收件人</th><td>溫立衡</td></tr><tr><th>簽收</th><td>退回　見背面</td></tr></table></div>';
 const return58='<div class="cargo58 reverse58"><small>〇四七　／　退件事由　十一月十八日補記</small><p>昨天下午到分校口，喇叭按下去就彈不起來。第三工班那位木工過來幫忙。我問他，老師在不在？他說我幫你拿。</p><p>喇叭一停，他還趴在我車窗上跟我講「放我這裡就好」，教室裡同時有個男人喊「邱正雄」。我還說，你看，人在嘛。我沒瞧見裡頭是誰。</p><p>他叫我先走。我說書要老師自己簽，沒簽我就帶回去。今早原包交回教務處。</p><small>經手：司機　林茂生</small></div>';
 function crewNote58(){const t=document.createElement("div");t.innerHTML=docCG();return '<details><summary>對照出工簿　／　第三工班</summary><table class="tb"><tr><th>姓名</th><th>工種</th><th>十一月十七日</th></tr>'+Array.from(t.querySelectorAll("tr")).slice(1).filter(r=>r.cells.length>=8).map(r=>"<tr>"+[0,1,7].map(i=>"<td>"+r.cells[i].innerHTML+"</td>").join("")+"</tr>").join("")+"</table></details>"}
+function lead59(){
+ if(S.lead59)return '<p class="ink58">鉛筆記　／　第'+S.lead59+'天<br>邱阿土在車邊。司機聽見教室有人喊「邱正雄」，沒看見那個人。<br>待問：正雄當時站在哪裡？</p>';
+ const t=document.createElement("div");t.innerHTML=crewNote58();
+ return '<div class="lead59"><p>在存根旁做筆記　／　誰在車窗邊？</p>'+Array.from(t.querySelectorAll("tr")).slice(1).map(tr=>'<button type="button" data-w59="'+(tr.cells[1].textContent==="木工"?1:0)+'">'+tr.cells[0].textContent+'</button>').join("")+'<div data-q59 hidden><p>司機說「人在嘛」。他認出了誰？</p><button data-j59="0">他認出了溫老師的聲音</button><button data-j59="1">他只知道教室裡有人</button></div><p role="status"></p></div>'
+}
+function bind59(box){
+ const q=box.querySelector("[data-q59]");if(!q)return;
+ const out=box.querySelector('[role=status]');
+ box.querySelectorAll("[data-w59]").forEach(b=>b.onclick=()=>{
+ q.hidden=b.dataset.w59!=="1";out.textContent=q.hidden?"存根上還有工種，再對一次。":"";
+ box.querySelectorAll("[data-w59]").forEach(a=>a.setAttribute("aria-pressed",String(a===b)));
+ });
+ q.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+ if(b.dataset.j59==="0"){out.textContent="「我沒瞧見裡頭是誰。」他有說認得聲音嗎？";return}
+ S.lead59=S.day;save();pencil(3,.1);box.querySelector(".lead59").outerHTML=lead59()
+ })
+}
 function loose58(){return '<section class="paper58"><button type="button" data-open58 aria-expanded="false">夾頁　／　交件存根 047　＋</button><div hidden data-inner58></div></section>'}
 function bindLoose58(p){const btn=p.querySelector("[data-open58]");if(!btn)return;const box=p.querySelector("[data-inner58]");
- function show(back){box.innerHTML=(back?return58+crewNote58():freight58)+'<button type="button" data-turn58>'+(back?'翻回正面':'翻到背面　›')+'</button>';box.querySelector("button").onclick=()=>{if(!back){S.read58=true;save()}rustle();show(!back);btn.scrollIntoView({block:"start"})}}
+ function show(back){box.innerHTML=(back?return58+crewNote58()+lead59():freight58)+'<button type="button" data-turn58>'+(back?'翻回正面':'翻到背面　›')+'</button>';bind59(box);box.querySelector("[data-turn58]").onclick=()=>{if(!back){S.read58=true;save()}rustle();show(!back);btn.scrollIntoView({block:"start"})}}
  btn.onclick=()=>{box.hidden=!box.hidden;btn.setAttribute("aria-expanded",String(!box.hidden));btn.textContent="夾頁　／　交件存根 047　"+(box.hidden?"＋":"－");if(!box.hidden){show(false);btn.scrollIntoView({block:"start"})}}}
 function docZY(){let h='<h3 style="letter-spacing:.15em">運材車載運單（影本）</h3><div class="sub">林道線　隨車人員登記　1978年十月至十一月（摘錄）</div><table class="tb"><tr><th>日期</th><th>班次</th><th>上下</th><th>乘客</th><th>分校沿線上下車處</th></tr>';
  RIDES.forEach(r=>{h+='<tr><td>'+r[0][0]+'/'+r[0][1]+'（'+wdn(r[0][0],r[0][1])+'）</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td>'+r[4]+'</td></tr>'});
@@ -2273,20 +2290,20 @@ function tlOk(){const o=S.tl||[];if(o.length<7||o.some(x=>!x))return false;if(ne
 function voiceDesk58(){
  if(S.compare57!==3)return "";
  const evidence='<details><summary>溪邊的兩本日記　11 月 17 日</summary><p>黃永福　「'+ERASED.yf.replace(/\n/g," ")+'」</p><p>羅淑芬　「'+ERASED.sf.replace(/\n/g," ")+'」</p></details><details><summary>第二次筆錄　叫人以前的聲音</summary><p>「車喇叭拖了好長一聲。剛停，就聽見了。」</p></details>';
- return '<section id="voice58" class="paper58"><h4>十七日　／　分校口</h4>'+evidence+loose58()+(S.voice58?'<p class="ink58">16:52　司機聽見兩個聲音。邱阿土還在車窗邊說話，叫正雄的聲音卻從教室裡傳出來。</p><p>給刑事組：請再問正雄一次。父親進教室，究竟是在那一聲之前，還是之後？</p><small>補充意見已隨卷附上</small>':'<p>喇叭剛停的時候，哪一件事有旁人可以證實？</p><div class="answers58"><button data-a58="1">老師親手收了那包書。</button><button data-a58="2">木工說話時，屋裡也有人在說話。</button><button data-a58="3">司機看見老師站在門邊。</button></div><p role="status"></p>')+'</section>'
+ return '<section id="voice58" class="paper58"><h4>十七日　／　分校口</h4>'+evidence+loose58()+(S.voice58?'<p class="ink58">16:52　司機聽見兩個聲音。邱阿土還在車窗邊說話，叫正雄的聲音卻從教室裡傳出來。</p><p>給刑事組：請再問正雄一次。父親進教室，究竟是在那一聲之前，還是之後？</p><small>補充意見已隨卷附上</small>':'<p>喇叭剛停的時候，哪一件事有旁人可以證實？</p><div class="answers58"><button data-a58="1">老師親手收了那包書。</button><button data-a58="2">木工說話時，屋裡也有人在說話。</button><button data-a58="3">司機聽出了溫老師的聲音。</button></div><p role="status"></p>')+'</section>'
 }
 function bindVoice58(){const v=$("voice58");if(!v)return;bindLoose58(v);
  v.querySelectorAll("[data-a58]").forEach(b=>b.onclick=()=>{
- const out=v.querySelector("[role=status]");
+ const out=v.querySelector(".answers58 + [role=status]");
  if(!S.read58){out.textContent="先翻開存根，看看這包書後來去了哪裡。";return}
- if(b.dataset.a58!=="2"){out.textContent=b.dataset.a58==="1"?"收件人是要交給誰。再看簽收欄。":"司機隔著車窗，親眼看到誰？";return}
+ if(b.dataset.a58!=="2"){out.textContent=b.dataset.a58==="1"?"收件人是要交給誰。再看簽收欄。":"他只說聽見有人叫正雄，沒說自己認得聲音。";return}
  S.voice58=true;save();pencil(4,.1);v.outerHTML=voiceDesk58();bindVoice58();$("voice58").scrollIntoView({block:"start"});renderMemo()})}
 function compare57(n=S.compare57||0){
  const old=n===2;
  const Q=["十七日，哪兩個孩子根本沒到學校？","哪一頁能說明，在溪邊等的人沒法替正雄證明誰進過教室？","找一頁能核對這個稱呼的舊日記。"];
  const ask=old?'<div class="slip57"><b>刑事組傳真　12 月 12 日</b><br>邱正雄　第二次到案說明（節錄）<br>問：你說你一直坐在學校後面。聽見過什麼？<br>答：有人叫我。<br>問：誰？<br>答：我爸。<br>問：他怎麼叫的？<br>答：邱正雄。三個字。<br>問：哪個時候？<br>答：車喇叭拖了好長一聲。剛停，就聽見了。<br>問：怎麼知道是你爸？<br>答：他自己跟我說的。</div>':'';
  let h='<div class="top57"><b>卷內比對　／　七本日記</b><span>'+(n===3?'已核對':(n+1)+' / 3')+'</span></div>';
- if(n===3)return h+'<div class="slip57">許春梅、許春田都在家採茶。羅淑芬在溪邊，看不見教室的門。<br><br>九月十二日　「爸爸在外面喊阿雄。」<br>十二月十二日　「邱正雄。三個字。」<br><br>問：怎麼知道是你爸？<br>答：他自己跟我說的。</div><p class="note57">爸爸偶爾會不會也叫全名？把那聲喇叭也記下來。</p><button data-review57>重看七本日記</button>'+voiceDesk58();
+ if(n===3)return h+'<div class="slip57">許春梅、許春田都在家採茶。羅淑芬在溪邊，看不見教室的門。<br><br>九月十二日　「爸爸在外面喊阿雄。」<br>十二月十二日　「邱正雄。三個字。」<br><br>問：怎麼知道是你爸？<br>答：他自己跟我說的。</div><p class="note57">'+(S.lead59<5?'第'+S.lead59+'天留的問題：「正雄當時站在哪裡？」<br>把存根跟筆錄並排。這回先別管他爸爸平常怎麼叫他。':'「阿雄」跟「邱正雄」。先在旁邊打個問號。')+'</p><button data-review57>重看七本日記</button>'+voiceDesk58();
  h+=ask+'<p class="note57">'+Q[n]+'</p><div class="grid57">';
  for(const k of ORDER){
  const a=old?E.find(e=>e.k===k&&e.d[0]===9&&(k!=="zx"||e.d[1]===12)&&e.t):null;
@@ -3105,7 +3122,7 @@ function endSeq(how){if(S.done)return;S.done=true;save();hideOv();$("lv").style.
   say('<div class="hk">七本都寫過字，<br>又都被擦掉了。</div>',7200);
   say('<div class="hk">明天一早，連同其他頁一起送過去。</div><div class="hk sg">──修復室　林</div>',12200);
   setTimeout(()=>{bt.style.opacity=0;setTimeout(()=>{$("tab").style.display="none";S.sh=ORDER.slice();S.onL=[];startDay(2)},2600)},18500)},15500)}
-const VER="v1.58";
+const VER="v1.59";
 function VB(t,blank){return metaE().includes("true")?'<span class="blnk fill">　'+t+'　</span>':'<span class="blnk">'+blank+'</span>'}
 function openAtt(d,name){S.seen[d]=true;S.an=S.an||{};if(name)S.an[d]=name;S.rec=["@"+d].concat((S.rec||[]).filter(x=>x!=="@"+d)).slice(0,5);save();openDoc(d==="dk"?DAIKE:d==="zxs"?ZX_STATEMENT:d==="fx"?FORENSIC:FOREMAN+'<div class="fmnote">'+FOREMAN_NOTE+'</div>',1);$("dvt").textContent=(S.an||{})[d]||"文件檢視";buildFolders()}
 let PTN=0;setInterval(()=>{if(S.ended||document.hidden||$("cover"))return;S.pt=S.pt||{};S.pt[S.day]=(S.pt[S.day]||0)+5;if(++PTN%6===0)save()},5000);
@@ -3222,6 +3239,8 @@ const EPD=[
  ["cm","許春梅","一張白紙","「這張，等一下再寫。」"]];
 const EPP=[[161,299,230,92],[423,299,225,92],[690,299,231,92],[962,299,255,92],[36,460,360,187],[451,460,360,187],[879,460,362,187]];
 function epText44(d){
+ if(d[0]==="yf"&&S.lead59<5)return d[3]+'<br>剪報背面寫著：「春田，還記得嗎？」<br><button id="tap59" style="font:inherit;color:inherit;background:transparent;border:1px solid currentColor;cursor:pointer;padding:3px 14px">敲兩下桌子</button>';
+ if(d[0]==="zx"&&S.voice58)return d[3]+'<br>紙包上還有一行小字。<br>「春田，那天要是我答一聲就好了。」';
  const pc=S.pc||{};
  if(d[0]==="sf"&&(pc.out||[]).some(m=>/淑芬/.test(m.to)&&m.body.trim()))
  return d[3]+'<br>「春田，你寄來的信，我印出來夾在去年那本裡了。」';
@@ -3242,7 +3261,14 @@ function openEpi(){stopTape();S.seenEp=true;save();const seen=new Set();birds();
  access($("ephxq"),"明信片");access(ep.querySelector(".env"),"給姊姊的信");access($("eprb"),"點名簿");$("eprb").onclick=()=>{guide();tip.animate([{opacity:.2},{opacity:1}],400)};
  o.querySelector(".xclose").onclick=()=>{clickSnd();xclose()};
  setTimeout(()=>$("epcap")&&$("epcap").classList.add("in"),900);setTimeout(()=>$("epcap")&&$("epcap").classList.remove("in"),4200);
- const say=(who,t)=>{const x=$("eptx");x.classList.remove("in");clearTimeout(ep.pending37);ep.pending37=setTimeout(()=>{x.dataset.img=who.includes("黃永福")?"snow":who.includes("黃秀卿")?"card":who.includes("葉美玉")?"class":"";x.innerHTML='<b>'+who+'</b>'+t;x.classList.add("in")},220)};
+ const say=(who,t)=>{const x=$("eptx");x.classList.remove("in");clearTimeout(ep.pending37);ep.pending37=setTimeout(()=>{x.dataset.img=who.includes("黃永福")?"snow":who.includes("黃秀卿")?"card":who.includes("葉美玉")?"class":"";x.innerHTML='<b>'+who+'</b>'+t;x.classList.add("in");
+ const tap=$("tap59");if(tap){tap.onclick=()=>{
+ tap.disabled=true;pencil(1,.09);setTimeout(()=>pencil(1,.09),205);
+ setTimeout(()=>{if(!tap.isConnected||!x.classList.contains("in")||ep.classList.contains("rolling37"))return;
+ note(392,.05);setTimeout(()=>note(392,.042),240);
+ say("黃永福　·　剪報背面","<br>永福敲了兩下，指了指講桌。<br>「你一直以為是我敲回去的喔？」<br>「你每次都低著頭。老師敲的啦。」")
+ },680)
+ }}else{x.style.pointerEvents=""}},220)};
  const note=(f,v)=>{const a=ac();if(a&&!S.muted)piano(f,a.currentTime+.05,v||.04)};
  o.querySelectorAll(".dk").forEach(e=>e.onclick=()=>{const d=EPD[+e.dataset.i];seen.add(d[0]);guide();e.classList.add("v");pencil(2,.08);say(d[1]+"　·　"+d[2],"<br>"+epText44(d));
   if(seen.size===7){const rb=$("eprb");rb.classList.add("on");rb.onclick=()=>{rb.onclick=null;rb.classList.remove("on");roll()}}});
@@ -3485,7 +3511,7 @@ body.sm #stage #lvhint{font-size:22px}
 #compare57 .note57{margin:12px 0;font-weight:bold}
 #compare57 button:disabled{opacity:1;cursor:default}body.sm #compare57{font-size:20px}body.sm #compare57 .grid57{grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr))}
 .paper58{margin:15px 0 8px;padding:14px 16px;border:1px solid #ae9c7f;border-left:4px solid #796545;background:#f6efdc;color:#3b3429;font:16px/1.65 serif;letter-spacing:normal;text-align:left;overflow-wrap:anywhere}
-.paper58 .paper58{padding:0;border:0}
+.lead59 button[aria-pressed=true]{outline:2px solid #38635c}.lead59 [hidden]{display:none!important}.paper58 .paper58{padding:0;border:0}
 .paper58 h4{margin:6px 0 12px;font-size:1.1em}
 .paper58 summary,.paper58 button{cursor:pointer}
 .paper58 summary{padding:7px 0;border-bottom:1px dotted #a9997e}
