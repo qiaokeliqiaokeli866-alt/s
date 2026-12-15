@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>上楓坑分校</title>
-<meta name="claude:search" content="一部安靜的桌面推理遊戲，五個工作天，可以玩到結局。雨天的辦公桌上拆開一箱泡過水的舊學校檔案：把散頁放回七個小學生的日記，用透寫台比對同一天的日記，用加亮筆刷讓被擦掉的字浮出來，把家訪和日記釘上日曆板，最後填好函覆單用印送出。五個結局，沒有計時也沒有扣分。">
+<meta name="author" content="巧克力">
 <meta name="description" content="1978年，山上的分校只有一間教室、一個老師、七個學生。那年十一月，老師不見了，七本日記都寫著同一句話。一箱泡過水的舊檔案，五個工作天，你要在期限前函覆警方。">
 <meta property="og:title" content="上楓坑分校">
+<meta property="og:site_name" content="上楓坑分校 · 巧克力">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231d1912'/%3E%3Crect x='4' y='7' width='24' height='16' fill='%232f4a3c' stroke='%238a6a44' stroke-width='2'/%3E%3Cpath d='M8 13h9M8 17h6' stroke='%23e8e2d0' stroke-width='1.6' stroke-linecap='round'/%3E%3Crect x='19' y='23' width='6' height='2' fill='%23e8e2d0'/%3E%3C/svg%3E">
 <meta property="og:description" content="一箱泡過水的舊檔案，七本小學生的日記，和一個三十年沒有人回答的問題。">
@@ -1433,7 +1434,7 @@ body.sm #svta{height:160px;font-size:13px}
  <div class="obj" id="shelf"></div>
  <div id="lampglow"></div>
  <div id="ov"><div class="otb" id="ovt">看圖程式</div><div class="ovlbl" id="ovlbl"></div><div id="pv"></div><div class="nav" id="prev">‹</div><div class="nav" id="next">›</div><div id="pageno"></div><aside id="idx42"><label for="jump42">日記索引</label><select id="jump42"></select><div id="info42" role="status"></div></aside><div id="close">×</div><div id="ovshelf"></div><div id="ovlight"><div>加入<br>疊圖比對</div></div></div>
- <div id="lv"><div class="otb">看圖程式　─　疊圖比對</div><div id="lvglass"></div><div id="lvhint"></div><div id="lvpop" style="position:absolute;left:300px;top:676px;color:#bbb;font-size:13px;cursor:pointer;display:none">移出最上面那張</div><div id="lvclose">×</div></div>
+ <div id="lv"><div class="otb">看圖程式　─　疊圖比對</div><div id="lvglass"></div><div id="lvhint"></div><div id="lvpop" style="position:absolute;left:300px;top:676px;color:#bbb;font-size:13px;cursor:pointer;display:none">移出最上面那張</div><button id="lvJoin66" type="button" hidden>七張一起疊圖</button><div id="lvclose">×</div></div>
  <div id="dv"><div class="otb" id="dvt">文件檢視</div><button id="swap35">上一份</button><div id="dv2"><div id="dv2t"></div><div id="dv2p" class="paper"></div><div id="dv2x" title="取消並排">✕</div></div><div id="dvp" class="paper"></div><div id="dvpin" title="把這份留在左邊，再開另一份對照">留在左邊對照</div><div id="dvclose">×</div></div>
  <div id="cv"><div class="otb">行事曆　─　1978 年十月、十一月</div><div id="cvb"></div><div id="cvclose">×</div></div>
  <div id="pc"><div id="pcbez"><div id="pcb"></div></div><div id="pcmemo"></div><div id="balloon"><i>✕</i><b>您有新的電子郵件</b>按一下這裡開啟收件匣</div></div>
@@ -1652,7 +1653,7 @@ const E=[
  {k:"my",d:[11,16],p:"N",dr:"coop",t:"春梅姊姊。春田。",r:"美玉很會觀察。"},
 
  {k:"sf",d:[9,4],p:"B",t:"上午七點二十分。晴。二十四度。\n今天開學。我坐第二排。老師的字很好看。\n他把「我要說國語」貼歪了。",r:"淑芬的字也很好看。溫度是自己量的嗎？"},
- {k:"sf",d:[9,13],p:"B",t:"上午七點十分。雨。二十一度。\n走廊的溫度計是我量的。今天正雄的鉛筆斷了三次。\n老師教我們唱校歌。老師說是他自己寫的。",r:"謝謝小氣象員。第二段，老師還在想。"},
+ {k:"sf",d:[9,13],p:"B",t:"上午七點十分。雨。二十一度。\n我每天去走廊看溫度計。今天正雄的鉛筆斷了三次。\n老師教我們唱校歌。老師說是他自己寫的。",r:"謝謝小氣象員。第二段，老師還在想。"},
  {k:"sf",d:[9,27],p:"L",t:"上午七點十分。霧。十六度。\n今天升旗，旗子濕了升不上去。老師說旗子也想睡覺。\n老師發了信紙，要寫給三十年後的自己。我不知道三十年後幾度。",r:"明天再請它起床。信寫好了，月底一起埋。"},
  {k:"sf",d:[10,4],p:"L",t:"上午七點十五分。陰。十八度。\n春田把注音寫在聯絡簿上，老師沒有罵他。我覺得不公平。\n回家給爸爸蓋章，才發現我也寫了一個ㄅ。",r:"春田才二年級。妳二年級的時候也寫過注音喔。"},
  {k:"sf",d:[10,23],p:"L",t:"上午七點十分。晴。十九度。\n今天老師點名點了兩次。老師說他在想事情。",r:"對不起，老師下次專心。"},
@@ -1815,6 +1816,7 @@ function audio35(a){if(!master35){master35=a.createGain();master35.gain.value=vo
 const MKEY="shangfengkeng_meta";const SKEY="shangfengkeng_v05";/* v0.7：存檔格式沒變，沿用 */
 let S={asg:{},loc:{},mapDone:false,xc:null,day:1,stage:0,filed:[],sh:[],onL:[],done:false,muted:false,readCase:false,rv:{},seen:{},pins:[],ride:false,calDone:false,req:[],got:[],form:{},endings:[],ended:null,hint3:false,dated:{},tl:null,tlDone:false,pc:null};
 try{const s=JSON.parse(localStorage.getItem(SKEY)||"null");if(s)S=Object.assign(S,s)}catch(e){}
+if(S.day>=2&&S.stage<2){S.stage=2;S.done=true;S.sh=ORDER.slice();S.onL=[]}
 let NOSAVE=false;function save(){if(NOSAVE)return;
  if(!window.memoRefresh23)window.memoRefresh23=requestAnimationFrame(()=>{window.memoRefresh23=0;if(S.stage||S.day>=2)renderMemo()});try{localStorage.setItem(SKEY,JSON.stringify(S))}catch(e){}}
 /* ---------- scale ---------- */
@@ -1889,8 +1891,8 @@ function stains(k){return ["url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cD
 function tick(seed){const x=300+sr(seed)*150;return '<svg class="tick" style="left:'+x.toFixed(0)+'px;top:'+(20+sr(seed+1)*10).toFixed(0)+'px" width="46" height="34" viewBox="0 0 46 34"><path d="M4 18 Q10 22 15 30 Q24 12 43 3" fill="none" stroke="#b8261c" stroke-width="2.6" stroke-linecap="round" filter="url(#ink)"/></svg>'}
 function rdate(d){let dt=new Date(1978,d[0]-1,d[1]+1);while(dt.getDay()===0||isAway(dt.getMonth()+1,dt.getDate())||dt.getMonth()===8&&[20,28].includes(dt.getDate())||dt.getMonth()===9&&dt.getDate()===10)dt.setDate(dt.getDate()+1);return(dt.getMonth()+1)+"."+dt.getDate()}
 function pageHTML(e){const K=KIDS[e.k];const st=stains(e.k);
- let h='<div class="pg" style="--dye:'+((e.p==="L"&&!S.filed.includes(e.id))?"transparent":K.cover)+';--stains:'+st+'"><div class="holes"></div>';
- const smg=e.sm&&!S.dated[e.id]&&S.day<2;
+ let h='<div class="pg" style="--dye:'+((e.p==="L"&&morning66()&&!S.filed.includes(e.id))?"transparent":K.cover)+';--stains:'+st+'"><div class="holes"></div>';
+ const smg=e.sm&&!S.dated[e.id]&&morning66();
  h+=smg?'<div class="dt smudge"><span></span></div>':'<div class="dt">'+hand(e.k,K.ds(e.d),e.id+500,{fs:Math.min(K.fs,24)})+'</div>';
  if(e.dr)h+=DRAW[e.dr]();if((e.k==="sf"||e.k==="ct"||(e.k==="zy"&&e.d[1]%4===0))&&e.p==="B"&&!e.dr&&e.t.length<75)h+='<small style="position:absolute;bottom:22px;left:45px;transform:rotate(-9deg);border:2px solid;padding:2px 5px;color:#983c32a8;font:16px serif">家長閱</small>';
  h+=hand(e.k,e.t,e.id);
@@ -1940,6 +1942,56 @@ $("box").innerHTML='<svg viewBox="0 0 470 320"><defs><linearGradient id="cb" x1=
 const POS=[[0,0],[160,8],[320,0],[480,12],[610,-6],[-20,128],[140,140],[300,124],[460,138],[600,120],[10,258],[170,270],[330,252],[490,268],[620,246],[70,62],[400,66],[230,196],[540,190],[90,190],[380,190]];
 let ZTOP=20;
 const LOOSE=E.filter(e=>e.p==="L");
+// The sample docket is computed from the original filing and dating records.
+const samples66=[
+ ["補鞋",["zy",9,19],["zx",9,19],"正義還在等明天，哥哥那邊已經縫了五下了。"],
+ ["畫全班",["my",9,25],["ct",9,25],"美玉那張，我差點當成插圖收起來。翻到春田寫自習，才知道那兩個字就是她那天的日記。"],
+ ["起霧",["cm",9,27],["sf",9,27],"春梅那天看不見橋對面。淑芬倒看清楚了，旗子還在睡。"],
+ ["放假",["ct",10,10],["sf",10,11],"我把放假那張排晚了一天。幸好你把淑芬那張也送來了。她寫的是「昨天」。"]
+].map(([title,a,b,note])=>({title,note,pages:[a,b].map(([k,m,d])=>LOOSE.find(e=>e.k===k&&e.d[0]===m&&e.d[1]===d))}));
+function filed66(e){return S.filed.includes(e.id)}
+function sampleOK66(t){return t.pages.every(e=>filed66(e)&&(!e.sm||S.dated[e.id]))}
+function groups66(){return samples66.filter(sampleOK66)}
+function allFiled66(){return LOOSE.every(e=>filed66(e)&&(!e.sm||S.dated[e.id]))}
+function morning66(){return S.day===1&&S.stage===1}
+function canSend66(){return morning66()&&(groups66().length>=2||allFiled66())}
+function return66(){
+ if(S.day<2||allFiled66())return "";
+ const g=groups66();
+ if(g.length<2)return "";
+ return "<br><br>你昨天送來的那幾張，我多看了一會兒。<br>"+g.slice(0,2).map(t=>t.note).join("<br>")
+}
+function samplePaper66(){
+ const entries=LOOSE.map(e=>e.id).sort((a,b)=>sr(a*3.1)-sr(b*3.1));
+ const cell=(e,i,j)=>{
+  const inBook=filed66(e),missing=e.sm&&!S.dated[e.id];
+  const label=inBook?KIDS[e.k].name+"　"+(missing?"補日期":e.d.join("/")):"掃描 "+String(entries.indexOf(e.id)+1).padStart(3,"0");
+  return '<td><button type="button" data-sample66="'+i+j+'" class="'+(inBook?(missing?"wet66":"in66"):"")+'">'+label+'</button></td>'
+ };
+ const rows=samples66.map((t,i)=>'<tr><th scope="row">'+t.title+'</th>'+t.pages.map((e,j)=>cell(e,i,j)).join("")+'<td class="status66">'+(sampleOK66(t)?'<b>已核</b>':t.pages.every(filed66)?'待補日':'待歸檔')+'</td></tr>').join("");
+ return '<article class="samples66"><header><b>散頁核對樣本表</b><span>修復室　林</span></header><p>一組兩張寫的是同一件事。點開掃描放回本子，再點「補日期」。</p>'+
+ '<table><thead><tr><th>記事</th><th>第一張</th><th>第二張</th><th>核對</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+ '<footer><button type="button" id="backLoose66">看全部散頁</button><span role="status">'+(allFiled66()?'全部已歸檔，請回報修復室。':groups66().length>=2?'可以先送樣，剩下的我來對。':'核好任兩組就能先送樣。')+'</span></footer></article>'
+}
+function bindSamples66(P,nav){
+ for(const id of ["sheetList66","backLoose66"]){
+  const b=$(id);if(!b)continue;
+  b.onclick=()=>{if(!morning66()||window.repairing)return;EXQ=null;nav(EXF==="sample66"?"loose":"sample66");clickSnd();pcRender()}
+ }
+ P.querySelectorAll("[data-sample66]").forEach(b=>b.onclick=()=>{
+  if(!morning66()||window.repairing)return;
+  const [i,j]=b.dataset.sample66,e=samples66[i].pages[j];
+  if(!filed66(e)){openLoose("e"+e.id);return}
+  openBook(e.k);const n=book.findIndex(x=>x.e===e);if(n>=0){bi=n;renderBook()}
+ })
+}
+function mixed66(){
+ return S.day===1&&S.stage===2&&!S.done&&S.onL.length>0&&S.sh.length>0&&ORDER.every(k=>S.sh.includes(k)||S.onL.includes(k))&&!ORDER.every(k=>S.onL.includes(k))&&!ORDER.every(k=>S.sh.includes(k))
+}
+function join66(){
+ if(!mixed66())return;
+ S.onL=[...new Set([...S.onL,...S.sh])];S.sh=[];save();updCounts();renderLight();pcRefresh();openLV()
+}
 function buildPile(){const p=$("pile");p.innerHTML="";
  const order=LOOSE.map(e=>e.id).sort((a,b)=>sr(a*3.1)-sr(b*3.1));
  order.forEach((id,i)=>{if(S.filed.includes(id))return;const e=E[id];const ps=POS[i%POS.length];const c=mkCard('e'+id,pageHTML(e),ps[0],ps[1]+10,(sr(id+3)-.5)*16);p.appendChild(c)})}
@@ -1970,7 +2022,7 @@ function target(ev,c){c.style.pointerEvents="none";const el=document.elementFrom
 function hot(ev,c){clearHot();const t=target(ev,c);if(t&&t.nb)t.nb.classList.add("hot");if(t&&t.light)$("lightbox").classList.add("hot")}
 function clearHot(){document.querySelectorAll(".hot").forEach(n=>n.classList.remove("hot"))}
 function owner(key){return key[0]==="e"?E[+key.slice(1)].k:key.slice(1)}
-function tryFile(key,k,node){if(owner(key)!==k){node.classList.remove("shake");void node.offsetWidth;node.classList.add("shake");thud();return false}
+function tryFile(key,k,node){if(key[0]==="e"&&(!morning66()||window.repairing))return false;if(owner(key)!==k){node.classList.remove("shake");void node.offsetWidth;node.classList.add("shake");thud();return false}
  if(key[0]==="e"){if(!S.filed.includes(+key.slice(1)))S.filed.push(+key.slice(1))}else{if(!S.sh.includes(k))S.sh.push(k);S.onL=S.onL.filter(x=>x!==k);renderLight()}
  save();flip();node.classList.remove("got");void node.offsetWidth;node.classList.add("got");updCounts();progress();return true}
 /* ---------- reader ---------- */
@@ -1984,8 +2036,8 @@ function openLoose(key){mode="loose";$("ov").className="loose";$("ovt").textCont
 function fileFromOv(k,node){if(mode!=="loose")return;const key=curKey;if(tryFile(key,k,node)){const c=document.querySelector('.card[data-key="'+key+'"]:not(.gone)');if(c)c.classList.add("gone");setTimeout(hideOv,250)}}
 $("ovlight").onclick=()=>{if(mode!=="loose")return;const key=curKey;if(toLight(key)){const c=document.querySelector('.card[data-key="'+key+'"]:not(.gone)');if(c)c.classList.add("gone");hideOv()}};
 function bookPages(k){if(S.day>=2){let a=E.filter(e=>e.k===k).map(e=>({e,dk:md(e.d)}));a.push({blank:k,dk:md([11,17])},{sheet:k,dk:md([11,18])});return a.sort((x,y)=>x.dk-y.dk)}
- const dk=e=>(e.sm&&!S.dated[e.id])?9999+e.id:e.d[0]*40+e.d[1];
- let arr=E.filter(e=>e.k===k&&(e.p==="B"||(e.p==="L"&&S.filed.includes(e.id)))).sort((a,b)=>dk(a)-dk(b)).map(e=>({e}));
+ const dk=e=>(e.sm&&!S.dated[e.id]&&morning66())?9999+e.id:e.d[0]*40+e.d[1];
+ let arr=E.filter(e=>e.k===k&&(e.p==="B"||(e.p==="L"&&(S.stage>=2||S.filed.includes(e.id))))).sort((a,b)=>dk(a)-dk(b)).map(e=>({e}));
  if(S.stage<2){arr.push({clump:""});return arr}
  arr.push({clump:"十一月上旬　仍黏著　修復室"});const n=E.find(e=>e.k===k&&e.p==="N");arr.push({e:n});arr.push({blank:k});
  if(S.sh.includes(k))arr.push({sheet:k});else arr.push({clump:"十八日　脫線　另放"});
@@ -2020,12 +2072,12 @@ function openBook(k){mode="book";$("ov").className="book";$("ovlbl").textContent
 function index42(p){
  const sel=$("jump42");sel.replaceChildren();
  book.forEach((q,i)=>{
- const e=q.e, label=e?(e.sm&&!S.dated[e.id]&&S.day===1?"日期待補":e.d.join("/")):q.blank?(S.day>=2?"11/17 側光":"11/17"):q.sheet?"11/18":"未分離";
+ const e=q.e, label=e?(e.sm&&!S.dated[e.id]&&morning66()?"日期待補":e.d.join("/")):q.blank?(S.day>=2?"11/17 側光":"11/17"):q.sheet?"11/18":"未分離";
  sel.add(new Option((i+1)+" · "+label,i));
  });
  sel.selectedIndex=bi;sel.onkeydown=ev=>ev.stopPropagation();
  sel.onchange=()=>turnDiary62(sel.selectedIndex);
- $("info42").textContent=p.blank&&S.day>=2?rub42(p.blank,0):p.e&&p.e.sm&&!S.dated[p.e.id]&&S.day===1?"日期泡糊了。找找其他人同一天寫的事。":"";
+ $("info42").textContent=p.blank&&S.day>=2?rub42(p.blank,0):p.e&&p.e.sm&&!S.dated[p.e.id]&&morning66()?"日期泡糊了。找找其他人同一天寫的事。":"";
 }
 const rubGoal44=.23;
 function nextRub44(k){
@@ -2045,7 +2097,7 @@ function rub42(k,r){
 function renderBook(){const p=book[bi];index42(p);if(p.e){const e=p.e;if(e.t.includes("收音機"))burst(.54,2600,.8,.011);if(e.k==="sf"&&e.d.join("/")==="9/27")[0,.32,.48].forEach(t=>burst(.14,130,6,.09,t))}if(book.length){const k0=(book.find(x=>x.e)||{}).e;const kk=k0?k0.k:(p.blank||p.sheet);$("ovt").textContent="看圖程式　─　"+(KIDS[kk]?KIDS[kk].grade+"年級　"+KIDS[kk].name+"　日記簿":"日記簿")+(p.blank&&S.day>=2?"　（側光掃描．工具：加亮筆刷）":"")}$("pv").innerHTML=p.e?pageHTML(p.e):p.blank?(S.day>=2?rubHTML(p.blank):blankHTML(p.blank)):p.sheet?sheetHTML(p.sheet):clumpHTML(p.clump);
  if(p.blank&&S.day>=2)nextRub44(p.blank);if(p.blank&&S.day>=2){if($("pv").getBoundingClientRect().width)bindRub(p.blank);else requestAnimationFrame(()=>{if(mode==="book"&&book[bi]===p)bindRub(p.blank)})}
  if(p.e&&p.e.pin&&S.day>=3){const key="e"+p.e.id;const pg=$("pv").querySelector(".pg");pg.insertAdjacentHTML("beforeend",pinIcon(key,"#2b5fb0",S.pins.includes(key)));const pi=pg.querySelector(".pin");pi.onclick=ev=>{ev.stopPropagation();if(S.pins.includes(key))return;addPin(key);pi.classList.add("on")}}
- if(p.e&&p.e.sm&&!S.dated[p.e.id]&&S.day<2)daterUI(p.e);
+ if(p.e&&p.e.sm&&!S.dated[p.e.id]&&morning66())daterUI(p.e);
  $("pageno").textContent=(bi+1)+" / "+book.length;$("prev").style.opacity=bi?1:.2;$("next").style.opacity=bi<book.length-1?1:.2}
 let DM=9,DD=15;
 function daterUI(e){const w=document.createElement("div");w.className="dater";const draw=()=>{w.innerHTML='<div class="dq">日期泡糊了。這一頁是哪一天？</div><div class="drow"><span class="db" data-a="m">'+CN[DM]+'月</span><span class="db sm" data-a="d-">－</span><span class="dd">'+DD+'</span><span class="db sm" data-a="d+">＋</span>日<span class="dw" data-a="w">用鉛筆補上</span></div><div class="dh">前後頁、別人本子裡同一天的事，可以拿來對。</div>'};draw();
@@ -2057,23 +2109,16 @@ $("prev").onclick=()=>{turnDiary62(bi-1)};
 $("next").onclick=()=>{turnDiary62(bi+1)};
 addEventListener("keydown",ev=>{if(mode==="book"&&!$("capnav")){if(ev.key==="ArrowLeft")$("prev").onclick();if(ev.key==="ArrowRight")$("next").onclick()}if(ev.key==="Escape"){hideOv();$("dv").style.display="none";$("lv").style.display="none";$("cv").style.display="none"}});
 /* ---------- light box ---------- */
-function toLight(key){if(key[0]!=="s")return false;const k=key.slice(1);if(!S.onL.includes(k))S.onL.push(k);save();thud();renderLight();progress();return true}
+function toLight(key){if(key[0]!=="s")return false;const k=key.slice(1);if(S.sh.includes(k)){S.sh=S.sh.filter(x=>x!==k);updCounts()}if(!S.onL.includes(k))S.onL.push(k);save();thud();renderLight();progress();return true}
 function lightLayers(scale){return S.onL.map((k,i)=>{const dx=(sr(i+300)-.5)*5,dy=(sr(i+310)-.5)*4;return '<div class="mini" style="transform:translate('+dx.toFixed(1)+'px,'+dy.toFixed(1)+'px)'+(scale?' scale('+scale+')':'')+';opacity:'+Math.max(.32,.85-i*.08)+'">'+sheetHTML(k)+'</div>'}).join("")}
 function renderLight(){$("lbglass").innerHTML=lightLayers(.3)}
 $("lightbox").onclick=()=>{if(justDragged)return;openLV()};
-function openLV(){const all=ORDER.every(k=>S.onL.includes(k));$("lvpop").style.display=all?"block":"none";$("lvglass").innerHTML=lightLayers(0);$("lvhint").textContent=all?"七張疊在一起了。哪一行，不像他們自己平常寫的？點那一行。":S.onL.length?"疊了 "+S.onL.length+" 張　·　點一下移出最上面那張":"";$("lv").style.display="block";thud()}
+function openLV(){const all=ORDER.every(k=>S.onL.includes(k));$("lvJoin66").hidden=!mixed66();$("lvJoin66").onclick=join66;$("lvpop").style.display=all?"block":"none";$("lvglass").innerHTML=lightLayers(0);$("lvhint").textContent=all?"七張疊在一起了。哪一行，不像他們自己平常寫的？點那一行。":S.onL.length?"疊了 "+S.onL.length+" 張　·　點一下移出最上面那張":"";$("lv").style.display="block";thud()}
 $("lvpop").onclick=()=>{popLV()};
 $("lvglass").onclick=ev=>{if(ORDER.every(k=>S.onL.includes(k))&&!S.done){const r=$("lvglass").getBoundingClientRect();const y=(ev.clientY-r.top)/SC;const smb=document.body.classList.contains("sm");if(y>(smb?34:50)&&y<(smb?134:118)){pencil(4,.12);endSeq("light")}else{thud();S.lbw=(S.lbw||0)+1;save();$("lvhint").textContent=["七個人都寫成「老帀」。連錯字都一樣，再比比每頁開頭。","平常有人寫「月、日」，有人用斜線。這天呢？","七個人寫的日期，有一天疊得特別整齊。點日期那一排。"][Math.min(S.lbw-1,2)]}return}popLV()};
-function popLV(){if(!S.onL.length)return;const k=S.onL.pop();save();renderLight();rustle();setTimeout(pcRefresh,30);document.querySelectorAll('.card[data-key="s'+k+'"]').forEach(c=>c.remove());
+function popLV(){if(!S.onL.length)return;const k=S.onL.pop();if(S.sh.includes(k)){S.sh=S.sh.filter(x=>x!==k);updCounts()}save();renderLight();rustle();setTimeout(pcRefresh,30);document.querySelectorAll('.card[data-key="s'+k+'"]').forEach(c=>c.remove());
  const c=mkCard("s"+k,sheetHTML(k),40+ORDER.indexOf(k)*95,300+(sr(k.charCodeAt(1))*30),(sr(k.charCodeAt(0))-.5)*8);$("pile").appendChild(c);c.style.zIndex=++ZTOP;openLV()};
 $("lvclose").onclick=()=>{$("lv").style.display="none"};
-// ===== v0.5：真相改寫、2008 電腦 =====
-// 真相（v1.52）：十一月十七日放學後，溫老師留正雄，告訴他秀蓮是被帶去山那邊、是父親點頭的，春梅下禮拜也要被帶走，他星期一要報警。
-// 正雄不信，推了老師。老師後腦撞到鐵爐基座，昏了過去。正雄叫不醒他，以為自己把老師打死了，哭著跑去工寮找父親。
-// 邱阿土叫正雄在學校後面等，自己進教室。老師還有呼吸，邱阿土把他扼死。動機：守住全村送女兒下山的秘密（前一天曾進財來工寮交代過）。
-// 邱阿土告訴正雄「老師死了，是你推死的」，教他以後只說自己一個人在學校後面坐到天黑，不准說來過工寮；五點半回工寮，六點再領料外出。
-// 天黑後正雄叫溪邊的四個孩子回來藏屍、約好十八日寫同一頁；春梅春田事後照抄。正雄以為自己殺了老師，背了三十年。
-
 const ZX_STATEMENT='<h3 style="letter-spacing:.15em">到案說明（摘要）</h3><div class="sub">北嶺分局刑事組　2008年十二月十日　說明人：邱正雄（1966 年生）</div>'+
 '問：1978年十一月十七日放學後，你在哪裡？<br>答：在教室。老師叫我留下來。<br>'+
 '問：老師說了什麼？<br>答：老師先說對不起。他說，那天不該在大家面前問我。<br>　　老師說要幫我找姊姊。老師說，姊姊可能不是去山下念書。<br>　　我說老師騙人。永福也這樣講，我打過他。<br>　　我推老師。老師往後倒，頭撞到爐子，就不動了。我叫他，他沒有回答。<br>'+
@@ -2117,10 +2162,10 @@ const TL_ORDER=[["g","a"],["a","b"],["b","c"],["c","d"],["d","e"],["b","f"],["d"
 // d: 哪一天起出現；if: 額外條件（函式）；at: 顯示時間
 const MAILS=[
  {id:"n1",d:1,at:"08:30",from:"收發室",to:"國教科 科員",sub:"北嶺縣警察局來文（掃描）",body:"國教科　科員　您好：<br><br>北嶺縣警察局來文一件，連同附送的舊案卷影本，掃描如附件。<br>原件已轉科長。<div class='sig'>收發室</div>",att:[["gw0","北嶺縣警察局函.pdf"],["cf0","失蹤人口案訪查紀錄（影本）.pdf"]]},
- {id:"n2",d:1,at:"08:45",from:"本校教務處　陳",to:"教育處 分校案承辦",sub:"分校檔案箱",body:"承辦您好：<br><br>這箱是分校裁撤時移過來的。去年地下室淹水，日記簿有些頁掉出來了，上面沒寫名字。<br><br>紙泡過水，不能一直翻，修復室先全部掃描了，放在桌面的「分校檔案箱」。掉出來的頁在「未分類掃描」，麻煩放回原本子的資料夾。<br><br>有幾頁連日期都泡糊了，翻本子對一下別人同一天寫的，應該補得回來。<br><br>都放好後，按「回報修復室」，黏住的部分他們會接著處理。<div class='sig'>本校教務處　陳</div>"},
- {id:"n3",d:1,at:"14:20",if:()=>S.stage>=2,from:"修復室　林",to:"教育處 分校案承辦",sub:"十八日那一頁",body:"教育處承辦：<br><br>十月以後的頁黏得很緊，明天才分得完。16、17 兩天先救回來，掃描放回原本子了。<br><br>18 日那一頁，七本都脫線，掃描時分不出是誰的，放在「十八日脫線頁」，請自己對回去。<br><br>看圖程式有「疊圖比對」，可以把幾張疊在一起看，對水漬用。<div class='sig'>修復室　林</div>"},
+ {id:"n2",d:1,at:"08:45",from:"本校教務處　陳",to:"教育處 分校案承辦",sub:"分校檔案箱",body:"承辦您好：<br><br>這箱是分校裁撤時移過來的。去年地下室淹水，日記簿有些頁掉出來了，上面沒寫名字。<br><br>紙泡過水，不能一直翻，修復室先全部掃描了，放在桌面的「分校檔案箱」。掉出來的頁在「未分類掃描」，麻煩放回原本子的資料夾。<br><br>日期泡糊了，翻另一本看看有沒有人寫到那件事。有個孩子寫的是前一天的事，要當心。<br><br>林先生說，檔案箱的「樣本表」核好兩組就能先送樣。他照著筆跡和水漬，接手剩下的頁。<br>想自己整箱對完也好，最後按「回報修復室」。<div class='sig'>本校教務處　陳</div>"},
+ {id:"n3",d:1,at:"14:20",if:()=>S.stage>=2,from:"修復室　林",to:"教育處 分校案承辦",sub:"十八日那一頁",body:"教育處承辦：<br><br>"+(allFiled66()?"":"你先送的樣本收到了。剩下的散頁我們也對好，放回資料夾了。<br><br>")+"十月以後的頁黏得很緊，明天才分得完。16、17 兩天先救回來，掃描放回原本子了。<br><br>18 日那一頁，七本都脫線，掃描時分不出是誰的，放在「十八日脫線頁」，請自己對回去。<br><br>看圖程式有「疊圖比對」，可以把幾張疊在一起看，對水漬用。<div class='sig'>修復室　林</div>"},
  {id:"m1",d:2,at:"08:12",from:"資訊室",to:"國教科 科員",sub:"公務帳號權限開通通知",body:"國教科　科員　您好：<br><br>您的公務帳號權限已全部開通，除原有的電子郵件、公文系統外，新增：<br>　・戶役政查詢（限公務使用，每次查詢皆留紀錄）<br>　・網際網路<br><br>初次使用如有問題，請撥分機 2207。<div class='sig'>資訊室　敬上</div>"},
- {id:"nd2",d:2,at:"08:20",from:"修復室　林",to:"教育處 分校案承辦",sub:"其餘的頁、十七日那一頁",get body(){return NOTES[2]}},
+ {id:"nd2",d:2,at:"08:20",from:"修復室　林",to:"教育處 分校案承辦",sub:"其餘的頁、十七日那一頁",get body(){return NOTES[2].replace("<div class='sig'>",return66()+"<div class='sig'>")}},
  {id:"nd3",d:3,at:"08:20",from:"本校教務處　陳",to:"教育處 分校案承辦",sub:"家訪紀錄簿找到了",get body(){return NOTES[3]}},
  {id:"nd4",d:4,at:"08:20",from:"北嶺分局刑事組",to:"教育處 分校案承辦",sub:"另案協查：邱秀蓮",get body(){return NOTES[4]},att:[["ask65","複訊提綱　兩聯.pdf"]]},
  {id:"nd5",d:5,at:"08:01",from:"國教科　吳科長",to:"國教科 科員",sub:"今天",get body(){return NOTES[5]}},
@@ -2235,12 +2280,81 @@ function docCG(){const days=[13,14,15,16,17,18,19,20];const W=[["邱阿土","木
  W.forEach(w=>{h+='<tr><td class="nmc">'+w[0]+'</td><td>'+w[1]+'</td><td>'+w[2]+'</td>'+w[3].map(v=>'<td>'+(v===1?'○':v===0?'':v)+'</td>').join('')+'<td style="text-align:left;font-size:11.5px">'+w[4]+'</td></tr>'});
  return h+'</table><div class="rm" style="font-size:12.5px">○：出工　結：結清　警方1978年附卷<br>工頭　劉阿坤　（工寮每日事項另記工頭日誌，存林區管理處）</div><div class="rm">收發室　／　可由公文系統「發文・函詢」調取原簿。</div>'}
 const freight58='<div class="cargo58"><small>林道線　／　十一月十七日　上行</small><h4>隨車交件存根　〇四七</h4><table><tr><th>起站發車</th><td>16:30</td></tr><tr><th>交件處</th><td>分校口　16:52</td></tr><tr><th>託交</th><td>本校教務處　圖書一包</td></tr><tr><th>收件人</th><td>溫立衡</td></tr><tr><th>簽收</th><td>退回　見背面</td></tr></table></div>';
-function billReady63(){return S.day>=5||received63()}
-function margin63(open=false){if(!billReady63())return '<p class="quiet63">總務　／　運費有疑，核銷另紙。<br>（影本只印到這裡。）</p>';return '<details class="bill63"'+(open?' open':'')+'><summary>〇四七　／　背面夾條　　運費核銷</summary><div><small>十一月二十日　總務</small><p>書退回來了。這一趟怎麼還算錢？</p><small>十一月廿一日　林茂生</small><p>我車子都開到分校了。我跟木工說，你看，裡面有人嘛。他這才從車窗邊走開，推開教室門進去。我還探出頭喊，請他叫老師出來簽一下。他把門帶上了。</p><p>後面還有兩站。我能等多久？</p><span>照付</span></div></details>'}
-const return58='<div class="cargo58 reverse58"><small>〇四七　／　退件事由　十一月十八日補記</small><p>昨天下午到分校口，喇叭按下去就彈不起來。第三工班那位木工過來幫忙。我問他，老師在不在？他說我幫你拿。</p><p>喇叭一停，他還趴在我車窗上跟我講「放我這裡就好」，教室裡同時有個男人喊「邱正雄」。我還說，你看，人在嘛。我沒瞧見裡頭是誰。</p><p>他叫我先走。我說書要老師自己簽，沒簽我就帶回去。今早原包交回教務處。</p><small>經手：司機　林茂生</small></div>';
+const pencil66=[
+ "那天下午的車沒開。",
+ "車在四點半就過了分校。淑芬聽到的是另一輛。",
+ "那班車也許開了，得去別的簿子找。"
+];
+const rows66=["上行車從起站開出","書送到分校口","淑芬記下車聲"];
+const times66=["06:10","16:30","16:50","16:52"];
+const revisions66=[
+ "我本來想找一個坐車的人。結果先找到一包沒人收的書。",
+ "把「四點半過分校」的「分校」劃掉。四點半，車才從起站開出來。",
+ "下午那班的乘客欄，還是空著。交件那本倒有一個名字，底下沒簽。"
+];
+function first66(){return S.mark66&&[0,1,2].includes(S.mark66.first)?S.mark66.first:-1}
+function traced66(){return (S.track66===3||S.track66===4||S.track66===5)&&S.track66<=S.day}
+function got66(){return traced66()&&S.track66===3&&S.day>=4}
+function link66(){return S.day>=3?ref62('cab66',traced66()?"對時紙　存根":"查上山那班車"):""}
+function chart66(){
+ if(S.day<3)return '<p>影本還沒送來。</p>';
+ const m=S.mark66||{},first=first66(),closed=traced66();
+ const headline='<article class="train66"><header><span>本校總務處　／　林道線</span><small>十一月十七日</small></header><h3>那天下午的車</h3>';
+ const foot='<nav class="nav62">'+ref62("zy","載運單原卷")+ref62("pair62","卷證核對夾")+(soundReady63()?ref62("sound62","核對分校口的聲音"):"")+'</nav></article>';
+ const log='<section class="ledger66"><b>隨車人員登記　／　摘錄</b><table><thead><tr><th>日期</th><th>起站發車</th><th>方向</th><th>乘客</th></tr></thead><tbody>'+RIDES.slice(-3).map(r=>'<tr><td>'+r[0].join('/')+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td></tr>').join("")+'</tbody></table></section>';
+ if(first<0)return headline+'<p>十七號的上行車，這一頁怎麼找不到？<br>下午四點半那班，平常天天都開的。　陳</p>'+log+'<div class="rough66"><b>鉛筆記　／　先記一句，翻面再查</b>'+pencil66.map((v,i)=>'<button type="button" data-first66="'+i+'">'+v+'</button>').join('')+'</div>'+foot;
+ const hand='<div class="line66"><small>第一筆</small>　'+(closed&&first!==2?'<s>'+pencil66[first]+'</s>':pencil66[first])+'</div>';
+ const source='<div class="duo66"><section><b>交件存根　〇四七</b><p>上行　圖書一包<br>起站發車　16:30<br>分校口　　16:52<br>未簽收，原包退回</p><button type="button" class="tab62" data-stub66>翻看退件事由</button></section><section><b>溪邊　／　十七日</b>'+(S.rv.sf?'<p>羅淑芬<br>'+ERASED.sf.split("\n").slice(0,2).join('<br>')+'</p>':scan64("sf"))+(S.rv.yf?'<p>黃永福<br>'+ERASED.yf.split("\n").slice(0,2).join('<br>')+'</p>':scan64("yf"))+'</section></div><div data-back66 hidden>'+return58+'</div>';
+ const again='<details class="raw66"><summary>翻回乘客登記那頁</summary>'+log+'</details>';
+ if(closed)return headline+hand+'<p class="answer66">'+revisions66[first]+'</p><div class="rail66"><span>起站<br><b>16:30</b></span><i>二十二分</i><span>分校口<br><b>16:52</b></span></div><p class="ink58">十七日，林先生的車到過分校口。<br>淑芬在溪邊，記得車子響。她看不到教室的門。</p>'+
+ (billReady63()?'<p>總務處找到了司機請領運費的那張紙。</p>'+margin63(true):'<p class="sig66">抄傳總務　／　請查本日退件的運費憑單。</p><p>明早查收回信。</p>')+
+ '<details class="raw66"><summary>回看對時原件</summary>'+log+source+'</details>'+foot;
+ const marks=Array.isArray(m.stamps)?m.stamps:[];
+ let h=headline+hand+again+source;
+ if(!S.rv.sf||!S.rv.yf)return h+'<p class="quiet66">把溪邊兩個孩子的十七日都照出來，再翻回這裡。鉛筆記會留著。</p>'+foot;
+ const group=rows66.map((title,i)=>'<fieldset><legend>'+title+'</legend>'+times66.map((t,k)=>'<button type="button" data-time66="'+i+'" data-tick66="'+k+'" aria-pressed="'+(marks[i]===k)+'">'+t+'</button>').join("")+'</fieldset>').join("");
+ h+='<section class="clock66"><b>對時紙　／　每行蓋一個時刻</b>'+group+'</section>';
+ h+='<p class="quiet66">同一個時刻可以蓋兩次。</p><div class="rough66 final66"><b>給陳先生的覆箋，留哪一句？</b>'+["那班車有開。淑芬看見林先生在校門口。","十七日上行車到過分校。退回的書，運費算在哪一張？","十七日沒人搭上山的車。請把這筆運費刪掉。"].map((v,i)=>'<button type="button" data-line66="'+i+'" aria-pressed="'+(m.line===i)+'">'+v+'</button>').join("")+'</div>';
+ return h+'<footer><button type="button" class="tab62" data-submit66>'+(billReady63()?'核對原件':'將覆箋傳給總務')+'</button><span role="status"></span></footer>'+foot
+}
+function bind66(p){
+ links62(p);bindScan64(p);
+ const root=p.querySelector(".train66");if(!root)return;
+ const redraw=()=>{p.innerHTML=chart66();bind66(p);p.scrollTop=0;renderMemo();pcRefresh()};
+ const back=root.querySelector("[data-stub66]");
+ if(back)back.onclick=()=>{const stub=root.querySelector("[data-back66]");stub.hidden=!stub.hidden;back.textContent=stub.hidden?"翻看退件事由":"收起退件事由";rustle();if(!stub.hidden){S.read58=true;save();stub.scrollIntoView({block:"nearest"})}};
+ if(traced66())return;
+ root.querySelectorAll('[data-first66]').forEach(b=>b.onclick=()=>{S.mark66={first:+b.dataset.first66,stamps:[-1,-1,-1],line:-1};save();rustle();redraw()});
+ const post=root.querySelector("[data-submit66]");if(!post)return;
+ const m=S.mark66;
+ if(!Array.isArray(m.stamps))m.stamps=[-1,-1,-1];
+ const msg=root.querySelector('[role=status]');
+ root.querySelectorAll("[data-time66],[data-line66]").forEach(b=>b.onclick=()=>{
+   const k=b.dataset.time66;
+   if(k!==undefined)m.stamps[+k]=+b.dataset.tick66;else m.line=+b.dataset.line66;
+   b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+   save();msg.textContent="";if(k!==undefined)thud();else pencil(3,.08)
+ });
+ post.onclick=()=>{
+   if(traced66())return;
+   const [a,b,c]=m.stamps,mark=x=>{msg.textContent=x;msg.scrollIntoView({block:'nearest'})};
+   if([a,b,c].some(n=>![0,1,2,3].includes(n)))return mark("對時紙還有一行沒蓋。");
+   if(a!==1)return mark(a===0?"六點十分，車是下山的。":"林先生從哪一站開出來？看看交件存根。");
+   if(b!==3)return mark(b===1?"四點半才發車，開到學校還有一段路。":"找圖書送到分校口的時刻。");
+   if(c!==3)return mark(c===2?"四點五十分這一筆，淑芬在記天氣。":"天黑才回家的是永福。再看淑芬記的那一行。");
+   if(m.line===0)return mark("淑芬寫的是「響」。她有說自己看見司機嗎？");
+   if(m.line===2)return mark("登記表的最後一欄寫著「乘客」。那包書該填在哪一格？");
+   if(m.line!==1)return mark("還差給陳先生的一句回話。");
+   S.track66=S.day;save();thud();redraw();pcBadge();
+ }
+}
+
+function billReady63(){return S.day>=5||received63()||got66()}
+function margin63(open=false){if(!billReady63())return '<p class="quiet63">總務　／　運費有疑，核銷另紙。<br>（影本只印到這裡。）</p>';return '<details class="bill63"'+(open?' open':'')+'><summary>〇四七　／　背面夾條　　運費核銷</summary><div><small>十一月二十日　總務</small><p>書退回來了。這一趟怎麼還算錢？</p><small>十一月廿一日　林茂生</small><p>我車子都開到分校了。<br>「邱正雄」，三個字我聽得清清楚楚。喊的是個男的，木工那時還趴在我車窗上跟我講話。<br>我跟他說，你看，裡面有人嘛。他這才從車窗邊走開，推開教室門進去。我還探出頭喊，請他叫老師出來簽一下。他把門帶上了。</p><p>後面還有兩站。我能等多久？</p><span>照付</span></div></details>'}
+const return58='<div class="cargo58 reverse58"><small>〇四七　／　退件事由　十一月十八日補記</small><p>昨天下午到分校口，喇叭按下去就彈不起來。第三工班那位木工過來幫忙。我問他，老師在不在？他說我幫你拿。</p><p>喇叭一停，他還趴在我車窗上跟我講「放我這裡就好」，教室裡也有人在喊一個孩子。我還說，你看，人在嘛。我沒瞧見裡頭是誰。</p><p>他叫我先走。我說書要老師自己簽，沒簽我就帶回去。今早原包交回教務處。</p><small>經手：司機　林茂生</small></div>';
 function crewNote58(){const t=document.createElement("div");t.innerHTML=docCG();return '<details><summary>對照出工簿　／　第三工班</summary><table class="tb"><tr><th>姓名</th><th>工種</th><th>十一月十七日</th></tr>'+Array.from(t.querySelectorAll("tr")).slice(1).filter(r=>r.cells.length>=8).map(r=>"<tr>"+[0,1,7].map(i=>"<td>"+r.cells[i].innerHTML+"</td>").join("")+"</tr>").join("")+"</table></details>"}
 function lead59(){
- if(S.lead59)return '<p class="ink58">鉛筆記　／　第'+S.lead59+'天<br>邱阿土在車邊。司機聽見教室有人喊「邱正雄」，沒看見那個人。<br>待問：正雄當時站在哪裡？</p>';
+ if(S.lead59)return '<p class="ink58">鉛筆記　／　第'+S.lead59+'天<br>邱阿土在車邊。司機聽見教室裡有人喊孩子，沒瞧見是誰。<br>待問：正雄當時站在哪裡？</p>';
  const t=document.createElement("div");t.innerHTML=crewNote58();
  return '<div class="lead59"><p>在存根旁做筆記　／　誰在車窗邊？</p>'+Array.from(t.querySelectorAll("tr")).slice(1).map(tr=>'<button type="button" data-w59="'+(tr.cells[1].textContent==="木工"?1:0)+'">'+tr.cells[0].textContent+'</button>').join("")+'<div data-q59 hidden><p>司機說「人在嘛」。他認出了誰？</p><button data-j59="0">他認出了溫老師的聲音</button><button data-j59="1">他只知道教室裡有人</button></div><p role="status"></p></div>'
 }
@@ -2321,7 +2435,7 @@ function whyOpts(){return[["none","不詳"],["acc","功課和日記"],["money","
 // The request goes by fax. The case officer sends back the follow-up before the report arrives.
 function received63(){return S.fax63===3&&S.day>=4||S.fax63===4&&S.day>=5}
 function canFax63(){return S.seen.zxs&&(S.day===3||S.day===4)&&!S.fax63}
-function soundReady63(){return S.day>=5&&primary64()||received63()}
+function soundReady63(){return S.day>=5&&primary64()||received63()||got66()}
 const phrase63=["邱正雄推倒溫師","頭撞到爐子","呼叫未獲回應","溫師當場死亡"];
 const lines63=["我叫他，他沒有回答。","老師叫我留下來。","天黑以後我回教室，老師已經沒有氣了。","我去溪邊叫永福、美玉、淑芬、正義回來。"];
 function summary63(){return '<p class="sent63">已收　12 月 '+(S.fax63===3?"10":"11")+' 日</p><p>邱正雄推倒溫師，頭撞到爐子，呼叫未獲回應。<s>溫師當場死亡。</s></p><div class="hand63">他跑出去以前，老師沒有回答。<br>他說「沒有氣」，已經是天黑以後。<br>中間呢？</div>'}
@@ -2430,13 +2544,13 @@ function bindQuestion65(p){
 
 function pair64(){return S.rv.sf&&S.rv.yf?"bell":S.rv.cm&&S.rv.ct?"home":""}
 function primary64(){return !!(S.seen.zxs&&S.seen.fx&&S.seen.fm)}
-function ready3_64(){return !!(S.school64||calEnough62())}
-function primary4_64(){return !!(plan65()||S.pc.xcSent||S.voice58||S.check60||S.fax63===4||S.name64)}
+function ready3_64(){return !!(S.school64||traced66()||calEnough62())}
+function primary4_64(){return !!(S.track66===4||plan65()||S.pc.xcSent||S.voice58||S.check60||S.fax63===4||S.name64)}
 function fourth64(){return primary4_64()&&S.pc.sent.length>0}
 function branch64(){return !!S.school64&&S.day>=4&&(S.school64<S.day||S.day===5)}
 function brief64(){
  if(S.day!==2)return "";
- let tip=pair64()==="home"?"兩本都寫了採茶。看看點名簿，班上怎麼記？":pair64()?"喇叭響了多久，他們都記得。只有一本寫了幾點幾分。":"先比兩頁。找同一天沒來的兩人，或聽到同一個聲音的兩人。";
+ let tip=pair64()==="home"?"兩本都寫了採茶。看看點名簿，班上怎麼記？":pair64()?"兩本都記了車聲。只有一本寫了幾點幾分。":"先比兩頁。找同一天沒來的兩人，或聽到同一個聲音的兩人。";
  return '<div class="brief64">'+tip+(pair64()?'　<span>已核一組</span>':'')+'</div>'
 }
 function scan64(k){
@@ -2555,7 +2669,7 @@ function doc62(){
  (done?out:'<div class="cards62">'+list.map(([k,t,a])=>'<button type="button" data-key62="'+k+'" aria-pressed="'+sel.includes(k)+'"><small>'+t+'</small><span>'+a+'</span><i></i></button>').join("")+'</div><footer><button class="tab62" data-submit62>核對</button><button class="clear62" data-reset62>重選</button><span role="status"></span></footer>')+'</section>';
  list.length=0;return h
  };
- let top='<h3>卷　證　核　對　夾</h3><div class="nav62">'+ref62('form','回函稿')+askButton65()+studyLink64()+(ready?ref62('tl','排時間表'):'')+ref62('dm','點名簿')+ref62('cf0','舊案訪查')+(S.day>=4?ref62('hj','戶籍謄本')+ref62('bl','許家筆錄'):'')+'</div>';
+ let top='<h3>卷　證　核　對　夾</h3><div class="nav62">'+ref62('form','回函稿')+askButton65()+studyLink64()+link66()+(ready?ref62('tl','排時間表'):'')+ref62('dm','點名簿')+ref62('cf0','舊案訪查')+(S.day>=4?ref62('hj','戶籍謄本')+ref62('bl','許家筆錄'):'')+'</div>';
  let work="";
  if(S.day>=3){
  if(v.zxs)push("z","十二月十日　邱正雄","天黑前，你離開過學校嗎？<br>答：沒有。");
@@ -2563,7 +2677,7 @@ function doc62(){
  if(v.shift60)push("c","庫房值班簿　16:24","木工邱阿土帶一男童。借公字九號。");
  if(v.hj)push("h","邱家戶籍謄本","長子　邱正雄　1966 年<br>次子　邱正義　1969 年");
  if(v.fm){push("r","工頭日誌　17:30 許","邱返寮，一人。在水槽洗手甚久，未用晚飯。");push("f","工頭日誌　16:20 許","木工邱阿土之長子跑來寮，哭，說不出話。")}
- const next=[!v.zxs?(!ready3_64()?"查家訪行程，或從升學追查單查名冊。分局稍後送來筆錄。":"信箱裡有刑事組的到案說明。"):"",S.day>=4&&!v.hj?"上方可調閱戶籍謄本。":"",S.day<5?"可先圈頁，十二月十二日補齊再核。":"",fmStatus62()].filter(Boolean).join(" ");
+ const next=[!v.zxs?(!ready3_64()?"先查家訪、升學或上行車。分局稍後會送來筆錄。":"信箱裡有刑事組的到案說明。"):"",S.day>=4&&!v.hj?"上方可調閱戶籍謄本。":"",S.day<5?"可先圈頁，十二月十二日補齊再核。":"",fmStatus62()].filter(Boolean).join(" ");
  work=part("route","十七日　校門以外","他說的話，和在場的人記下的事，對得上嗎？圈出口供、當時的紀錄和能確認身分的一頁。"+(!proof62()&&next?'<small>'+next+'</small>':''),proof62(),'<div class="ink62">正雄說天黑前沒離開學校。工頭記下來找木工的是「長子」。戶籍謄本裡，長子是正雄。<br>要再問他，從工寮回學校時，跟誰一起走？</div>'+(S.check60&&S.check60<5?'<small>第'+S.check60+'天圈的「一男童」沒寫名字。這次有了工頭記的稱謂。</small>':''));
  }
  push("a","點名簿　11 / 17",TH("許春梅、許春田，家長留家幫忙採茶。"));
@@ -2638,8 +2752,8 @@ function tlReady(){return primary64()&&S.rv.sf}
 function tlOk(){const o=S.tl||[];if(o.length<7||o.some(x=>!x))return false;if(new Set(o).size!==7||!TL_CHIPS.every(c=>o.includes(c[0])))return false;const ix=k=>o.indexOf(k);return TL_ORDER.every(([a,b])=>ix(a)<ix(b))}
 function voiceDesk58(direct=false){
  if(!direct&&S.compare57!==3)return "";
- const evidence='<details><summary>十一月十七日　／　兩本日記</summary>'+diary64("yf")+diary64("sf")+'</details><details><summary>第二次筆錄　叫人以前的聲音</summary><p>問：誰叫你？　答：我爸。<br>問：怎麼叫的？　答：邱正雄。三個字。<br>問：什麼時候？　答：車喇叭拖了好長一聲。剛停，就聽見了。<br>問：怎麼知道是你爸？　答：他自己跟我說的。</p></details>';
- return '<section id="voice58" class="paper58"><h4>十七日　／　分校口</h4>'+evidence+loose58()+(S.voice58?'<p class="ink58">16:52　車到分校口。喇叭停時，邱阿土還在車窗邊說話，叫正雄的聲音卻從教室裡傳出來。</p>'+margin63(true)+'<p>給刑事組：司機只看見木工進門。請再問正雄，門關上以後，他在哪裡？</p><small>補充意見已隨卷附上</small>':'<p>喇叭剛停的時候，哪一件事有旁人可以證實？</p><div class="answers58"><button data-a58="1">老師親手收了那包書。</button><button data-a58="2">木工說話時，屋裡也有人在說話。</button><button data-a58="3">司機聽出了溫老師的聲音。</button></div><p role="status"></p>')+'</section>'
+ const evidence='<details><summary>十一月十七日　／　兩本日記</summary>'+diary64("yf")+diary64("sf")+'</details>'+(S.day<5&&!received63()?'': '<details><summary>第二次筆錄　叫人以前的聲音</summary><p>問：誰叫你？　答：我爸。<br>問：怎麼叫的？　答：邱正雄。三個字。<br>問：什麼時候？　答：車喇叭拖了好長一聲。剛停，就聽見了。<br>問：怎麼知道是你爸？　答：他自己跟我說的。</p></details>');
+ return '<section id="voice58" class="paper58"><h4>十七日　／　分校口</h4>'+evidence+loose58()+(!S.voice58?margin63():"")+(S.voice58?'<p class="ink58">16:52　車到分校口。喇叭停時，邱阿土還在車窗邊說話，叫正雄的聲音卻從教室裡傳出來。</p>'+margin63(true)+'<p>給刑事組：司機只看見木工進門。請再問正雄，門關上以後，他在哪裡？</p><small>補充意見已隨卷附上</small>':'<p>喇叭剛停的時候，哪一件事有旁人可以證實？</p><div class="answers58"><button data-a58="1">老師親手收了那包書。</button><button data-a58="2">木工說話時，屋裡也有人在說話。</button><button data-a58="3">司機聽出了溫老師的聲音。</button></div><p role="status"></p>')+'</section>'
 }
 function bindVoice58(){const v=$("voice58");if(!v)return;bindLoose58(v);bindScan64(v);
  v.querySelectorAll("[data-a58]").forEach(b=>b.onclick=()=>{
@@ -2724,15 +2838,16 @@ function bindTL(){const p=$("dvp");if(S.tlDone){bindDad();bind57();return}const 
  t.onpointerup=ev=>{if(!on)return;on=false;t.classList.remove("drag");if(!mv){TLSEL=TLSEL===t.dataset.k?null:t.dataset.k;pencil(1,.05);re();return}
   t.style.pointerEvents="none";const el=document.elementFromPoint(ev.clientX,ev.clientY);t.style.pointerEvents="";const sl=el&&el.closest&&el.closest(".tls");
   if(sl&&place(t.dataset.k,+sl.dataset.i))return;t.style.transition="transform .35s";t.style.transform="";setTimeout(()=>t.style.transition="",400)}})}
-const FOLD={ask65:["複訊提綱","十二月十一日",question65],audit64:["升學追查單","兩校對照",foldAudit64],pair62:["卷證核對夾","摘記　／　原件",doc62],dm:["點名簿","本校　隨日記泡水",docDM],cg:["工寮出工簿","警方補傳",docCG],zy:["運材車載運單","警方補傳",docZY],xs:["修繕案卷","本處",docXS],
+const FOLD={cab66:["上行車對時紙","十七日　林道線",chart66],ask65:["複訊提綱","十二月十一日",question65],audit64:["升學追查單","兩校對照",foldAudit64],pair62:["卷證核對夾","摘記　／　原件",doc62],dm:["點名簿","本校　隨日記泡水",docDM],cg:["工寮出工簿","警方補傳",docCG],zy:["運材車載運單","警方補傳",docZY],xs:["修繕案卷","本處",docXS],
  jf:["家庭訪問紀錄簿","本校補寄",docJF],yw:["遺物清冊","警方補送",docYW],sx:["升學調查表","箱底",docSX],dy:["檔案調閱單","空白",docDY],
  m62:["新生名冊　1973","檔案室",()=>docMC(62)],m68:["新生名冊　1979","檔案室",()=>docMC(68)],js:["歷任教師名冊","檔案室",docJS],jx:["就學率統計","檔案室",docJX],env:["掛號信","今天早上到",docENV]};
-function foldList(){let a=["gw0","cf0","zyb"];if(S.day>=2)a.push("dm","cg","zy","xs","map","pl","pair62");if(S.day>=3)a.push("jf","yw","audit64");if(S.day>=3||S.day===2&&(S.seen.dm||S.seen.pl||S.req.length))a.push("sx","dy",...S.got);if(S.day>=4){a.push("hj","bl","xc");if(S.seen.dk)a.push("dk")}if(S.day>=5){a.push("env");if(tlReady())a.push("tl")}return a}
+function foldList(){let a=["gw0","cf0","zyb"];if(S.day>=2)a.push("dm","cg","zy","xs","map","pl","pair62");if(S.day>=3)a.push("jf","yw","audit64","cab66");if(S.day>=3||S.day===2&&(S.seen.dm||S.seen.pl||S.req.length))a.push("sx","dy",...S.got);if(S.day>=4){a.push("hj","bl","xc");if(S.seen.dk)a.push("dk")}if(S.day>=5){a.push("env");if(tlReady())a.push("tl")}return a}
 function buildFolders(){const box=$("folders");box.innerHTML="";foldList().forEach((id,i)=>{const f=FOLD[id];const d=document.createElement("div");d.className="fold paper"+(S.seen[id]?"":" new")+(id==="env"?" envf":"");d.dataset.id=id;
  d.style.left=(i%7)*106+"px";d.style.top=Math.floor(i/7)*112+"px";d.style.setProperty("--r",((sr(i+id.length*7)-.5)*5).toFixed(1)+"deg");
  d.innerHTML='<div class="ft">'+f[0]+'</div><div class="fs">'+f[1]+'</div>';d.onclick=()=>openFold(id);box.appendChild(d)})}
-function openFold(id){S.rec=[id].concat((S.rec||[]).filter(x=>x!==id)).slice(0,5);S.seen[id]=true;if(id==="cf0")S.readCase=true;save();const f=FOLD[id];openDoc(f[2](),id==="cf0"||id==="cg"||id==="zy"||id==="yw"||id==="hj"||id==="bl"?1:id==="map"||id==="tl"||id==="pair62"?"mapdoc":0);$("dvp").dataset.doc=id;$("dvt").textContent=f[0];bindDoc(id);buildFolders();pcRefresh()}
+function openFold(id){S.rec=[id].concat((S.rec||[]).filter(x=>x!==id)).slice(0,5);S.seen[id]=true;if(id==="cf0")S.readCase=true;save();const f=FOLD[id];openDoc(f[2](),id==="cf0"||id==="cg"||id==="zy"||id==="yw"||id==="hj"||id==="bl"?1:id==="map"||id==="tl"||id==="pair62"||id==="cab66"?"mapdoc":0);$("dvp").dataset.doc=id;$("dvt").textContent=f[0];bindDoc(id);buildFolders();pcRefresh()}
 function bindDoc(id){const p=$("dvp");
+ if(id==="cab66"){bind66(p);return}
  if(id==="ask65"){bindQuestion65(p);return}
  if(id==="audit64"){bindAudit64(p);return}
  if(id==="pair62"){bind62(p);return}
@@ -2741,7 +2856,7 @@ function bindDoc(id){const p=$("dvp");
  }
  if(["dm","cf0","hj","bl","dk"].includes(id)&&S.day>=2){p.insertAdjacentHTML("beforeend",'<div class="nav62">'+ref62("pair62","放回卷證核對夾")+'</div>');links62(p)}
  if(id==="form")links62(p);
-if(id==="zy"){bindLoose58(p);bindTicket60(p)}
+if(id==="zy"){bindLoose58(p);bindTicket60(p);if(S.day>=3){p.insertAdjacentHTML("afterbegin",'<div class="nav62">'+link66()+'</div>');links62(p)}}
  if(id==="map")bindMap();if(id==="tl")bindTL();if(id==="xc")bindXC();
  if(id==="jf")p.querySelectorAll(".pin").forEach(e=>e.onclick=ev=>{ev.stopPropagation();addPin(e.dataset.p);e.outerHTML=pinIcon(e.dataset.p,"#b8261c",true)});
  if(id==="dy"){p.querySelectorAll(".ar").forEach(e=>e.onclick=()=>{const a=e.dataset.a;if(S.req.includes(a))return;PICK=PICK.includes(a)?PICK.filter(x=>x!==a):[...PICK,a];pencil(2,.1);p.innerHTML=docDY();bindDoc("dy")});
@@ -2836,14 +2951,14 @@ function renderCalMini(){const m=$("calmini");if(!m)return;m.innerHTML='<div cla
 /* ---------- 每一天 ---------- */
 const DAYS={2:["第二天","十二月九日　星期二　陰"],3:["第三天","十二月十日　星期三　雨"],4:["第四天","十二月十一日　星期四　陰"],5:["第五天","十二月十二日　星期五　晴"]};
 const NOTES={2:"承辦您好：<br><br>其餘黏住的頁都分開了，掃描以後放回原本子的資料夾。<br><br>十七日那一頁，紙上看起來是空白的，可是有鉛筆壓痕。我們用側光重新掃了一次。看圖程式打開那一頁，用加亮筆刷在紙上塗過去，壓痕裡的字會浮出來。<br><br>點名簿也掃好了。<br>先比兩本。查姊弟，或查車聲。再排略圖，或從「卷證核對夾」查舊卷第四點的出處。剩下的明天還能看。<div class='sig'>修復室　林</div>",
- 3:"承辦您好：<br><br>家訪紀錄簿在另一個牛皮紙袋裡找到，掃描補上了。箱底那張升學調查表也掃好了。<br><br>資訊室幫你開了行事曆，家訪紀錄和日記可以排上去對照。先查老師不在山上的三次訪客和十一月十五日的家訪。<br>也可以先查那屆畢業生。兩件選一件就好。「升學追查單」裡能調舊名冊。<div class='sig'>本校教務處　陳</div>",get 4(){return "教育處承辦：<br>另案。訪談邱家時得知，邱正雄之姊邱秀蓮1973年離家後未再返家，家屬當年未報案。邱家遷徙紀錄已開放查詢。戶籍資料、許添財當年筆錄依卷內原樣附上。<br>協查秀蓮遷入哪一戶，或先看正雄的筆錄，替我擬一個問題。今天回一件就好。"+(S.school64===3?"也可先覆核學校的退件。":"")+"<br>工寮那邊記得發函。<div class='sig'>北嶺分局　刑事組</div>"},5:"承辦：<br><br>今天最後一天了。函稿在桌上。用印前，核對兩件事。正雄說他去了哪裡？誰還聽見那一聲？<br>供述可以排時間表，也可以直接比原件。查聲音就翻〇四七存根。<br><br>法醫所的補充報告聽說到了，刑事組會轉寄給你。<div class='sig'>吳</div>"};
+ 3:"承辦您好：<br><br>家訪紀錄簿在另一個牛皮紙袋裡找到，掃描補上了。箱底那張升學調查表也掃好了。<br><br>資訊室幫你開了行事曆，家訪紀錄和日記可以排上去對照。先查老師不在山上的三次訪客和十一月十五日的家訪。<br>想先查畢業生，名冊在「升學追查單」裡。<br><br>還有件事。十七號下午那班車，我在乘客那一本裡找不到。你看看「上行車對時紙」。<br>今天先回我一件就好。<div class='sig'>本校教務處　陳</div>",get 4(){return "教育處承辦：<br>另案。訪談邱家時得知，邱正雄之姊邱秀蓮1973年離家後未再返家，家屬當年未報案。邱家遷徙紀錄已開放查詢。戶籍資料、許添財當年筆錄依卷內原樣附上。<br>協查秀蓮遷入哪一戶，或先看正雄的筆錄，替我擬一個問題。今天回一件就好。"+(S.school64===3?"也可先覆核學校的退件。":"")+"<br>工寮那邊記得發函。<div class='sig'>北嶺分局　刑事組</div>"},5:"承辦：<br><br>今天最後一天了。函稿在桌上。用印前，核對兩件事。正雄說他去了哪裡？誰還聽見那一聲？<br>供述可以排時間表，也可以直接比原件。查聲音就翻〇四七存根。<br><br>法醫所的補充報告聽說到了，刑事組會轉寄給你。<div class='sig'>吳</div>"};
 function deskSlip64(d){
- const short=[null,null,["修復室　林","十七日的字擦掉了。先查一對。","聽到車聲的兩個，或沒來的兩個。"],["本校教務處　陳","你要先查老師去了哪一家，","還是先查孩子去了哪所學校？"],["刑事組　張",S.fax63===3?"我把簽結稿抽下來了。回信請查收。":"替我擬一問，或先查秀蓮的戶籍。",S.school64===3?"學校的退件也到了。":"工寮那邊，記得發函。"],["國教科　吳","用印之前，供述和那一聲都要核。","時間表和卷證核對夾，挑一份就好。"]][d];
+ const short=[null,null,["修復室　林","十七日的字擦掉了。先查一對。","聽到車聲的兩個，或沒來的兩個。"],["本校教務處　陳","家訪、升學，還有一班上山的車。","三件先查一件。"],["刑事組　張",S.fax63===3?"我把簽結稿抽下來了。回信請查收。":"替我擬一問，或先查秀蓮的戶籍。",got66()?"總務回信了，夾條在存根背面。":S.school64===3?"學校的退件也到了。":"工寮那邊，記得發函。"],["國教科　吳","用印之前，供述和那一聲都要核。","時間表和卷證核對夾，挑一份就好。"]][d];
  return '<div class="slipHead64">'+short[0]+'<span>看全文　›</span></div><div class="slipTxt64">'+short[1]+'<br>'+short[2]+'</div>'
 }
 function readSlip64(){
  const d=S.day;
- const items={2:[["dm","點名簿"],["map","略圖"],["pair62","卷證核對夾"]],3:[["jf","家訪紀錄簿"],["audit64","升學追查單"],["pair62","卷證核對夾"]],4:[["ask65",plan65()?"複訊提綱":"先擬一問"],["xc","協查單"],["hj","戶籍謄本"],["pair62","卷證核對夾"],...(branch64()?[["audit64","升學退件"]]:[]),["cg","出工簿"]],5:[...(plan65()?[["ask65","查閱複訊提綱"]]:[]),["form","回函稿"],["pair62","卷證核對夾"],...(tlReady()?[["tl","排時間表"]]:[]),["env","掛號信"]]};
+ const items={2:[["dm","點名簿"],["map","略圖"],["pair62","卷證核對夾"]],3:[["jf","家訪紀錄簿"],["audit64","升學追查單"],["cab66","上行車對時紙"],["pair62","卷證核對夾"]],4:[["ask65",plan65()?"複訊提綱":"先擬一問"],["xc","協查單"],["hj","戶籍謄本"],["pair62","卷證核對夾"],...(branch64()?[["audit64","升學退件"]]:[]),["cg","出工簿"]],5:[...(plan65()?[["ask65","查閱複訊提綱"]]:[]),["form","回函稿"],["pair62","卷證核對夾"],...(tlReady()?[["tl","排時間表"]]:[]),["env","掛號信"]]};
  const more=d===3&&S.hint3?"<div class='ps'>又：日曆上的斜線表示老師人在山下。</div>":"";
  openDoc('<div class="notezoom">'+NOTES[d]+more+'</div><div class="nav62">'+items[d].map(x=>ref62(...x)).join("")+'</div>');
  $("dvt").textContent="桌上的便條";links62($("dvp"))
@@ -2934,7 +3049,7 @@ function endDocs(e){const P=(t,b,c)=>'<div class="edoc paper'+(c?" "+c:"")+'"><h
  if(e==="mail")return[pol(why18()),...annex,P("捐款收據（第二筆）",DONORS.map(n=>n+"　金額：與第一筆相同").join("<br>")+"<br>附言欄：六份皆空白<br>指定用途：講台前地板，改鋪水泥。"),...(!f.att2?[P("收發室　電話紀錄","十二月十六日　上午九點五分<br><br>邱先生來電。<br>他說老師那封信，他這裡有一份。<br>分局說卷裡沒有。<br><br>問要不要把他這份寄回來。","copy")]:[]),P("上楓坑分校　校友聚會簽到簿","2009年十一月十七日<br>黃永福　葉美玉　羅淑芬　邱正義　許春田<br>（邱正雄　未到）<br><br>2010年十一月十七日<br>（無人簽到）")];
  if(e==="acc")return[pol("最後到校日為十一月十七日。"+(f.cause==="neck"?"補充鑑定研判死因為扼頸窒息，與邱正雄初次陳述之跌撞經過不符。":"邱正雄自述曾推倒溫師。惟頭部外傷不足以認定為直接死因。")+"教育處建請查證邱正雄。本局未能查明致死經過。"),...extraDad63,P("北嶺晚報　地方版","2009 年一月八日<div class='press62'>學童推死老師<br>三十年後認了</div>【溪埔訊】上楓坑分校舊教室整修案，捐贈人代表邱正雄到案說明，承認當年因口角推倒溫師。","copy"),P("捐贈撤回申請書","2009年一月<br>捐贈人代表：邱正雄<br>事由：撤回本人捐款。<br>說明：請別再用我的名字登報。"),P("修繕工程　停工通知","教室地板維持掀起狀態，覆帆布。<br>工程無限期停工。"),P("邱正義　來信","承辦人您好：<br><br>報紙送來那天，我哥跟我借了一支筆。<br>他把報紙攤在我膝蓋上，圈了「推死」的「死」。<br><br>他說：「前面那個字，我認。」<div style='text-align:right'>邱正義</div>")];
  const correction=P("北嶺分局　補充詢問紀錄","2008 年十二月十九日　到場人　許春田<br><br>問：教育處這張函，是你承辦的？<br>答：是。<br>問："+(S.cite62?"把「七人所載一致」劃掉的，也是你？<br>答：是。<br>問：為什麼？<br>答：我那一本，是照正雄的抄的。":"這句「七人所載一致」，你問過幾個？<br>答：我照舊卷打的。<br>問：認得哪一本？<br>答：二年級那本，我的。")+"<br>問：十七日放學，你在哪裡？<br>答：那天沒去學校。我們在家採茶。<br><br>答：等一下。「我們」改成「我」。<br>　　我姊那一份，讓她自己講。","copy statement62");
- const zx2=P("到案說明（摘要）　第三次","2008年十二月二十二日　說明人：邱正雄<br>"+(S.fax63?"（提示前次退回之摘要及〇四七存根）":"（依教育處所附〇四七存根複訊）")+"<br>"+(plan65()?third65[S.plan65.q]:"問：前兩次你說，一個人在學校後面坐到天黑。今天呢？<br>答："+(S.fax63?"「當場」劃掉了，還有一句。":"我要從跑出教室那裡改。"))+"<br>問：十一月十七日放學後，老師跟你說了什麼？<br>答：老師說，我姊姊不是去山下念書，是被帶去山那邊做事。是我爸點頭的。<br>　　他說那邊的人也來找過春梅。星期一，他要親自帶她去溪底，還要去報警。<br>　　我說老師騙人。我推了老師。老師往後倒，頭撞到爐子，就不動了。<br>　　我叫他，他沒有回答。我以為我把老師打死了。<br>問：然後你去了哪裡？<br>答：工寮。我去找我爸。<br>"+(S.kit60?"問：（提示庫房值班簿）記得這個箱子嗎？<br>答：我指給我爸看的。掛在門邊，白的。<br>　　我爸拿下來，我就覺得老師有救了。<br>":"")+"問：之後呢？<br>答：我爸叫我去後面等。我躲在牆角，看他一個人進去。<br>問：在外面聽見什麼？<br>答：有人叫我。<br>問：在你爸爸進教室以前，還是以後？<br>答：以前。<br>問：你當時以為是誰？<br>答：'+(S.compare57===3?'我爸。九月那次，他喊我出去釘豬圈。<br>　　隔著一堵牆，喊一聲我就跑出去了。<br>　　':'')+'平常我爸都叫我阿雄。那天我以為他氣壞了。<br>　　裡面叫的是邱正雄。<br>問：你有沒有答應？<br>答：我差一點就答「有」。<br>　　我爸出來說，老師死了，是你推死的。<br>　　我說我明明聽到有人叫我。他說，是他在叫。<br>　　他說，山上的事，山上自己處理。崙後的人昨天都來過了。<br>　　他要我坐好。他回工寮，天黑了又來了一趟。<br>問：第二趟呢？<br>答：他把東西放地上，叫我自己提。那包釘子破了個洞。<br>問：這些你以前跟誰說過？<br>答：沒講過。做筆錄的時候，都是照他教的講。'+(S.voice58?'<br>問：（提示司機的說明）你要休息一下嗎？<br>答：不用。麻煩把頭一次那張翻過來。<br>　　你問我，後來還聽見老師說話嗎？<br>　　「沒有」幫我劃掉。<br>　　寫「我聽見有人叫我。我沒應。」':'')+'<br>問：十八號那篇日記，是誰寫給大家抄的？<br>答：我。<br>問：「坐在學校後面，一直坐到天黑。」這句呢？<br>答：我爸。那天我背了好幾遍，他才讓我去找他們。<br>　　第一遍我就講錯了。我說「我們」。");
+ const zx2=P("到案說明（摘要）　第三次","2008年十二月二十二日　說明人：邱正雄<br>"+(S.fax63?"（提示前次退回之摘要及〇四七存根）":"（依教育處所附〇四七存根複訊）")+"<br>"+(plan65()?third65[S.plan65.q]:"問：前兩次你說，一個人在學校後面坐到天黑。今天呢？<br>答："+(S.fax63?"「當場」劃掉了，還有一句。":"我要從跑出教室那裡改。"))+"<br>問：十一月十七日放學後，老師跟你說了什麼？<br>答：老師說，我姊姊不是去山下念書，是被帶去山那邊做事。是我爸點頭的。<br>　　他說那邊的人也來找過春梅。星期一，他要親自帶她去溪底，還要去報警。<br>　　我說老師騙人。我推了老師。老師往後倒，頭撞到爐子，就不動了。<br>　　我叫他，他沒有回答。我以為我把老師打死了。<br>問：然後你去了哪裡？<br>答：工寮。我去找我爸。<br>"+(S.kit60?"問：（提示庫房值班簿）記得這個箱子嗎？<br>答：我指給我爸看的。掛在門邊，白的。<br>　　我爸拿下來，我就覺得老師有救了。<br>":"")+"問：之後呢？<br>答：我爸叫我去後面等。我蹲在後牆邊。聽見有人叫我，我才探頭，看我爸一個人進去。<br>問：在外面聽見什麼？<br>答：有人叫我。<br>問：在你爸爸進教室以前，還是以後？<br>答：以前。<br>問：你當時以為是誰？<br>答：我爸。'+(S.compare57===3?'九月那次，他喊我出去釘豬圈。<br>　　隔著一堵牆，喊一聲我就跑出去了。<br>　　':'')+'平常我爸都叫我阿雄。那天我以為他氣壞了。<br>　　隔著牆，就聽清「邱正雄」三個字。<br>問：你有沒有答應？<br>答：我差一點就答「有」。<br>　　我爸出來說，老師死了，是你推死的。<br>　　我說我明明聽到有人叫我。他說，是他在叫。<br>　　他說，山上的事，山上自己處理。崙後的人昨天都來過了。<br>　　他要我坐好。他回工寮，天黑了又來了一趟。<br>問：第二趟呢？<br>答：他把東西放地上，叫我自己提。那包釘子破了個洞。<br>問：這些你以前跟誰說過？<br>答：沒講過。做筆錄的時候，都是照他教的講。'+(S.voice58?'<br>問：（提示司機的說明）你要休息一下嗎？<br>答：不用。麻煩把頭一次那張翻過來。<br>　　你問我，後來還聽見老師說話嗎？<br>　　「沒有」幫我劃掉。<br>　　寫「我聽見有人叫我。我沒應。」':'')+'<br>問：十八號那篇日記，是誰寫給大家抄的？<br>答：我。<br>問：「坐在學校後面，一直坐到天黑。」這句呢？<br>答：我爸。那天我背了好幾遍，他才讓我去找他們。<br>　　第一遍我就講錯了。我說「我們」。");
  const wu='<div class="edoc memoend"><div class="mm">'+(S.form.why==="xl"?(S.form.att1&&S.form.att2&&S.form.att3?(!f.mail?'吳：<br>邱先生來拿收據。<br>他看見桌上那封信，<br>問我，老師的字<br>能不能印一張給他？':'吳：<br>副本都寄到了。<br>卷宗上那兩處，<br>麻煩再核一次。'):'吳：<br>第四欄提的事，<br>附件還缺幾頁。<br>再對一次清單。'):'吳：<br>老師要查的往事，<br>第四欄寫<br>「'+({none:"不詳",acc:"功課和日記",money:"家裡欠學校的錢",cm:"許春梅下山讀書的事",tr:"老師自己要調職的事"}[S.form.why]||"不詳")+'」。<br>正雄的筆錄，<br>不是這樣說的。')+'</div></div>';
  if(e==="truth"&&(!proof62()||!S.voice58))return[pol("溫師最後到校日為十一月十七日。死因研判為扼頸窒息，頭傷非直接死因。邱阿土已歿，現有資料尚無法釐清溫師倒地後的經過。"),...extraDad63,P("刑事組　覆核箋",!proof62()?"正雄說天黑前沒離開學校。<br><br>十七日工寮那一筆，請圈出時間和稱謂，連同到案說明一起送來。<br><br>張":"工頭的記錄跟正雄的說法對不上。<br>他說在學校後面聽見有人叫他。<br><br>還有誰聽見了？<br>麻煩找那包沒送成的書。<br><br>張","copy"),P("修繕工程　竣工報告","2009年三月<br>依原設計完工。<br>門口銅牌："+plaque(DONORS.join("　")+"　敬立")+"<br>附記：捐贈人邱正雄未出席。")];
  if(e==="truth")return[pol("溫師最後到校日為十一月十七日。依補充鑑定，死因研判為扼頸窒息。邱正雄承認曾推倒溫師，惟頭部外傷非直接死因。綜合其補充陳述及查訪結果，研判邱阿土涉嫌行兇。邱某已於1997年死亡。參與搬移遺體之邱正雄等五名學童，當時均未滿十四歲，不另處理。"),zx2,...extraDad63,P("修繕工程　竣工報告","2009年三月<br>依原設計完工。<br>門口銅牌："+plaque(DONORS.join("　")+"　敬立")+"<br>附記：捐贈人邱正雄未出席。"),wu];
@@ -2944,7 +3059,7 @@ function endDocs(e){const P=(t,b,c)=>'<div class="edoc paper'+(c?" "+c:"")+'"><h
  const e117='<div class="edoc paper mailc"><div class="mh">寄件者：資訊室<br>收件者：國教科　承辦人<br>主旨：分校案結案稽核　E-117</div>E-117　查詢對象為本人、直系血親或兄弟姊妹，系統已遮蔽資料。<br>請將迴避聲明送交人事室。<div class="sig" style="margin-top:12px">資訊室</div></div>';
  const xlL=P("邱秀蓮　來信",'<div class="ltr2">春田：<br>　　正雄寄來的影本收到了。溫老師沒見過我。他寫那封信的時候，我已經走了五年。<br>　　正雄打電話來，要我把最後一段念給他聽。念了三遍，才肯講他想問什麼。<br><br>　　「姊，老師寫妳的蓮，有沒有草字頭？」<br>　　「有。」<br><br>　　'+(S.name64?'我說，還要找老師蓋個章嗎？<br>　　他說，姊，我小時候就信了。':'電話那頭靜了好久。他又叫了一聲姊。')+'<br>　　教室修好那天，我會回去。<div style="text-align:right">秀蓮　2009年一月</div></div>',"letter64");
 
- const police1=P("北嶺縣警察局　函　1 / 2","2008 年十二月三十日<br>主旨：上楓坑分校舊教室人骨案，簽結。<br><br>一、遺骨確認為教師溫立衡。最後到校日為一九七八年十一月十七日。補充鑑定研判死因為扼頸窒息，頭部外傷非直接死因。<br><br>二、工頭日誌載，邱阿土長子於下午四時二十分許到寮，隨父離去。戶籍所載長子即正雄。正雄複訊稱，「未曾離校」係父親教他說的。<br><br>三、據交件存根，司機與邱阿土交談時，聽見教室內有人喊正雄，未見其人。核銷箋另載邱阿土隨後進入教室。綜合複訊及上開資料，研判邱阿土涉嫌行兇。邱某已於一九九七年死亡。","closing62");
+ const police1=P("北嶺縣警察局　函　1 / 2","2008 年十二月三十日<br>主旨：上楓坑分校舊教室人骨案，簽結。<br><br>一、遺骨確認為教師溫立衡。最後到校日為一九七八年十一月十七日。補充鑑定研判死因為扼頸窒息，頭部外傷非直接死因。<br><br>二、工頭日誌載，邱阿土長子於下午四時二十分許到寮，隨父離去。戶籍所載長子即正雄。正雄複訊稱，「未曾離校」係父親教他說的。<br><br>三、據交件存根及核銷箋，司機與邱阿土交談時，聽見教室內有人喊正雄，未見其人。核銷箋另載邱阿土隨後進入教室。綜合複訊及上開資料，研判邱阿土涉嫌行兇。邱某已於一九九七年死亡。","closing62");
  const police2=P("北嶺縣警察局　函　2 / 2","四、當晚參與搬移遺體之邱正雄等五名學童，行為時均未滿十四歲，不另處理。<br><br>五、一九七九年北嶺車站目擊一節，站務員僅稱年貌相似，未能指認購票人為溫師。<br><br>六、溫師致溪底國中之推薦信，所薦學生為許春梅。信末另請校方查尋一九七三年畢業生邱秀蓮。當地多名女童以就學為由被帶往外地一節，另案續查。"+(S.dadSent?"<br><br>七、另據舊卷夾存之許添財筆錄第二頁，曾進財疑事先知情。曾某已於一九八九年死亡，無從向其查證。":"")+"<br><br>本案已逾追訴期，依法簽結。","closing62");
  return[police1,zx2,police2,P("修繕工程　變更設計申請單","2009年一月十五日<br>申請人：捐贈人代表　邱正雄<br>變更事項：<br>一、門口銅牌改刻：「溫立衡老師之教室」<br>二、捐贈芳名由六人改為：「上楓坑分校1978 學年度學生七人」<br>說明：<span id='ennote'>（空白）</span><div class='endnote' id='enbtn'><button type='button' data-v='0'>讓它空白</button><button type='button' data-v='1'>附一句話</button></div>","big"),pair].concat(S.dadSent?[dad]:[],[S.pc.e117?.length?'<div class="edoc2">'+memo+e117+'</div>':memo,correction],(S.pc.xl||S.name64)?[xlL]:[])}
 const SNAP62="shangfengkeng_history62";
@@ -3135,7 +3250,7 @@ function prologue(done){const p=$("pro");p.style.display="flex";let i=0,skip=fal
  let sk=$("proskip");if(sk)sk.remove();if(metaE().length){sk=document.createElement("div");sk.id="proskip";sk.textContent="略過序幕　▸";sk.onclick=ev=>{ev.stopPropagation();sk.remove();end()};p.appendChild(sk)}
  show()}
 /* ---------- 承辦人自己的便條（春田的字） ---------- */
-const MEMO={1:"12/8<br>□ 分校日記　放回本子<br>□ 函ㄈㄨˋ警局　12/12前<br>？老師最後一天　幾號",2:"12/9<br>□ 十七日　核一組<br>□ 略圖或查出處<br>？十七日放學　誰在哪裡<br>□ 下班前關機",3:"12/10<br>□ 家訪或升學追查<br>□ 選查　舊名冊<br>？戴帽子的人<br>□ 下班前關機",4:"12/11<br>□ 另查　戶籍謄本<br>□ 協查或追問<br>□ 公文　發函<br>？捐錢的六個人　現在在哪<br>□ 下班前關機",5:"12/12<br>□ 法醫　補充<br>□ 十七日　核對供述<br>□ 函覆　用印<br>？中間　誰進去過"};
+const MEMO={1:"12/8<br>□ 歸檔或先送兩組<br>□ 函ㄈㄨˋ警局 12/12<br>？老師最後一天　幾號",2:"12/9<br>□ 十七日　核一組<br>□ 略圖或查出處<br>？十七日放學　誰在哪裡<br>□ 下班前關機",3:"12/10<br>□ 家訪、升學或車班<br>□ 選查　舊名冊<br>？戴帽子的人<br>□ 下班前關機",4:"12/11<br>□ 另查　戶籍謄本<br>□ 協查或追問<br>□ 公文　發函<br>？捐錢的六個人　現在在哪<br>□ 下班前關機",5:"12/12<br>□ 法醫　補充<br>□ 十七日　核對供述<br>□ 函覆　用印<br>？中間　誰進去過"};
 function caseList(d){
  const p=S.pc||{}, all=!!pair64();
  const checks={1:[S.stage>=2,false],2:[all,S.mapDone||S.source62,false],3:[ready3_64(),S.req.length,false],4:[p.xl||S.seen.hj,primary4_64(),p.sent.length>0,false],5:[S.seen.fx,proof62(),S.ended]};
@@ -3143,10 +3258,10 @@ function caseList(d){
 }
 function workStatus(){
  const d=S.day;
- if(d===1&&S.stage<2){const u=LOOSE.filter(x=>x.sm&&!S.dated[x.id]).length;return "散頁歸位 "+S.filed.length+"／"+LOOSE.length+"　"+(u?"還有 "+u+" 張要核對日期":S.filed.length===LOOSE.length?"可以送修了":"日期已核對")}
+ if(d===1&&S.stage<2){const u=LOOSE.filter(x=>x.sm&&!S.dated[x.id]).length;return "散頁歸位 "+S.filed.length+"／"+LOOSE.length+"　樣本 "+groups66().length+"／4　"+(canSend66()&&!allFiled66()?"可先送樣":u?"還有 "+u+" 張要核對日期":S.filed.length===LOOSE.length?"可以送修了":"日期已核對")}
  if(d===1)return "十八日散頁　放回本子 "+S.sh.length+"／7　透寫台 "+S.onL.length+"／7";
  if(d===2)return (pair64()?"已核一組　":"先比採茶或車聲　")+"十七日已加亮 "+ORDER.filter(k=>S.rv[k]).length+"／7　略圖已放 "+PEOPLE.filter(x=>S.loc[x[0]]).length+"／"+PEOPLE.length+" 人";
- if(d===3)return (S.school64?"升學追查已送　":calEnough62()?"家訪已核　":"家訪或升學追查　")+"已調閱 "+S.req.length+" 件　已送達 "+S.got.length+" 件";
+ if(d===3)return (S.school64?"升學追查已送　":traced66()?"對時紙已核　":calEnough62()?"家訪已核　":"家訪、升學或上行車　")+"已調閱 "+S.req.length+" 件　已送達 "+S.got.length+" 件";
  if(d===4)return (primary4_64()?"已查一條線":"協查或追問正雄")+"　已寄出 "+S.pc.sent.length+" 件函詢";
  if(!primary64())return "信箱待查　"+[!S.seen.zxs&&"到案說明",!S.seen.fx&&"法醫補充",!S.seen.fm&&"工頭日誌",!S.rv.sf&&"淑芬十七日的擦痕"].filter(Boolean).join("、");
  return (S.break62?"原件已核對　":"")+(!S.rv.sf?"補看淑芬可排時間表　":"")+"時間紙條 "+(S.tl||[]).filter(Boolean).length+"／7　函稿附件已勾 "+[1,2,3].filter(n=>S.form["att"+n]).length+" 件"
@@ -3174,6 +3289,8 @@ function docMAP(){const ok=PEOPLE.filter(x=>S.loc[x[0]]===x[2]).length;
  PLACES.forEach(p=>{const here=PEOPLE.filter(x=>S.loc[x[0]]===p[0]);h+='<div class="plc" data-p="'+p[0]+'" style="left:'+p[2]+'px;top:'+p[3]+'px"><b>'+p[1]+'</b><div class="plt">'+here.map(x=>'<span class="tok in" data-w="'+x[0]+'">'+x[1]+'</span>').join('')+'</div></div>'});
  h+='</div><div class="maphint">'+(S.mapDone?'':'把名字放到地方上：拖過去，或先點名字、再點地方。放錯了，點一下名字就會回來。')+'</div>';
  if(!S.mapDone&&!S.rv.sf)h+=scan64("sf");
+ if(S.read58&&!S.mapDone&&S.loc.qiu==="cls")h+='<p class="ink58">司機在分校口見過他，沒錯。這張圖先記他從哪裡出工。</p>';
+ if(S.mapDone&&S.read58)h+='<p class="ink58">木工　出工在工寮。十六時五十二分，在分校口。<br>中間這一段，先空著。</p>';
  if(!S.mapDone&&Object.keys(S.loc).length)h+='<div class="mapcnt">放對了 '+ok+'／11</div>';
  if(S.mapDone)h+='<div class="mapdone">'+TH(S.rv.sf?'天黑了，正雄才來溪邊。他沒有帶書包。':'十七日放學前後　／　略圖已收','#333')+'</div>';return h}
 function bindMap(){const p=$("dvp");bindScan64(p);const re=()=>{p.innerHTML=docMAP();bindMap()};
@@ -3241,7 +3358,7 @@ function ready60(ask){return S.pc.sent.some(x=>x.ag==="lq"&&x.ask===ask&&sentDue
 function inbox(){const L=MAILS.filter(m=>m.d<=S.day&&(!m.if||m.if())).map(m=>Object.assign({at:m.at,d:m.d},m,{body:m.body}));(S.xm||[]).forEach(x=>L.push({...prior47(x)}));
  if(S.day>=5&&plan65())L.push({id:"r_plan65",d:5,at:"08:09",from:"北嶺分局刑事組　張",to:"教育處 分校案承辦",sub:"回傳　／　你留給他的那一問",body:"乙聯收到了。先別把你那一聯丟掉。<br><br>「"+queries65[S.plan65.q]+"」<br><br>"+returns65[S.plan65.q]+"<br><br>兩件都核得上，正式函裡也請寫明要查誰，我才好再請他來。<div class='sig'>張</div>"});
  if(branch64()&&S.school64<5)L.push({id:"r_school64",d:S.school64+1,at:"08:20",from:"本校教務處　陳",to:"教育處 分校案承辦",sub:"復查　／　那份退件上寫的是誰",body:"找到一張退件，還有畢業證書的姓名校對條。紙很薄，兩張黏在一起。<br><br>我把影本附在升學追查單後面。你把兩個名字擺在一起看看。<div class='sig'>陳</div>",att:[["audit64","升學追查單　附原件.pdf"]]});
- if(billReady63())L.push({id:"r_bill63",d:S.fax63===3?4:5,at:"08:15",from:"溪埔國小　總務處",to:"教育處 分校案承辦",sub:"補寄　／　〇四七背面寫的「另紙」",body:"承辦您好：<br><br>會計室把運費單按月拿棉線綁起來。你要的那張，夾在十一月最後一頁。"+(S.fax63===3?"<br>張先生一早就打來了。這張先傳給你。":"<br>昨天拆到五點才看到。")+"<br><br>影本已附回〇四七背面。「照付」兩個字是總務主任蓋的。<br>"+margin63()});
+ if(billReady63())L.push({id:"r_bill63",d:S.fax63===3||got66()?4:5,at:"08:15",from:"溪埔國小　總務處",to:"教育處 分校案承辦",sub:"補寄　／　〇四七背面寫的「另紙」",body:"承辦您好：<br><br>會計室把運費單按月拿棉線綁起來。林先生的回條，夾在十一月最後一頁。"+(got66()?"<br>你傳來的那張，陳老師拿給我看了。我一直在翻乘客那本。<br>一包書，哪裡要留座位。":S.fax63===3?"<br>張先生一早就打來了。這張先傳給你。":"<br>昨天拆到五點才看到。")+"<br><br>影本已附回〇四七背面。「照付」兩個字是總務主任蓋的。<br>"+margin63()});
  if(received63())L.push({id:"r_fax63",d:S.fax63+1,at:"08:00",from:"北嶺分局刑事組　張",to:"教育處 分校案承辦",sub:"回傳　／　你劃掉的那一句",body:"承辦您好：<br>收到。我先把簽結稿抽下來了。<br>照你寫的，我把「什麼時候」挪到前面問了。<br>"+answer63()+"<br>我把筆錄傳到你那裡了。卷證核對夾裡可併看交件存根。"});
  S.pc.sent.forEach(s=>{if(sentDue(s)){
  if(early60(s)){
@@ -3279,8 +3396,9 @@ function addMail(from,sub,body){S.xm=S.xm||[];const n=S.xm.length;const cm=clk()
 function later(from,sub,body,ms){S.pmail=S.pmail||[];S.pmail.push({due:Date.now()+ms,from,sub,body});save()}
 function busyMail(){if(S.day===5&&!S.busy5){S.busy5=1;save();later("人事室","年終聚餐報名","各位同仁好：<br><br>本處年終聚餐訂於12月26日（五）晚上六點，地點在溪埔活動中心。<br>請於12月19日前回覆是否參加，攜眷請註明人數。<div class='sig'>人事室　～小芬等放假～</div>",12000)}}
 function pcRefreshMail(){if(PCW==="mail"&&MAILV!=="compose")pcRender();else pcBadge()}
-const HINTS={"1a": ["掉出來的頁沒寫名字，可是每個孩子寫字的習慣不一樣。先翻開本子看裡面的字，再回頭看散頁。", "看三樣：日期怎麼寫、有沒有標點、用不用注音。日期泡糊的那幾頁，翻別人同一天寫了什麼，就知道是哪一天。", "直接說：整頁注音的是二年級的春田；整頁沒有標點的是春梅；每天記幾點幾分的是淑芬。其餘四本，日期的寫法各不相同，有人用點，有人用斜線，有人寫「月、日」。都放回去以後，按「回報修復室」。"], "1b": ["十八日那七張，寫的幾乎一樣。看字認不出來，就看紙。", "同一本日記泡的是同一灘水。用看圖程式的「疊圖比對」，把脫線頁和本子裡的頁疊在一起看水漬。", "直接說：水漬的邊緣接得起來、形狀對得上的，就是同一本。一張一張疊，七張都對回去就可以了。七張都疊上透寫台的話，再看日期那一排。"], "1c": ["七張疊在一起了。有一行，不像他們各自平常寫的。", "平常有人寫「月、日」，有人用斜線。這一天呢？", "直接說：七個人寫的日期，這一天疊得特別整齊。點日期那一排。"], "2a": ["十七日有兩對孩子能相互核對。先找一對。", "在分校檔案箱打開日記，翻到十一月十七日。在紙張上半部來回刷。", "春田和春梅，或永福和淑芬。兩本顯影後，排略圖或去卷證核對夾查第四點出處。"], "2b": ["想查放學後的去處就排略圖。也可以先問，舊案訪查第四點引的是什麼？", "在卷證核對夾先圈原件，再圈轉述。略圖可對照點名簿、出工簿和舊案訪查第五點。", "核對夾先圈十八日七冊日記，再圈訪查第四點，按核對。略圖可以回頭再排。"], "2z": ["今天該做的都做了，可以關機下班。"], "3a": ["比較老師的家訪和孩子記下的訪客。也可以走升學追查單。", "在行事曆疊上運材車載運單。老師下山那幾天，出現在許家的是誰？", "把十月十四、十一月五日和十二日的許家日記釘上去，選戴帽人，再釘十一月十五日家訪。記得疊載運單、改錯的圖釘。"], "3z": ["今天該做的都做了，可以關機下班。舊名冊想調的話，調閱單在「案件資料」。"], "4a": ["可以查遷入戶別，也可在桌上便條點「先擬一問」，傳出乙聯。", "協查要看戶籍謄本。追問可以打開分局筆錄，勘誤後傳回，或核對已收到的回覆。", "協查單勾曾進財，附戶籍謄本。另一條路是劃掉「當場死亡」，附「我叫他」與「天黑以後」兩句傳回。"], "4b": ["十七日下午工寮發生什麼事，出工簿只記了誰有出工。有沒有別的本子記得更細？", "出工簿最下面寫著，工頭另有一本日誌，存在哪個機關。用公文系統發函去調。", "直接說：公文系統，受文機關選北嶺林區管理處，調「1978年十一月　工頭日誌」。回函要等一下。"], "4z": ["今天可以下班。出工簿提過工頭另有一本日誌，最好今天就調來。"], "5a": ["先到信箱找三份文件。", "看正雄的到案說明、法醫補充和工頭日誌。", "三份讀完可以直接在卷證核對夾比原件。要排時間表，再顯影淑芬十七日的日記。"], "5b": ["工頭日誌記的是鐘點，正雄說的是天色。先把有鐘點的排好。", "淑芬寫四點五十分在溪邊等，那時候正雄還沒有去溪邊叫人。曾進財來找邱阿土，是前一天的事，排最前面。", "七張從上往下排：十六日曾進財來寮；老師留我，我推了老師；我跑出去，坐到天黑；四點二十分長子跑來寮；四點五十分在溪邊等；五點半邱返寮；天黑以後老師沒有氣了。"], "5c": ["七張裡有兩張，說的是同一段時間、同一個人。", "正雄說他一個人坐在學校後面，坐到天黑。那段時間，工寮的人看到的是誰？", "直接說：點「我跑出教室，到學校後面坐下」和「四時二十分，長子跑來寮，哭」這兩張。"], "5d": ["曾進財人在山那邊。老師在查秀蓮、不讓春梅走，這些話他是怎麼知道的？", "許添財筆錄最下面的附記，寫了許某哪幾天到過曾家。那天晚上，許家的孩子在日記裡寫了什麼？", "直接說：核對夾或時間表裡，點春田十一月十五日那一張，和筆錄附記「十五日晚亦曾來」那一張。對上以後，把影本寄給刑事組。"], "5e": ["剩下函覆。筆錄放手邊。每填一欄，想想能附哪一頁。", "第一欄看擦掉的那一頁；第二欄看法醫補充報告；第三欄看工頭日誌裡還有誰的行蹤需要查證；第四欄看正雄的到案說明。附件和副本，想想這封信還有誰該看到。", "章我不替你蓋。能說的是：日記上的十八日是後來才寫的；法醫說不是撞死的；五點半一個人回工寮洗手的是邱阿土；老師留正雄，問的是他姊姊。"]};
+const HINTS={"1a": ["散頁沒寫名字，先翻開本子認認筆跡。若想先送幾張，點分校檔案箱裡的「樣本表」。", "一組兩張，寫的是同一件事。把兩張各放回本子，再從樣本表點「補日期」。遇到「昨天」，記得往前算一天。", "鞋子那組，弟弟寫鞋破了，哥哥寫補鞋。畫畫那組，一個畫全班，另一個記下誰畫了什麼。對好任兩組就按「先送樣」，也能全部歸檔再回報。"], "1b": ["十八日的七張，寫的幾乎一樣。可以各自放回本子，也可以全疊起來看看。", "翻開本子記住水漬，再對照脫線頁的水漬。想疊圖，就在看圖程式點「疊圖比對」。", "一部分已歸檔，一部分在透寫台也沒關係。等七張都有著落，按「七張一起疊圖」，再看每一頁的開頭。"], "1c": ["七張疊在一起了。有一行，不像他們各自平常寫的。", "平常有人寫「月、日」，有人用斜線。這一天呢？", "直接說：七個人寫的日期，這一天疊得特別整齊。點日期那一排。"], "2a": ["十七日有兩對孩子能相互核對。先找一對。", "在分校檔案箱打開日記，翻到十一月十七日。在紙張上半部來回刷。", "春田和春梅，或永福和淑芬。兩本顯影後，排略圖或去卷證核對夾查第四點出處。"], "2b": ["想查放學後的去處就排略圖。也可以先問，舊案訪查第四點引的是什麼？", "在卷證核對夾先圈原件，再圈轉述。略圖可對照點名簿、出工簿和舊案訪查第五點。", "核對夾先圈十八日七冊日記，再圈訪查第四點，按核對。略圖可以回頭再排。"], "2z": ["今天該做的都做了，可以關機下班。"], "3a": ["先看桌上便條。查家訪、畢業生，或十七日午後上山的車，選一件。", "在行事曆疊上運材車載運單。老師下山那幾天，出現在許家的是誰？", "把十月十四、十一月五日和十二日的許家日記釘上去，選戴帽人，再釘十一月十五日家訪。記得疊載運單、改錯的圖釘。"], "3z": ["今天該做的都做了，可以關機下班。舊名冊想調的話，調閱單在「案件資料」。"], "4a": ["可以查遷入戶別，也可在桌上便條點「先擬一問」，傳出乙聯。", "協查要看戶籍謄本。追問可以打開分局筆錄，勘誤後傳回，或核對已收到的回覆。", "協查單勾曾進財，附戶籍謄本。另一條路是劃掉「當場死亡」，附「我叫他」與「天黑以後」兩句傳回。"], "4b": ["十七日下午工寮發生什麼事，出工簿只記了誰有出工。有沒有別的本子記得更細？", "出工簿最下面寫著，工頭另有一本日誌，存在哪個機關。用公文系統發函去調。", "直接說：公文系統，受文機關選北嶺林區管理處，調「1978年十一月　工頭日誌」。回函要等一下。"], "4z": ["今天可以下班。出工簿提過工頭另有一本日誌，最好今天就調來。"], "5a": ["先到信箱找三份文件。", "看正雄的到案說明、法醫補充和工頭日誌。", "三份讀完可以直接在卷證核對夾比原件。要排時間表，再顯影淑芬十七日的日記。"], "5b": ["工頭日誌記的是鐘點，正雄說的是天色。先把有鐘點的排好。", "淑芬寫四點五十分在溪邊等，那時候正雄還沒有去溪邊叫人。曾進財來找邱阿土，是前一天的事，排最前面。", "七張從上往下排：十六日曾進財來寮；老師留我，我推了老師；我跑出去，坐到天黑；四點二十分長子跑來寮；四點五十分在溪邊等；五點半邱返寮；天黑以後老師沒有氣了。"], "5c": ["七張裡有兩張，說的是同一段時間、同一個人。", "正雄說他一個人坐在學校後面，坐到天黑。那段時間，工寮的人看到的是誰？", "直接說：點「我跑出教室，到學校後面坐下」和「四時二十分，長子跑來寮，哭」這兩張。"], "5d": ["曾進財人在山那邊。老師在查秀蓮、不讓春梅走，這些話他是怎麼知道的？", "許添財筆錄最下面的附記，寫了許某哪幾天到過曾家。那天晚上，許家的孩子在日記裡寫了什麼？", "直接說：核對夾或時間表裡，點春田十一月十五日那一張，和筆錄附記「十五日晚亦曾來」那一張。對上以後，把影本寄給刑事組。"], "5e": ["剩下函覆。筆錄放手邊。每填一欄，想想能附哪一頁。", "第一欄看擦掉的那一頁；第二欄看法醫補充報告；第三欄看工頭日誌裡還有誰的行蹤需要查證；第四欄看正雄的到案說明。附件和副本，想想這封信還有誰該看到。", "章我不替你蓋。能說的是：日記上的十八日是後來才寫的；法醫說不是撞死的；五點半一個人回工寮洗手的是邱阿土；老師留正雄，問的是他姊姊。"]};
 Object.assign(HINTS,{
+ "3t":["那頁登記的是乘客。十七日下午，有沒有別的東西跟著車上山？","把淑芬和永福十七日的日記都照出來。四點半是發車，四點五十分淑芬在看溫度計。","對時紙依序蓋 16:30、16:52、16:52。淑芬只聽見聲音，覆箋留詢問退書運費那句。"],
  "3s":["分校填的去向，國中的名冊能證實多少？也可先回去核家訪。","升學追查單裡打開調查表，調閱 1973 名冊。圈出兩份都有的人。","名冊圈黃永祥和張金城。追查邱秀蓮，選未見列名，送教務處。"],
  "4s":["兩份文件的第三個字一樣嗎？","升學追查單後面多了一張退件。要留著它。","圈「連」，兩個寫法分別查對。也可送協查單或在筆錄下方傳回勘誤。"],
 
@@ -3293,8 +3411,8 @@ Object.assign(HINTS,{
  "5v":["稱呼只能讓人起疑。喇叭停下來那一刻，還有誰聽見了？","在函稿點「核對〇四七」，翻開交件存根背面。","司機能證明木工說話時，教室裡也有人說話。他沒認出裡面的人。"]
 });
 function hintKey(){const d=S.day>=2?S.day:1;if(d===1)return S.stage<2?"1a":ORDER.every(k=>S.onL.includes(k))?"1c":"1b";
- if(d===2)return !pair64()?"2a":!S.mapDone&&!S.source62?"2b":"2z";if(d===3)return ready3_64()?(canFax63()?"3f":"3z"):(S.seen.audit64||S.seen.sx||S.seen.m62?"3s":"3a");
- if(d===4)return !primary4_64()?(branch64()?"4s":received63()?"5v":"4a"):!S.pc.sent.length?"4b":"4z";
+ if(d===2)return !pair64()?"2a":!S.mapDone&&!S.source62?"2b":"2z";if(d===3)return ready3_64()?(canFax63()?"3f":"3z"):S.rec?.[0]==="cab66"?"3t":(S.seen.audit64||S.seen.sx||S.seen.m62?"3s":"3a");
+ if(d===4)return !primary4_64()?(branch64()?"4s":(received63()||got66())?"5v":"4a"):!S.pc.sent.length?"4b":"4z";
  if(!S.seen.fm&&!S.pc.sent.some(x=>x.ag==="lq"&&x.ask==="gt"))return "4b";
  if(!S.seen.fm&&!ready60("gt"))return "5m";
  if(!primary64())return "5a";
@@ -3320,11 +3438,12 @@ function balloon(folder="in",id=null){const b=$("balloon");if(!b)return;
  b.innerHTML=folder==="tips"?"<i>✕</i><b>收到新的提示</b>按一下這裡查看提示":"<i>✕</i><b>您有新的電子郵件</b>按一下這裡開啟收件匣";b.style.display="block";clearTimeout(b._t);b._t=setTimeout(()=>b.style.display="none",7000);b.onclick=ev=>{b.style.display="none";if(ev.target.tagName==="I"||(PCW==="mail"&&MAILV==="compose"))return;
  PCW="mail";S.mflash=0;MAILV=folder;MSEL=id;SMENU=0;pcRender()}}
 function dayLeft(){const d=S.day,L=[];
+ if(d===1)L.push(S.stage<2?(canSend66()?"回到分校檔案箱回報修復室。":"分校檔案箱裡有樣本表。核對兩組，或把全部散頁歸檔。"):"先比對十八日的七張脫線頁，核完會自動下班。");
  if(d===2){
  if(!pair64())L.push("十七日先顯影一組。核對春梅和春田的去處，或核對淑芬與永福聽見的聲音。");
  if(!S.mapDone&&!S.source62)L.push("排好略圖，或到卷證核對夾查訪查第四點的出處。")
  }
- if(d===3&&!ready3_64())L.push("家訪行程還沒核完，或有填錯的圖釘。也可以從升學追查單查兩校名冊。");
+ if(d===3&&!ready3_64())L.push("從桌上便條選一件。核對四次家訪行程、送升學追查單，或查上行車對時紙。");
  if(d===4){if(!primary4_64())L.push("送協查單，或從桌上便條打開「先擬一問」。"+(branch64()?"也可以覆核升學退件。":""));if(!S.pc.sent.length)L.push("公文系統還沒發過函。出工簿下方有調閱線索。")}
  if(d>=5)L.push("函覆期限是今天。用印送出以後才能下班");return L}
 let changing48=false;function endDay(){if(changing48||S.day>=5||S.ended||dayLeft().length)return;changing48=true;{const B=$("boot");B.style.display="flex";B.style.opacity=1;B.className="bye";$("bwel").textContent="正在儲存您的設定值…"}SMENU=0;PCW=null;hideOv();$("dv").style.display="none";$("cv").style.display="none";$("lv").style.display="none";burst(.05,1800,3,.08);clickSnd();
@@ -3397,18 +3516,19 @@ comp(){if(COMPV==="usb")return '<div class="extb"><span id="usbBack">◀ 上一�
   let g='';MS.c.forEach((c,i)=>{g+='<i class="mc'+(c.o?' o':'')+(c.boom?' bm':'')+(c.o&&!c.m&&c.a?' n'+c.a:'')+'" data-i="'+i+'">'+(c.o?(c.m?'<i aria-hidden="true" class="vicon" style="--vimg:var(--v-mine);"></i>':(c.a||'')):(c.f?'<i aria-hidden="true" class="vicon" style="--vimg:var(--v-flag);"></i>':''))+'</i>'});
   return '<div class="ms"><div class="msp"><span class="msd">'+p3(10-fl)+'</span><span class="msf" id="msface">'+(MS.over===-1?'<i aria-hidden="true" class="vicon" style="--vimg:var(--v-lost);"></i>':MS.over===1?'<i aria-hidden="true" class="vicon" style="--vimg:var(--v-won);"></i>':'<i aria-hidden="true" class="vicon" style="--vimg:var(--v-smile);"></i>')+'</span><span class="msd" id="mst">'+p3(t)+'</span></div><div class="msg">'+g+'</div><div class="msx"><span id="msfm" class="'+(MS.fm?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-flag);"></i> 插旗</span></div><div class="msb">最佳成績（初級）<br>'+msRec()+'</div></div>'},
  box(){const nav=[];const loose=LOOSE.filter(e=>!S.filed.includes(e.id));const sheets=S.stage===2&&!S.done?ORDER.filter(k=>!S.sh.includes(k)&&!S.onL.includes(k)):[];
-  if(S.stage===1)nav.push(["loose","未分類掃描",loose.length]);if(S.stage===2&&!S.done){nav.push(["sheets","十八日脫線頁",sheets.length]);nav.push(["light","疊圖比對",S.onL.length])}
+  if(morning66())nav.push(["loose","未分類掃描",loose.length],["sample66","樣本表",groups66().length+"／4"]);if(S.stage===2&&!S.done){nav.push(["sheets","十八日脫線頁",sheets.length]);nav.push(["light","疊圖比對",S.onL.length])}
   const fl=foldList();const nw=fl.filter(id=>!S.seen[id]).length;nav.push(["case","案件資料",nw?"新 "+nw:""]);
   if(!EXF||!nav.some(n=>n[0]===EXF)&&!KIDS[EXF])EXF=nav[0][0];
   let h='<div class="ex'+(EXNAV?'':' nonav')+'"><div class="exn"><div class="eh">檔案及資料夾工作</div>'+nav.map(n=>'<div class="ei'+(EXF===n[0]?" on":"")+'" data-f="'+n[0]+'"><span class="fic"></span>'+n[1]+'<i'+(String(n[2]).indexOf("新")===0?' class="nw"':'')+'>'+(n[2]===""?"":n[2])+'</i></div>').join('');
   h+='<div class="eh">日記簿（七本）</div>'+ORDER.map(k=>'<div class="ei" data-k="'+k+'"><span class="fic" style="background:'+KIDS[k].cover+'"></span>'+KIDS[k].grade+'年級　'+KIDS[k].name+'<i>'+count(k)+' 頁</i></div>').join('')+'</div><div class="exm">';
-  const path={loose:"未分類掃描",sheets:"十八日脫線頁",case:"案件資料",light:"疊圖比對"}[EXF]||"";
-  const ready=S.stage===1&&S.filed.length>=LOOSE.length&&LOOSE.every(e=>!e.sm||S.dated[e.id]);
-  h+='<div class="extb"><span id="exback">◀ 上一頁</span><span id="exup">⬆ 上一層</span><span id="exsrch" class="'+(EXQ!==null?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-search);"></i> 搜尋</span>'+(EXQ!==null?'<input id="exq" placeholder="檔名">':'')+'<span id="exnav" class="'+(EXNAV?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> 資料夾</span><span id="exview">▦ 檢視</span>'+(EXF==="loose"?'<span id="exmul" class="'+(EXMULTI?'on':(S.usedMul?'':'nudge'))+'">☑ 多選</span>':'')+'</div><div class="exp"><span class="exa">網址(D)</span><span class="exu"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> Z:'+BS+'分校檔案箱'+(path?BS+path:'')+'</span>'+(ready?'<span class="exb" id="exrep">回報修復室</span>':'')+'</div><div class="exg'+(EXBIG?' big':'')+'">';const QF=t=>window.__find49(t,EXQ);
+  const path={loose:"未分類掃描",sample66:"樣本表",sheets:"十八日脫線頁",case:"案件資料",light:"疊圖比對"}[EXF]||"";
+  const ready=canSend66();
+  h+='<div class="extb"><span id="exback">◀ 上一頁</span><span id="exup">⬆ 上一層</span><span id="exsrch" class="'+(EXQ!==null?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-search);"></i> 搜尋</span>'+(EXQ!==null?'<input id="exq" placeholder="檔名">':'')+'<span id="exnav" class="'+(EXNAV?'on':'')+'"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> 資料夾</span><span id="exview">▦ 檢視</span>'+(EXF==="loose"?'<span id="exmul" class="'+(EXMULTI?'on':(S.usedMul?'':'nudge'))+'">☑ 多選</span>':'')+'</div><div class="exp"><span class="exa">網址(D)</span><span class="exu"><i aria-hidden="true" class="vicon" style="--vimg:var(--v-box);"></i> Z:'+BS+'分校檔案箱'+(path?BS+path:'')+'</span>'+(morning66()?'<button type="button" id="sheetList66">'+(EXF==="sample66"?"未分類掃描":"樣本表　"+groups66().length+"／4")+'</button>':'')+(ready?'<button type="button" class="exb" id="exrep">'+(allFiled66()?"回報修復室":"先送樣")+'</button>':'')+'</div><div class="exg'+(EXBIG?' big':'')+'">';const QF=t=>window.__find49(t,EXQ);
   if(EXF==="loose"){const order=LOOSE.map(e=>e.id).sort((a,b)=>sr(a*3.1)-sr(b*3.1)).filter(id=>!S.filed.includes(id));
    const all=LOOSE.map(e=>e.id).sort((a,b)=>sr(a*3.1)-sr(b*3.1));
-   h+=order.length?order.map(id=>{const nm='掃描_'+String(all.indexOf(id)+1).padStart(3,"0")+'.jpg';return QF(nm)?'<div class="th'+(EXSEL.includes(id)?' sel':'')+'" data-key="e'+id+'"><div class="tp"><div class="mini">'+pageHTML(E[id])+'</div></div>'+nm+'</div>':''}).join(''):'<div class="exe">這個資料夾是空的。'+(ready?'':'<br>本子裡還有幾頁的日期沒補好。')+'</div>'}
-  else if(EXF==="sheets"){h+=sheets.length?sheets.filter(k=>QF('1118_脫線_'+(ORDER.indexOf(k)*3%7+1)+'.jpg')).map((k,i)=>'<div class="th" data-key="s'+k+'"><div class="tp"><div class="mini">'+sheetHTML(k)+'</div></div>1118_脫線_'+(ORDER.indexOf(k)*3%7+1)+'.jpg</div>').join(''):'<div class="exe">這個資料夾是空的。</div>'}
+   h+=order.length?order.map(id=>{const nm='掃描_'+String(all.indexOf(id)+1).padStart(3,"0")+'.jpg';return QF(nm)?'<div class="th'+(EXSEL.includes(id)?' sel':'')+'" data-key="e'+id+'"><div class="tp"><div class="mini">'+pageHTML(E[id])+'</div></div>'+nm+'</div>':''}).join(''):'<div class="exe">這個資料夾是空的。'+(allFiled66()?'':'<br>本子裡還有幾頁的日期沒補好。可以從樣本表翻回去。')+'</div>'}
+  else if(EXF==="sample66")h+=samplePaper66();
+  else if(EXF==="sheets"){h+=mixed66()?'<div class="exe mix66">七張都找到了。有幾張已經放回本子，可以把掃描調出來一起看。<br><button type="button" id="exJoin66">七張一起疊圖</button></div>':sheets.length?sheets.filter(k=>QF('1118_脫線_'+(ORDER.indexOf(k)*3%7+1)+'.jpg')).map((k,i)=>'<div class="th" data-key="s'+k+'"><div class="tp"><div class="mini">'+sheetHTML(k)+'</div></div>1118_脫線_'+(ORDER.indexOf(k)*3%7+1)+'.jpg</div>').join(''):'<div class="exe">這個資料夾是空的。</div>'}
   else if(EXF==="light"){h+='<div class="exe">疊圖比對裡現在有 '+S.onL.length+' 張。<br><span class="exb" id="exlv" style="display:inline-block;margin-top:14px;padding:6px 16px;background:linear-gradient(#5d84b4,#36608f);color:#fff;border-radius:3px;cursor:pointer">打開疊圖比對</span></div>'}
   else{h+=fl.filter(id=>QF(FOLD[id][0])).map(id=>{const f=FOLD[id];return '<div class="fold paper'+(S.seen[id]?"":" new")+(id==="env"?" envf":"")+'" data-id="'+id+'"><div class="ft">'+f[0]+'</div><div class="fs">'+f[1]+'</div></div>'}).join('')}
   h+='</div>';if(EXF==="loose"&&EXMULTI)h+='<div class="exact">已選 '+EXSEL.length+' 張　移到：'+ORDER.map(k=>'<span data-mv="'+k+'">'+KIDS[k].name+'</span>').join('')+'</div>';
@@ -3479,7 +3599,7 @@ function prior47(m){
 }
 function mailReply(to,body){if(window.__s2t)to=window.__s2t(to);
  if(metaE().includes("true")){
- for(const [key,name,msg] of [["春梅","曾許春梅","春田，是你吧。<br><br>你的信我看了三遍。<br>信封上那三個注音，我一看就知道是你。<br><br>明天早上別打來，我在茶園。下午打。"],["秀蓮","邱秀蓮","推薦信的影本收到了。<br><br>我拿去多印了一份。放在家裡那份，我把它折得跟以前一樣小。"],["正義","邱正義","我哥今天說話了。<br><br>他問我，老師那張照片還在不在。<br>我說在。明天拿去給他。"],["美玉","葉美玉","那卷帶子，你還留著啊。<br><br>我一直記得你按下去那聲「喀」。我本來要唱了，聽到又笑了。"],["科長","國教科　吳科長","函覆照原樣送出，不改。<br>迴避聲明還在草稿裡。這次記得親手拿來給我。"]])if(to.includes(key)){if(key==="秀蓮"){if(S.xlr35)return[name,"回覆：你的來信","正雄把課本還我了。封面那個名字，是陳老師幫我寫的。<br><br>那天沒有帶走，是因為我以為還會回來上課。<div class='sig'>"+name+"</div>"];S.xlr35=1;save()}return[name,"回覆：你的來信",msg+"<div class='sig'>"+name+"</div>"]}}body=body||"";
+ for(const [key,name,msg] of [["春梅","曾許春梅","春田，是你吧。<br><br>你的信我看了三遍。<br>信封上那個「姊」，你還是照小時候那樣寫。<br><br>明天早上別打來，我在茶園。下午打。"],["秀蓮","邱秀蓮","推薦信的影本收到了。<br><br>我拿去多印了一份。放在家裡那份，我把它折得跟以前一樣小。"],["正義","邱正義","我哥今天說話了。<br><br>他問我，老師那張照片還在不在。<br>我說在。明天拿去給他。<br><br>我拿手電筒找照片，光打到牆上。<br>我哥伸了兩隻手過來，又變了那條魚。"],["美玉","葉美玉","那卷帶子，你還留著啊。<br><br>我一直記得你按下去那聲「喀」。我本來要唱了，聽到又笑了。"],["科長","國教科　吳科長","函覆照原樣送出，不改。<br>迴避聲明還在草稿裡。這次記得親手拿來給我。"]])if(to.includes(key)){if(key==="秀蓮"){if(S.xlr35)return[name,"回覆：你的來信","正雄把課本還我了。封面那個名字，是陳老師幫我寫的。<br><br>那天沒有帶走，是因為我以為還會回來上課。<div class='sig'>"+name+"</div>"];S.xlr35=1;save()}return[name,"回覆：你的來信",msg+"<div class='sig'>"+name+"</div>"]}}body=body||"";
  const topic47=window.__s2t?window.__s2t(body):body;
  if(S.day>=2&&/張|刑事/.test(to)&&/車站|车站|站務|站务|售票|平快|夾克|夹克/.test(topic47))return ["北嶺分局刑事組　張","回覆：車站那一頁","我去翻了。<br>一月九日那篇新聞剪了兩份，一份在卷裡，一份貼在協尋單背面。<br>十二日那封讀者來信，倒是一份也沒留。<br>陳先生親筆寫的。你查報紙要打「車站」，標題沒寫校名。<div class='sig'>張</div>"];
  if(!metaE().includes("true")){const r=early47(to,topic47);if(r)return r}
@@ -3487,7 +3607,7 @@ function mailReply(to,body){if(window.__s2t)to=window.__s2t(to);
  if(/秀卿|黃老師/.test(to))return["黃秀卿","回覆：你的來信","我是黃秀卿。信是女兒念給我聽的。<br><br>講台前那塊地板，我記了三十年。<br>釘子是亮的，旁邊的都鏽了。<br>學生說是溫老師修的，我就沒有再問。<br>那年我二十二歲，第一次上山代課。<br><br>我那時候想，等溫老師回來，問他就好了。<div class='sig'>黃秀卿</div>"];
  if(/永福/.test(to))return["黃永福","回覆：你的來信","那年冬天，上楓坑真的下雪了。十二月的事。<br>老師說過，下雪的話要請我們喝熱湯。<br><br>那天我們全跑到教室外面去看。我一回家就跟阿公講，你看吧，我就說會下！<br><br>熱湯的事，我沒跟他講。<div class='sig'>黃永福</div>"];
  if(/美玉/.test(to))return["葉美玉","回覆：你的來信","每年都有人問我，幹嘛又畫同一張。<br><br>我以為你會問，我們在等誰。<div class='sig'>葉美玉</div>"];
- if(/正雄/.test(to))return["國教科　吳科長","回覆：你寄給邱正雄的信",(S.seen.zxs?"承辦：<br><br>你寄給邱正雄的信，收發室轉到我這裡。<br>他人在分局，現在不能收信。<br>有話要說，寫在函覆裡。":"承辦：<br><br>你寄給邱正雄的信，收發室轉到我這裡。<br>他是捐贈人代表，也是本案關係人。承辦人不要私下聯絡。")+"<div class='sig'>吳</div>"];
+ if(/正雄/.test(to))return["國教科　吳科長","回覆：你寄給邱正雄的信",(S.seen.zxs?"承辦：<br><br>你寄給邱正雄的信，收發室轉到我這裡。<br>他已經到案說明。分局交代，有話隨函問，別另外寄給他。":"承辦：<br><br>你寄給邱正雄的信，收發室轉到我這裡。<br>他是捐贈人代表，也是本案關係人。承辦人不要私下聯絡。")+"<div class='sig'>吳</div>"];
  if(/秀蓮/.test(to))return["邱秀蓮","回覆：你的來信","承辦人您好：<br><br>信收到了。<br>這麼多年，第一次有公家機關寫信給我。我先生問我是誰寫的，我說，是山上的學校。<br><br>我走那年，正雄還小。不知道他手邊還留著什麼。<br>教室修好的話，我會回去。<div class='sig'>邱秀蓮</div>"];
  if(/春梅/.test(to))return["曾許春梅","回覆：你的來信","信收到了。<br><br>有些事我不想寫在信裡。<br>茶行的電話在網站上。早上採茶，下午才接得到。<div class='sig'>曾許春梅</div>"];
  if(/正義/.test(to))return["邱正義","回覆：你的來信","我是正雄的弟弟。<br><br>十七日天都黑了，我哥才來溪邊叫我們。我哥的手在流血，他說不可以說。<br>那天晚上我爸回家一趟，很晚了。他那幾天住工寮，本來不會回來。他叫我去睡覺，不要問。<br>我哥說是他。我那時候信了。<br>工班的事，我還可以替你翻簿子。<br>家裡的事，先寫到這裡。<div class='sig'>邱正義</div>"];
@@ -3519,6 +3639,8 @@ box(){const P=$("pcb");const nav=f=>{if(EXF!==f)EXH.push(EXF);EXF=f;EXSEL=[];EXM
   if($("exnav"))$("exnav").onclick=()=>{EXNAV=!EXNAV;clickSnd();pcRender()};
   if($("exview"))$("exview").onclick=()=>{EXBIG=!EXBIG;clickSnd();pcRender()};
   if($("exmul"))$("exmul").onclick=()=>{EXMULTI=!EXMULTI;EXSEL=[];clickSnd();pcRender()};
+  if(morning66())bindSamples66(P,nav);
+  if($("exJoin66"))$("exJoin66").onclick=join66;
   if($("exrep"))$("exrep").onclick=()=>{$("exrep").onclick=null;keys(5);sendRepair()};if($("exlv"))$("exlv").onclick=openLV},
 mail(){const P=$("pcb");const cur=()=>{const L=MAILV==="sent"?[]:inbox();return L.find(m=>m.id===MSEL)};
   const compose=(to,sub,body)=>{const display49=t=>window.__cv?window.__cv(t||""):t||"";COMP={to:display49(to),sub:display49(sub),body:display49(body)};MAILV="compose";clickSnd();pcRender()};
@@ -3605,24 +3727,24 @@ const PAGES={
 };
 
 /* ---------- flow ---------- */
-function showNote(){const n=$("note");n.style.display="block";n.innerHTML="承辦您好：<br>這箱是分校裁撤時移過來的。去年地下室淹水，日記簿有些頁掉出來了，上面沒寫名字，麻煩放回原本子。<br>有幾頁連日期都泡糊了，翻本子對一下別人同一天寫的，應該補得回來。<br>都放好後，本子連同黏住的部分一起送修復室（籃子）。<br><div style='text-align:right'>本校教務處　陳</div>"}
+function showNote(){const n=$("note");n.style.display="block";n.innerHTML="承辦您好：<br>這箱是分校裁撤時移過來的。去年地下室淹水，日記簿有些頁掉出來了，上面沒寫名字，麻煩放回原本子。<br>有幾頁連日期都泡糊了，翻本子對一下別人同一天寫的，應該補得回來。<br>檔案箱的樣本表核好兩組就能先送樣，或全部對完一起送修。<br><div style='text-align:right'>本校教務處　陳</div>"}
 function openBox(){if(S.stage>0)return;S.stage=1;save();ac();ambStart();burst(.7,2400,.6,.07);burst(.5,1200,.8,.05,.3);
  goFS();
  setTimeout(()=>{deskOpen();PCW="box";EXF="loose";clkMark();pcRender()},500)}
 function deskOpen(){renderMemo();$("box").style.display="none";$("pile").style.display="block";$("shelf").style.display="flex";showNote();buildPile();buildShelf();progress();showPC()}
 $("box").onclick=openBox;
 function progress(){setTimeout(pcRefresh,30);
- if(S.stage===1&&S.filed.length>=LOOSE.length&&LOOSE.every(e=>!e.sm||S.dated[e.id]))$("basket").style.display="block";
- if(S.stage===2){const placed=new Set([...S.sh,...S.onL]);if(ORDER.every(k=>S.onL.includes(k)))setTimeout(()=>{if(!S.done&&S.day===1&&ORDER.every(k=>S.onL.includes(k)))openLV()},600);else if(ORDER.every(k=>S.sh.includes(k)))setTimeout(()=>{if(S.day===1&&ORDER.every(k=>S.sh.includes(k)))endSeq("books")},700)}}
-$("basket").onclick=()=>{if(S.stage!==1||S.filed.length<LOOSE.length||!LOOSE.every(e=>!e.sm||S.dated[e.id]))return;sendRepair()};
-function sendRepair(){if(window.repairing||S.stage!==1)return;window.repairing=true;mailDing();setTimeout(()=>{delete window.repairing;afternoon()},900);return;const nbs=[...document.querySelectorAll("#shelf .nb")];let i=0;
+ if(canSend66()){$("basket").style.display="block";$("bcnt").textContent=allFiled66()?"全部歸檔":"先送樣"}
+ if(S.stage===2){if(mixed66())setTimeout(()=>{if(mixed66()&&$("lv").style.display!=="block")openLV()},600);else if(ORDER.every(k=>S.onL.includes(k)))setTimeout(()=>{if(!S.done&&S.day===1&&ORDER.every(k=>S.onL.includes(k)))openLV()},600);else if(ORDER.every(k=>S.sh.includes(k)))setTimeout(()=>{if(S.day===1&&ORDER.every(k=>S.sh.includes(k)))endSeq("books")},700)}}
+$("basket").onclick=()=>{if(canSend66())sendRepair()};
+function sendRepair(){if(window.repairing||!canSend66())return;window.repairing=true;hideOv();EXQ=null;EXMULTI=false;EXSEL=[];EXH=[];mailDing();setTimeout(()=>{delete window.repairing;afternoon()},900);return;const nbs=[...document.querySelectorAll("#shelf .nb")];let i=0;
  const step=()=>{if(i<nbs.length){const n=nbs[i];const r=n.getBoundingClientRect(),b=$("basket").getBoundingClientRect();n.style.transition="transform .6s,opacity .6s";n.style.transform="translate("+((b.left-r.left)/SC+40)+"px,"+((b.top-r.top)/SC)+"px) scale(.35)";n.style.opacity=0;thud();i++;$("bcnt").textContent=i+" 本";setTimeout(step,330)}else setTimeout(afternoon,900)};step()}
-function afternoon(){const f=$("fade");f.style.opacity=1;S.stage=2;save();clkMark();setAmb();
+function afternoon(){const f=$("fade");f.style.opacity=1;hideOv();S.stage=2;save();clkMark();setAmb();
  let m=40,h=10;const iv=setInterval(()=>{m+=5;if(m>=60){m-=60;h++}setClock(h,m);if(h===14&&m>=35){clearInterval(iv)}},45);
  setTimeout(()=>{document.body.classList.add("pm");stage2();f.style.opacity=0;organ([[261.6,.9],[329.6,1.4]],.2)},3400)}
 function stage2(){document.body.classList.add("pm");setClock(14,35);$("basket").style.display="block";$("bcnt").textContent="";$("note").style.display="none";
  buildShelf();$("shelf").style.display="flex";$("pile").style.display="block";$("pile").innerHTML="";
- ORDER.forEach((k,i)=>{if(S.sh.includes(k)||S.onL.includes(k))return;const c=mkCard("s"+k,sheetHTML(k),20+i*102,40+(i%2)*26,(sr(i+77)-.5)*6);$("pile").appendChild(c)});EXF="sheets";if(PCON){PCW=PCW||"box";pcRender()}
+ ORDER.forEach((k,i)=>{if(S.sh.includes(k)||S.onL.includes(k))return;const c=mkCard("s"+k,sheetHTML(k),20+i*102,40+(i%2)*26,(sr(i+77)-.5)*6);$("pile").appendChild(c)});EXF="sheets";EXQ=null;EXMULTI=false;EXSEL=[];EXH=[];if(PCON){PCW=PCW||"box";pcRender()}
  const n2=$("note2");n2.style.display="block";n2.innerHTML="教育處承辦：<br>十月以後的頁黏得很緊，明天才分得完。16、17 兩天先救回來，裝回原本子了。<br>18 日那一頁七本都脫線，分開時沒有名字，請自己對回去。<br>透寫台先借你，對水漬用。<br><div style='text-align:right'>修復室　林</div>";
  $("lightbox").style.display="block";$("mug").style.display="none";renderLight();$("note").innerHTML="承辦您好：<br>這箱是分校裁撤時移過來的。去年地下室淹水，日記簿有些頁掉出來了，上面沒寫名字，麻煩放回原本子。<div style='text-align:right'>本校教務處　陳</div>"}
 function endSeq(how){if(S.done)return;S.done=true;save();hideOv();$("lv").style.display="none";
@@ -3639,7 +3761,7 @@ function endSeq(how){if(S.done)return;S.done=true;save();hideOv();$("lv").style.
   say('<div class="hk">七本都寫過字，<br>又都被擦掉了。</div>',7200);
   say('<div class="hk">明天一早，連同其他頁一起送過去。</div><div class="hk sg">──修復室　林</div>',12200);
   setTimeout(()=>{bt.style.opacity=0;setTimeout(()=>{$("tab").style.display="none";S.sh=ORDER.slice();S.onL=[];startDay(2)},2600)},18500)},15500)}
-const VER="v1.65";
+const VER="v1.66";
 function VB(t,blank){return metaE().includes("true")?'<span class="blnk fill">　'+t+'　</span>':'<span class="blnk">'+blank+'</span>'}
 const gate60='<h3>第三工班　庫房值班簿</h3><div class="sub">十一月十七日　雨　／　代班　陳火土</div><table class="tb"><tr><th>時刻</th><th>出入</th><th>記事</th></tr><tr><td>16:24</td><td>出</td><td>木工邱阿土帶一男童。借公字九號。</td></tr><tr><td>17:32</td><td>入</td><td>邱一人。還公字九號，封條在。</td></tr><tr><td>18:05</td><td>出</td><td>邱又出門。領料另記。</td></tr><tr><td>21:00</td><td>入</td><td>邱返。交班。</td></tr></table><div class="rm">本日代班，門房鑰匙已交還。　陳</div>';
 function stock60(){
@@ -3782,10 +3904,11 @@ const EPD=[
  ["cm","許春梅","一張白紙","「這張，等一下再寫。」"]];
 const EPP=[[161,299,230,92],[423,299,225,92],[690,299,231,92],[962,299,255,92],[36,460,360,187],[451,460,360,187],[879,460,362,187]];
 function epText44(d){
+ if(d[0]==="sf"&&traced66())return '下午四點二十分。晴。十六度。<br>「六」底下，還看得出一個「八」。<br>「剛才用手握著量的。重來。」'+((S.pc?.out||[]).some(m=>/淑芬/.test(m.to)&&m.body.trim())?'<br>「你那封信，夾在去年那本裡。」':'');
  if(d[0]==="zy"&&S.kit60)return '「長子跑來寮，哭。」<br>那行字旁邊，正義寫了個「九」。<br>「我以前一直想，哥哥跑那麼快，怎麼沒去叫人。」<br>「原來他去了。」';
  if(d[0]==="cm"&&S.seat60)return d[3]+'<br>「春田，你怎麼連車上留幾個位子都查到了？」<br><button id="askSeat60">問姊姊，那天在橋邊想什麼</button>';
  if(d[0]==="yf"&&S.lead59<5)return d[3]+'<br>剪報背面寫著：「春田，還記得嗎？」<br><button id="tap59" style="font:inherit;color:inherit;background:transparent;border:1px solid currentColor;cursor:pointer;padding:3px 14px">拍兩下桌子</button>';
- if(d[0]==="zx"&&S.voice58)return d[3]+'<br>紙包上還有一行小字。<br>「春田，那天要是我答一聲就好了。」';
+ if(d[0]==="zx"&&S.voice58)return d[3]+'<br>紙包上還有一行小字。<br>「春田，等一下你點名，先點我。」';
  const pc=S.pc||{};
  if(d[0]==="sf"&&(pc.out||[]).some(m=>/淑芬/.test(m.to)&&m.body.trim()))
  return d[3]+'<br>「春田，你寄來的信，我印出來夾在去年那本裡了。」';
@@ -4251,5 +4374,76 @@ body:is(.d2,.d3,.d4,.d5) #memo .mm{line-height:1.42;overflow:hidden;white-space:
 .after65{border-top:1px solid #8b7667;color:#8b322b;margin-top:.6em;padding-top:.6em}
 body.sm .q65{font-size:20px}
 #edocs .edoc.paper.witness55:not(.capsule):not(.bday){line-height:1.60}
+.exp #sheetList66,.exp button#exrep,.samples66 button,.mix66 button,#lvJoin66{font:inherit;cursor:pointer;color:#163765;border:1px solid #6f859e;padding:5px 12px;border-radius:3px;box-shadow:inset 0 0 0 1px #fff7;background:linear-gradient(#fff,#e7e8e1);white-space:nowrap}
+.exp #sheetList66,.exp button#exrep{font-size:14px;padding:6px 12px}
+.exp button#exrep,.mix66 button,#lvJoin66{color:#fff;background:linear-gradient(#518844,#2b6733);border-color:#1b5526}
+.samples66{font:16px/1.5 K_tc,serif;box-sizing:border-box;width:100%;max-width:745px;margin:0 auto;padding:18px 22px;color:#393329;background:#fbfaf2;border:1px solid #c6c3b7;box-shadow:1px 2px 6px #34260424}
+.samples66 header,.samples66 footer{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.samples66 header{padding-bottom:9px;border-bottom:3px double #766b52}
+.samples66 header b{font-size:1.18em;letter-spacing:.18em}
+.samples66 p{margin:10px 0 14px}
+.samples66 table{border-collapse:collapse;width:100%;color:inherit;font:inherit;text-align:center}
+.samples66 :is(th,td){border:1px solid #aaa28c;padding:6px}
+.samples66 :is(thead,th){background:#eeeada;font-weight:normal}
+.samples66 button[data-sample66]{width:100%;padding:5px 4px}
+.samples66 button.wet66{color:#803510;background:#fff3d2;border-color:#ac8551}
+.samples66 button.in66{color:#2f5834;border-color:#839876;background:#eef2e2}
+.samples66 .status66 b{display:inline-block;color:#a63723;border:1px solid;padding:0 4px;transform:rotate(-4deg)}
+.samples66 footer{margin-top:12px;color:#69553c}
+#lvJoin66{position:absolute;left:50%;transform:translateX(-50%);top:669px;min-width:200px;font-size:19px;padding:6px 18px}
+.mix66 button{margin-top:10px}
+#sheetList66:hover,.samples66 button:hover,.mix66 button:hover,#lvJoin66:hover,button#exrep:hover{outline:2px solid #4981b3;outline-offset:-2px}
+body.sm .samples66{padding:9px 13px}
+body.sm .samples66 :is(th,td){padding:3px 5px}
+body.sm .samples66 header{padding-bottom:5px}
+body.sm .samples66 p{margin:6px 0;font-size:.94em}
+body.sm .samples66 footer{margin-top:7px}
+body.sm .samples66 #backLoose66{display:none}
+body.sm .samples66 footer{justify-content:flex-end;font-size:15px}
+body.sm .exg:has(.samples66){padding:7px 11px}
+#dvp.mapdoc[data-doc=cab66]{padding:27px 40px}
+.train66{font:18px/1.6 K_tc,serif;color:#2c302b;text-align:left}
+.train66>header{display:flex;justify-content:space-between;align-items:center;color:#324844;letter-spacing:.08em;border-bottom:3px double #85918a;padding:0 .2em .45em}
+#dvp .train66 h3{margin:.7em 0;font-size:1.36em;letter-spacing:.22em}
+.train66 p,.train66 details{margin:.55em 0}
+.ledger66,.duo66>section,.clock66{background:#faf8ef;padding:14px 18px;border:1px solid #aeab98;box-shadow:1px 3px 3px #30261114}
+.ledger66 table{border-collapse:collapse;width:100%;margin-top:10px}
+.ledger66 :is(th,td){text-align:center;border:1px solid #989b8e;padding:.3em .2em}
+.ledger66 th{background:#eeeee3;font-weight:400}
+.rough66{margin:1em auto;padding:.75em 1em;background:#ece5cc77;border-left:3px solid #8c865d}
+.rough66 button,.clock66 button{font:inherit;cursor:pointer;min-height:44px;border:1px solid #94988785;background:#fffcf4;color:#263e51}
+.rough66 button{display:block;width:100%;text-align:left;padding:.4em .65em;margin:.4em 0}
+.rough66 button:before{content:"○";margin-right:.5em}
+.rough66 button[aria-pressed=true]:before{content:"●"}
+.train66 button:focus-visible{outline:3px solid #254e68;outline-offset:2px}
+.rough66 button:is(:hover,[aria-pressed=true]),.clock66 button:hover{background:#dbe3df;border-color:#5e746b}
+.line66{background:#e8e2c9;padding:.5em .7em;color:#43443c}
+.raw66>summary{font-size:.95em;cursor:pointer;color:#304d61;text-decoration:underline;text-underline-offset:4px}
+.duo66{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin:.7em 0}
+.duo66>section{line-height:1.43}
+.duo66>section+section{background:repeating-linear-gradient(0deg,#72624114 0 1px,transparent 1px 1.43em),#f8f5e3;color:#26435a}
+.duo66 [data-read64]{display:block;width:100%;font:inherit;white-space:normal;margin:.5em 0}
+.clock66{background:#f7f4ea}
+.clock66 fieldset{border:0;border-bottom:1px dashed #a39b82;padding:.5em 0;margin:0;display:flex;gap:.4em;align-items:center;min-width:0}
+.clock66 legend{float:left;width:34%;padding:0;font-size:.97em}
+.clock66 button{position:relative;flex:1;min-width:0;font:600 1.04em/1.2 monospace;letter-spacing:.02em}
+.clock66 button[aria-pressed=true]{color:#983327;background:transparent;border-color:transparent}
+.clock66 fieldset:last-child button[aria-pressed=true]{color:#20537a}
+.clock66 button[aria-pressed=true]:after{position:absolute;inset:2px -1px;content:"";border:2px solid;border-radius:4px;transform:rotate(-4deg);pointer-events:none}
+.clock66 fieldset:last-child button[aria-pressed=true]:after{border-radius:60%;transform:rotate(5deg)}
+.train66 footer{display:flex;gap:15px;align-items:center;min-height:58px}
+.train66 footer button{flex-shrink:0}
+.train66 [role=status]{color:#83382b}
+.train66 .answer66,.train66 .quiet66{color:#31526b}
+.rail66,.rail66 i{display:flex;align-items:center;text-align:center}
+.rail66{margin:1em auto;background:#fffcf3;padding:.7em 1em;border-block:2px solid #707c70}
+.rail66 b{font:600 1.3em monospace;color:#8d3a2d}
+.rail66 i{flex:1;font-style:normal;color:#526450}
+.rail66 i:before,.rail66 i:after{content:"";height:0;border-top:2px dotted;flex:1;margin:0 1em}
+.train66 .sig66{margin:.75em 0;padding:8px 12px;color:#813928;border:2px solid;display:inline-block;transform:rotate(-1deg)}
+body.sm #dvp.mapdoc[data-doc=cab66]{zoom:1.65;left:22px;top:31px;width:732px;height:394px;padding:17px 24px}
+body.sm .train66{font-size:21px}
+body.sm .train66 :is(.clock66 button,.rough66 button){min-height:52px}
+@media(prefers-reduced-motion:no-preference){.clock66 button[aria-pressed=true]:after{animation:punch66 .16s ease-out}@keyframes punch66{from{opacity:0;scale:1.28}to{opacity:1;scale:1}}}
 </style></body>
 </html>
